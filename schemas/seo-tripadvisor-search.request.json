@@ -1,0 +1,19 @@
+{
+  "properties": {
+    "keyword": {
+      "minLength": 1,
+      "maxLength": 256,
+      "type": "string"
+    },
+    "locationCode": {
+      "type": "integer",
+      "minimum": 1
+    }
+  },
+  "type": "object",
+  "required": [
+    "keyword",
+    "locationCode"
+  ],
+  "additionalProperties": false
+}

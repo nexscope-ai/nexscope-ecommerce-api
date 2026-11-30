@@ -1,0 +1,12 @@
+{
+  "slug": "seo-yahoo-serp",
+  "name": "YAHOO Organic SERP",
+  "platform": "seo",
+  "category": "search-results-rankings",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/api/skill-api/v1/skills/seo-yahoo-serp/run",
+  "payload": "payloads/seo-yahoo-serp.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/seo-yahoo-serp?co-from=github-ecommerce-api"
+}

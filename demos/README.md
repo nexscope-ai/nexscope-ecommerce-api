@@ -2,7 +2,7 @@
 
 Runnable Python, Node.js, and Java demos for public, ready Nexscope APIs.
 
-257 demos: 196 use this repository's reviewed catalog and payloads; 61 use the current published API Docs contract.
+279 demos: 218 use this repository's reviewed catalog and payloads; 61 use the current published API Docs contract.
 
 The older repository catalog also contains snapshot entries that are not currently in the public ready list; they remain in the API reference and are not advertised here as runnable demos.
 
@@ -269,6 +269,38 @@ Use the official documentation for current request fields, account access, costs
 - [Ozon Product Report Search API](ozon/data-sr-ozon/ozon-product-report-search/README.md) · `ozon-product-report-search` (REST)
 - [Ozon Shop Search API](ozon/data-sr-ozon/ozon-shop-search/README.md) · `ozon-shop-search` (REST)
 
+### seo (21)
+
+**pages-websites**
+
+- [Domain Technologies](seo/pages-websites/seo-domain-technologies/README.md) · `seo-domain-technologies` (REST)
+- [Domain Whois Overview](seo/pages-websites/seo-domain-whois/README.md) · `seo-domain-whois` (REST)
+- [Domains by Technology](seo/pages-websites/seo-domains-by-technology/README.md) · `seo-domains-by-technology` (REST)
+- [Web Brand Mentions](seo/pages-websites/seo-web-brand-mentions/README.md) · `seo-web-brand-mentions` (REST)
+
+**reviews-reputation**
+
+- [Google Business Extended Reviews](seo/reviews-reputation/seo-google-business-extended-reviews/README.md) · `seo-google-business-extended-reviews` (REST)
+- [Google Business Info](seo/reviews-reputation/seo-google-business-info/README.md) · `seo-google-business-info` (REST)
+- [Google Business Reviews](seo/reviews-reputation/seo-google-business-reviews/README.md) · `seo-google-business-reviews` (REST)
+- [Google Business Updates](seo/reviews-reputation/seo-google-business-updates/README.md) · `seo-google-business-updates` (REST)
+- [Google Hotel Info](seo/reviews-reputation/seo-google-hotel-info/README.md) · `seo-google-hotel-info` (REST)
+- [Google Hotels Search](seo/reviews-reputation/seo-google-hotels-search/README.md) · `seo-google-hotels-search` (REST)
+- [Google Shopping Reviews](seo/reviews-reputation/seo-shopping-reviews/README.md) · `seo-shopping-reviews` (REST)
+- [Tripadvisor Reviews](seo/reviews-reputation/seo-tripadvisor-reviews/README.md) · `seo-tripadvisor-reviews` (REST)
+- [Tripadvisor Search](seo/reviews-reputation/seo-tripadvisor-search/README.md) · `seo-tripadvisor-search` (REST)
+- [Trustpilot Business Reviews](seo/reviews-reputation/seo-trustpilot-reviews/README.md) · `seo-trustpilot-reviews` (REST)
+- [Trustpilot Business Search](seo/reviews-reputation/seo-trustpilot-search/README.md) · `seo-trustpilot-search` (REST)
+
+**search-results-rankings**
+
+- [BAIDU Organic SERP](seo/search-results-rankings/seo-baidu-serp/README.md) · `seo-baidu-serp` (REST)
+- [BING Organic SERP](seo/search-results-rankings/seo-bing-serp/README.md) · `seo-bing-serp` (REST)
+- [NAVER Organic SERP](seo/search-results-rankings/seo-naver-serp/README.md) · `seo-naver-serp` (REST)
+- [SERP AI Summary](seo/search-results-rankings/seo-serp-ai-summary/README.md) · `seo-serp-ai-summary` (REST)
+- [SEZNAM Organic SERP](seo/search-results-rankings/seo-seznam-serp/README.md) · `seo-seznam-serp` (REST)
+- [YAHOO Organic SERP](seo/search-results-rankings/seo-yahoo-serp/README.md) · `seo-yahoo-serp` (REST)
+
 ### shopee (2)
 
 **data-shopee-product-selection**
@@ -282,6 +314,12 @@ Use the official documentation for current request fields, account access, costs
 
 - [Shopify Product Query API](shopify/data-shopify-data/shopify-product-query/README.md) · `shopify-product-query` (REST)
 - [Shopify Store Query API](shopify/data-shopify-data/shopify-store-query/README.md) · `shopify-store-query` (REST)
+
+### social-media (1)
+
+**social-data**
+
+- [GitHub Repository Search](social-media/social-data/social-github-repository-search/README.md) · `social-github-repository-search` (REST)
 
 ### temu (11)
 

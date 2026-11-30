@@ -1,0 +1,43 @@
+{
+  "code": 0,
+  "msg": null,
+  "data": {
+    "callId": "00000000-0000-4000-8000-000000000007",
+    "schemaVersion": "MDX-F2-443-1.0",
+    "status": "SUCCESS",
+    "source": "DATAFORSEO",
+    "requestedAt": 1795528800000,
+    "completedAt": 1795528801000,
+    "coverage": {
+      "status": "COMPLETE",
+      "missing": []
+    },
+    "usage": {
+      "chargedCredits": 10,
+      "billingStatus": "CHARGED"
+    },
+    "result": {
+      "source": "DATAFORSEO_SERP",
+      "engine": "baidu",
+      "market": "CN",
+      "language": "en",
+      "keyword": "台灯",
+      "sampledAt": 1795528800000,
+      "retrievedAt": 1795528800000,
+      "items": [
+        {
+          "url": "https://example.com/guides/lighting",
+          "title": "台灯选购指南",
+          "description": "比较亮度、色温和适用桌面。",
+          "rankGroup": 1,
+          "rankAbsolute": 1
+        }
+      ],
+      "missing": []
+    }
+  },
+  "ts": "1795528801000",
+  "time": "2026-11-24 21:00:01",
+  "cost": "1000",
+  "traceId": null
+}

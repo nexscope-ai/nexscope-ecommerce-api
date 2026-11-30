@@ -1,0 +1,12 @@
+{
+  "slug": "seo-shopping-reviews",
+  "name": "Google Shopping Reviews",
+  "platform": "seo",
+  "category": "reviews-reputation",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/api/skill-api/v1/skills/seo-shopping-reviews/run",
+  "payload": "payloads/seo-shopping-reviews.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/seo-shopping-reviews?co-from=github-ecommerce-api"
+}

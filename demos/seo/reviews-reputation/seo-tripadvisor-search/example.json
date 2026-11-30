@@ -1,0 +1,12 @@
+{
+  "slug": "seo-tripadvisor-search",
+  "name": "Tripadvisor Search",
+  "platform": "seo",
+  "category": "reviews-reputation",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/api/skill-api/v1/skills/seo-tripadvisor-search/run",
+  "payload": "payloads/seo-tripadvisor-search.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/seo-tripadvisor-search?co-from=github-ecommerce-api"
+}

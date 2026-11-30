@@ -1,0 +1,23 @@
+{
+  "properties": {
+    "urlPath": {
+      "minLength": 1,
+      "maxLength": 256,
+      "type": "string"
+    },
+    "locationCode": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "languageCode": {
+      "type": "string",
+      "pattern": "^[a-z]{2}$"
+    }
+  },
+  "type": "object",
+  "required": [
+    "urlPath",
+    "locationCode"
+  ],
+  "additionalProperties": false
+}

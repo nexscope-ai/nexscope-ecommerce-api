@@ -1,0 +1,35 @@
+{
+  "ts": "0",
+  "msg": null,
+  "code": 0,
+  "cost": "-1",
+  "data": {
+    "data": {
+      "page": 1,
+      "items": [
+        {
+          "url": "https://github.com/Shopify/dawn",
+          "forks": 100,
+          "stars": 1000,
+          "fullName": "Shopify/dawn",
+          "language": "Liquid",
+          "updatedAt": "2026-01-01T00:00:00Z",
+          "description": "An example storefront theme repository."
+        }
+      ],
+      "hasMore": false,
+      "pageSize": 10,
+      "totalCount": 1,
+      "incompleteResults": false
+    },
+    "usage": {
+      "billingStatus": "SETTLED",
+      "chargedCredits": 10
+    },
+    "platform": "github",
+    "fetchedAt": "2026-01-01T00:00:00Z",
+    "resourceStatus": "AVAILABLE"
+  },
+  "time": "2026-01-01 00:00:00",
+  "traceId": null
+}

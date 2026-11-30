@@ -1,0 +1,288 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "properties": {
+                "result": {
+                  "anyOf": [
+                    {
+                      "type": "object",
+                      "properties": {
+                        "source": {
+                          "type": "string",
+                          "const": "DATAFORSEO_SERP"
+                        },
+                        "engine": {
+                          "type": "string",
+                          "const": "bing"
+                        },
+                        "market": {
+                          "type": "string",
+                          "const": "US"
+                        },
+                        "language": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "keyword": {
+                          "type": "string",
+                          "maxLength": 200
+                        },
+                        "sampledAt": {
+                          "type": [
+                            "integer",
+                            "null"
+                          ],
+                          "minimum": 0
+                        },
+                        "retrievedAt": {
+                          "type": "integer",
+                          "minimum": 0
+                        },
+                        "items": {
+                          "type": "array",
+                          "maxItems": 20,
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "url": {
+                                "type": "string",
+                                "maxLength": 2048
+                              },
+                              "title": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ],
+                                "maxLength": 512
+                              },
+                              "description": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ],
+                                "maxLength": 2048
+                              },
+                              "rankGroup": {
+                                "type": [
+                                  "integer",
+                                  "null"
+                                ],
+                                "minimum": 1
+                              },
+                              "rankAbsolute": {
+                                "type": [
+                                  "integer",
+                                  "null"
+                                ],
+                                "minimum": 1
+                              }
+                            },
+                            "required": [
+                              "url",
+                              "title",
+                              "description",
+                              "rankGroup",
+                              "rankAbsolute"
+                            ],
+                            "additionalProperties": false
+                          }
+                        },
+                        "missing": {
+                          "type": "array",
+                          "maxItems": 100,
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "path": {
+                                "type": "string",
+                                "maxLength": 256
+                              },
+                              "reason": {
+                                "type": "string",
+                                "enum": [
+                                  "MISSING",
+                                  "NULL",
+                                  "INVALID",
+                                  "UNSUPPORTED",
+                                  "TRUNCATED"
+                                ]
+                              }
+                            },
+                            "required": [
+                              "path",
+                              "reason"
+                            ],
+                            "additionalProperties": false
+                          }
+                        }
+                      },
+                      "required": [
+                        "source",
+                        "engine",
+                        "market",
+                        "language",
+                        "keyword",
+                        "sampledAt",
+                        "retrievedAt",
+                        "items",
+                        "missing"
+                      ],
+                      "additionalProperties": false
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "callId": {
+                  "type": "string"
+                },
+                "schemaVersion": {
+                  "type": "string"
+                },
+                "status": {
+                  "type": "string"
+                },
+                "source": {
+                  "type": "string"
+                },
+                "requestedAt": {
+                  "type": [
+                    "string",
+                    "integer",
+                    "null"
+                  ]
+                },
+                "completedAt": {
+                  "type": [
+                    "string",
+                    "integer",
+                    "null"
+                  ]
+                },
+                "coverage": {
+                  "type": [
+                    "object",
+                    "null"
+                  ]
+                },
+                "usage": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "chargedCredits": {
+                      "type": [
+                        "string",
+                        "integer",
+                        "null"
+                      ]
+                    },
+                    "billingStatus": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    }
+                  },
+                  "type": [
+                    "object",
+                    "null"
+                  ]
+                }
+              },
+              "type": "object",
+              "required": [
+                "callId",
+                "status",
+                "result"
+              ]
+            },
+            {
+              "properties": {
+                "reason": {
+                  "type": "string"
+                },
+                "callId": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "status": {
+                  "type": "string"
+                },
+                "retryable": {
+                  "type": "boolean"
+                },
+                "taskId": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              },
+              "not": {
+                "required": [
+                  "result"
+                ]
+              },
+              "required": [
+                "callId",
+                "status",
+                "reason",
+                "retryable"
+              ],
+              "type": "object"
+            }
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

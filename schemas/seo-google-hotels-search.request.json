@@ -1,0 +1,40 @@
+{
+  "properties": {
+    "keyword": {
+      "minLength": 1,
+      "maxLength": 256,
+      "type": "string"
+    },
+    "locationCode": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "checkIn": {
+      "type": "string",
+      "format": "date"
+    },
+    "checkOut": {
+      "type": "string",
+      "format": "date"
+    },
+    "adults": {
+      "maximum": 6,
+      "type": "integer",
+      "minimum": 1
+    },
+    "currency": {
+      "type": "string",
+      "pattern": "^[A-Z]{3}$"
+    }
+  },
+  "type": "object",
+  "required": [
+    "keyword",
+    "locationCode",
+    "checkIn",
+    "checkOut",
+    "adults",
+    "currency"
+  ],
+  "additionalProperties": false
+}

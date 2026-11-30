@@ -1,0 +1,27 @@
+{
+  "oneOf": [
+    {
+      "required": [
+        "taskId"
+      ]
+    },
+    {
+      "required": [
+        "sourceCallId"
+      ]
+    }
+  ],
+  "required": [],
+  "additionalProperties": false,
+  "type": "object",
+  "properties": {
+    "taskId": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "sourceCallId": {
+      "type": "string",
+      "format": "uuid"
+    }
+  }
+}

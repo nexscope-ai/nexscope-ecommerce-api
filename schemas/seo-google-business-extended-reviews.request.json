@@ -1,0 +1,38 @@
+{
+  "type": "object",
+  "properties": {
+    "placeId": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 160
+    },
+    "cid": {
+      "type": "string",
+      "pattern": "^[0-9]{1,20}$"
+    },
+    "keyword": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    }
+  },
+  "required": [],
+  "oneOf": [
+    {
+      "required": [
+        "placeId"
+      ]
+    },
+    {
+      "required": [
+        "cid"
+      ]
+    },
+    {
+      "required": [
+        "keyword"
+      ]
+    }
+  ],
+  "additionalProperties": false
+}

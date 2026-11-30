@@ -1,0 +1,63 @@
+{
+  "code": 0,
+  "msg": null,
+  "data": {
+    "callId": "00000000-0000-4000-8000-000000000020",
+    "schemaVersion": "MDX-F2-443-1.0",
+    "status": "SUCCESS",
+    "source": "DATAFORSEO",
+    "requestedAt": 1795528800000,
+    "completedAt": 1795528801000,
+    "coverage": {
+      "status": "COMPLETE",
+      "missing": []
+    },
+    "usage": {
+      "chargedCredits": 12,
+      "billingStatus": "CHARGED"
+    },
+    "result": {
+      "source": "DATAFORSEO_HOTEL_INFO",
+      "target": "ChoIpLCr95T4krHzARoNL2cvMTFiNjM2N25wZhAB",
+      "items": [
+        {
+          "hotelIdentifier": "ChoIpLCr95T4krHzARoNL2cvMTFiNjM2N25wZhAB",
+          "title": "Example Hotel",
+          "stars": 4,
+          "priceQuoted": true,
+          "nightlyPrice": {
+            "amount": 185,
+            "currency": "USD",
+            "adults": 2,
+            "checkIn": "2026-12-23",
+            "checkOut": "2026-12-25"
+          },
+          "pricesByDates": [
+            {
+              "amount": 185,
+              "currency": "USD",
+              "adults": 2,
+              "checkIn": "2026-12-23",
+              "checkOut": "2026-12-24"
+            },
+            {
+              "amount": 185,
+              "currency": "USD",
+              "adults": 2,
+              "checkIn": "2026-12-24",
+              "checkOut": "2026-12-25"
+            }
+          ]
+        }
+      ],
+      "missing": [],
+      "sampledAt": 1795528800000,
+      "locationCode": 1023191,
+      "languageCode": "en"
+    }
+  },
+  "ts": "1795528801000",
+  "time": "2026-11-24 21:00:01",
+  "cost": "1000",
+  "traceId": null
+}

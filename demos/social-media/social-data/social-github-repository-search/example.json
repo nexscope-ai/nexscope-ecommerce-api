@@ -1,0 +1,12 @@
+{
+  "slug": "social-github-repository-search",
+  "name": "GitHub Repository Search",
+  "platform": "social-media",
+  "category": "social-data",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/social/github/search/repositories",
+  "payload": "payloads/social-github-repository-search.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/social-github-repository-search?co-from=github-ecommerce-api"
+}

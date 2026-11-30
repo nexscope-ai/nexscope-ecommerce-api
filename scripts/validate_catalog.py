@@ -16,11 +16,13 @@ PROCUREMENT_ENDPOINTS = {'1688-authorize-url': 'https://api.nexscope.ai/alibaba1
 def validate():
     catalog = json.loads((ROOT / 'catalog/apis.json').read_text(encoding='utf-8'))
     apis = catalog['apis']
-    assert len(apis) == catalog['count'] == 411
-    assert len({a['slug'] for a in apis}) == 411
-    assert Counter(a['family'] for a in apis) == catalog['counts'] == {'data': 358, 'creative': 53}
+    assert len(apis) == catalog['count'] == 433
+    assert len({a['slug'] for a in apis}) == 433
+    assert Counter(a['family'] for a in apis) == catalog['counts'] == {'data': 380, 'creative': 53}
     assert Counter(a['category'] for a in apis) == {c['name']: c['count'] for c in catalog['categories']}
-    assert len(catalog['categories']) == 23
+    assert len(catalog['categories']) == 27
+    scoped = [api for api in apis if 'demo' in api]
+    assert len(scoped) == 22 and sum(api['asyncTask'] for api in scoped) == 14
     spapi = [api for api in apis if api['slug'].startswith('amazon-sp-api-')]
     assert len(spapi) == 159 and len({api['endpoint'] for api in spapi}) == 159
     assert sum(api['slug'].startswith('amazon-sp-api-auth-') for api in spapi) == 5
@@ -33,11 +35,14 @@ def validate():
         slug = api['slug']
         assert re.fullmatch(r'[a-z0-9-]+', slug)
         expected = PROCUREMENT_ENDPOINTS.get(slug, SIF_ENDPOINTS.get(slug, WOO_ENDPOINTS.get(slug, f'https://api.nexscope.ai/api/skill-api/v1/skills/{slug}/run')))
-        if not slug.startswith('amazon-sp-api-'):
+        if slug == 'social-github-repository-search':
+            assert api['endpoint'] == 'https://api.nexscope.ai/social/github/search/repositories'
+        elif not slug.startswith('amazon-sp-api-'):
             assert api['endpoint'] == expected
         assert api['method'] == 'POST'
         assert f'[{api["name"]}]({api["localDoc"]})' in readme
-        assert api['asyncTask'] == (api['family'] == 'creative')
+        if 'demo' not in api:
+            assert api['asyncTask'] == (api['family'] == 'creative')
         if api['asyncTask']:
             assert api['taskResultEndpoint'] == f'https://api.nexscope.ai/api/skill-api/v1/skills/{slug}/tasks/{{taskId}}'
         for field in ('localDoc', 'requestSchema', 'responseSchema', 'payload', 'responseExample'):
@@ -63,7 +68,7 @@ def validate():
             for url in re.findall(r'https://www\.nexscope\.ai/[^\s)]+', text):
                 attribution = 'co-from=cline' if path == ROOT / 'llms-install.md' else 'co-from=github-ecommerce-api'
                 assert attribution in url, (path, url)
-    print('PASS: 411 APIs, 23 categories, 411 docs, 822 definitions, 411 payloads, 411 response fixtures; links and attribution checked.')
+    print('PASS: 433 APIs, 27 categories, 433 docs, 866 definitions, 433 payloads, 433 response fixtures; links and attribution checked.')
 
 if __name__ == '__main__':
     validate()

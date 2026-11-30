@@ -1,0 +1,39 @@
+{
+  "code": 0,
+  "msg": null,
+  "data": {
+    "callId": "00000000-0000-4000-8000-000000000001",
+    "schemaVersion": "MDX-F2-443-1.0",
+    "status": "SUCCESS",
+    "source": "DATAFORSEO",
+    "requestedAt": 1795528800000,
+    "completedAt": 1795528801000,
+    "coverage": {
+      "status": "COMPLETE",
+      "missing": []
+    },
+    "usage": {
+      "chargedCredits": 10,
+      "billingStatus": "CHARGED"
+    },
+    "result": {
+      "source": "DATAFORSEO_TRUSTPILOT_SEARCH",
+      "keyword": "Example Coffee",
+      "retrievedAt": 1795528800000,
+      "companies": [
+        {
+          "title": "Example Coffee",
+          "domain": "example.com",
+          "url": "https://www.trustpilot.com/review/example.com",
+          "reviewsCount": 128,
+          "rating": 4.4
+        }
+      ],
+      "missing": []
+    }
+  },
+  "ts": "1795528801000",
+  "time": "2026-11-24 21:00:01",
+  "cost": "1000",
+  "traceId": null
+}

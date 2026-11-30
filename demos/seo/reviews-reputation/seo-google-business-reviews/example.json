@@ -1,0 +1,12 @@
+{
+  "slug": "seo-google-business-reviews",
+  "name": "Google Business Reviews",
+  "platform": "seo",
+  "category": "reviews-reputation",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/api/skill-api/v1/skills/seo-google-business-reviews/run",
+  "payload": "payloads/seo-google-business-reviews.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/seo-google-business-reviews?co-from=github-ecommerce-api"
+}

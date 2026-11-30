@@ -1,0 +1,12 @@
+{
+  "slug": "seo-trustpilot-search",
+  "name": "Trustpilot Business Search",
+  "platform": "seo",
+  "category": "reviews-reputation",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/api/skill-api/v1/skills/seo-trustpilot-search/run",
+  "payload": "payloads/seo-trustpilot-search.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/seo-trustpilot-search?co-from=github-ecommerce-api"
+}

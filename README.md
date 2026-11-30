@@ -2,7 +2,7 @@
 
 Connect ecommerce workflows to marketplace data, product research, and AI image and video creation through Nexscope APIs.
 
-**Repository snapshot: 411 APIs · 358 Data APIs · 53 Creative APIs · 23 categories**
+**Repository snapshot: 433 APIs · 380 Data APIs · 53 Creative APIs · 27 categories**
 
 [Get an API key](https://www.nexscope.ai/seller/api-access?co-from=github-ecommerce-api) · [Official API docs](https://www.nexscope.ai/api-docs?co-from=github-ecommerce-api) · [Complete catalog](#complete-api-catalog) · [Integration guide](docs/calling-apis.md)
 
@@ -158,9 +158,9 @@ The helpers surface non-2xx responses and print the returned JSON. They do not c
 | [docs/data/](docs/data/) | 199 Data API references |
 | [docs/creative/](docs/creative/) | 53 Creative API references |
 | [catalog/apis.json](catalog/apis.json) | Complete inventory, categories, links, endpoints, and definition formats |
-| [schemas/](schemas/) | 252 request and 252 response definitions |
-| [payloads/](payloads/) | 252 published request samples |
-| [examples/responses/](examples/responses/) | 252 published response fixtures |
+| [schemas/](schemas/) | 433 request and 433 response definitions |
+| [payloads/](payloads/) | 433 published request samples |
+| [examples/responses/](examples/responses/) | 433 published response fixtures |
 | [examples/](examples/) | cURL, JavaScript, and Python clients for every catalog entry |
 | [docs/calling-apis.md](docs/calling-apis.md) | Authentication, tasks, media, and MCP guidance |
 
@@ -168,7 +168,7 @@ The helpers surface non-2xx responses and print the returned JSON. They do not c
 
 This catalog retains the original 225 entries and adds 11 WooCommerce production APIs (2026-10-29). It also adds two SIF production APIs (2026-11-02, reflecting the 2026-10-31 source contract). Other entries keep their documented snapshot dates. Each entry links to its definitions, sample payload and official reference.
 
-### Data APIs — 199
+### Data APIs — 221
 
 #### Amazon Marketplace Intelligence (26)
 
@@ -465,6 +465,48 @@ This catalog retains the original 225 entries and adds 11 WooCommerce production
 | API | Purpose |
 |---|---|
 | [Patent Search API](docs/data/patent-search.md) | Search patent publications with an Analytics query expression. |
+
+#### Reviews & Reputation (11)
+
+| API | Description |
+| --- | --- |
+| [Trustpilot Business Search](docs/data/seo-trustpilot-search.md) | Search Trustpilot business profiles with bounded rating and review-count observations. |
+| [Trustpilot Business Reviews](docs/data/seo-trustpilot-reviews.md) | Recent Trustpilot reviews for one business domain, with observed text, rating and time. |
+| [Google Business Reviews](docs/data/seo-google-business-reviews.md) | Bounded Google business review observations. |
+| [Google Business Extended Reviews](docs/data/seo-google-business-extended-reviews.md) | Bounded Google extended business review observations. |
+| [Google Shopping Reviews](docs/data/seo-shopping-reviews.md) | Bounded reviews for a product selected from your Shopping Products result. |
+| [Google Business Info](docs/data/seo-google-business-info.md) | Bounded Google business info observations. |
+| [Google Business Updates](docs/data/seo-google-business-updates.md) | Bounded Google business updates observations. |
+| [Tripadvisor Search](docs/data/seo-tripadvisor-search.md) | Retrieve bounded Nexscope Tripadvisor Search results. |
+| [Tripadvisor Reviews](docs/data/seo-tripadvisor-reviews.md) | Retrieve bounded Nexscope Tripadvisor Reviews results. |
+| [Google Hotels Search](docs/data/seo-google-hotels-search.md) | Retrieve bounded Nexscope Google Hotels Search results. |
+| [Google Hotel Info](docs/data/seo-google-hotel-info.md) | Retrieve bounded Nexscope Google Hotel Info results. |
+
+#### Search Results & Rankings (6)
+
+| API | Description |
+| --- | --- |
+| [BING Organic SERP](docs/data/seo-bing-serp.md) | Bounded bing organic search results with observed ranking and source URLs. |
+| [BAIDU Organic SERP](docs/data/seo-baidu-serp.md) | Bounded baidu organic search results with observed ranking and source URLs. |
+| [YAHOO Organic SERP](docs/data/seo-yahoo-serp.md) | Bounded yahoo organic search results with observed ranking and source URLs. |
+| [NAVER Organic SERP](docs/data/seo-naver-serp.md) | Bounded naver organic search results with observed ranking and source URLs. |
+| [SEZNAM Organic SERP](docs/data/seo-seznam-serp.md) | Bounded seznam organic search results with observed ranking and source URLs. |
+| [SERP AI Summary](docs/data/seo-serp-ai-summary.md) | Retrieve bounded Nexscope SERP AI Summary results. |
+
+#### Pages & Websites (4)
+
+| API | Description |
+| --- | --- |
+| [Domain Technologies](docs/data/seo-domain-technologies.md) | Bounded technology observations for one public domain. |
+| [Web Brand Mentions](docs/data/seo-web-brand-mentions.md) | Bounded Web Brand Mentions observations. |
+| [Domains by Technology](docs/data/seo-domains-by-technology.md) | Bounded Domains by Technology observations. |
+| [Domain Whois Overview](docs/data/seo-domain-whois.md) | Bounded Domain Whois Overview observations. |
+
+#### Social Media Data (1)
+
+| API | Description |
+| --- | --- |
+| [GitHub Repository Search](docs/data/social-github-repository-search.md) | GitHub Repository Search |
 
 ### Creative APIs — 53
 

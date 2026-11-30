@@ -1,0 +1,44 @@
+{
+  "code": 0,
+  "msg": null,
+  "data": {
+    "callId": "00000000-0000-4000-8000-000000000011",
+    "schemaVersion": "MDX-F2-443-1.0",
+    "status": "SUCCESS",
+    "source": "DATAFORSEO",
+    "requestedAt": 1795528800000,
+    "completedAt": 1795528801000,
+    "coverage": {
+      "status": "COMPLETE",
+      "missing": []
+    },
+    "usage": {
+      "chargedCredits": 10,
+      "billingStatus": "CHARGED"
+    },
+    "result": {
+      "source": "DATAFORSEO_GOOGLE_BUSINESS_INFO",
+      "identifierKind": "cid",
+      "identifier": "123456789",
+      "market": "US",
+      "language": "en",
+      "sampledAt": 1795528800000,
+      "items": [
+        {
+          "title": "Example Coffee",
+          "description": "Coffee shop with counter service.",
+          "category": "Coffee shop",
+          "cid": "123456789",
+          "placeId": null,
+          "postText": null,
+          "publishedAt": null
+        }
+      ],
+      "missing": []
+    }
+  },
+  "ts": "1795528801000",
+  "time": "2026-11-24 21:00:01",
+  "cost": "1000",
+  "traceId": null
+}

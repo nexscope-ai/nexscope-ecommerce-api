@@ -29,6 +29,14 @@ def main():
     by_doc_slug = {item['slug']: item for item in docs_response['data']['skills']}
     canonical = {item['slug']: item for item in json.loads((ROOT / 'catalog/apis.json').read_text(encoding='utf-8'))['apis']}
     ready = [item for item in public['apis'] if (item.get('access') or {}).get('status') == 'ready']
+    reviewed_demos = {slug: api for slug, api in canonical.items() if 'demo' in api}
+    ready = [item for item in ready if item['slug'] not in reviewed_demos]
+    for slug, api in reviewed_demos.items():
+        ready.append({
+            'slug': slug, 'skillSlug': slug,
+            'platformSlug': api['demo']['platform'], 'categorySlug': api['demo']['category'],
+            'name': {'en': api['name']}, 'summary': {'en': api['summary']},
+        })
     entries = []
     missing = []
     for item in ready:
@@ -80,6 +88,12 @@ def main():
                   f'node demos/clients/node/run.mjs {rel}',
                   f'java demos/clients/java/Run.java {rel}',
                   '```', '', f'Transport: **{mode.upper()}**. Endpoint: `{endpoint}`.', '']
+        if slug in reviewed_demos and existing['asyncTask']:
+            doc_path = (Path('../../../..') / existing['localDoc']).as_posix()
+            lines.extend([
+                'Use the task ID returned as `data.callId` to read the same call without submitting it again. '
+                f'See the [free result readback example]({doc_path}#retrieve-the-task-result).', '',
+            ])
         (folder / 'README.md').write_text('\n'.join(lines), encoding='utf-8')
         entries.append({'slug': slug, 'name': name, 'platform': platform, 'category': category, 'mode': mode, 'path': rel, 'source': source})
     if missing:

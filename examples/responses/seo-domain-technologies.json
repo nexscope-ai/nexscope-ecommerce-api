@@ -1,0 +1,37 @@
+{
+  "code": 0,
+  "msg": null,
+  "data": {
+    "callId": "00000000-0000-4000-8000-000000000013",
+    "schemaVersion": "MDX-F2-443-1.0",
+    "status": "SUCCESS",
+    "source": "DATAFORSEO",
+    "requestedAt": 1795528800000,
+    "completedAt": 1795528801000,
+    "coverage": {
+      "status": "COMPLETE",
+      "missing": []
+    },
+    "usage": {
+      "chargedCredits": 18,
+      "billingStatus": "CHARGED"
+    },
+    "result": {
+      "source": "DATAFORSEO_DOMAIN_TECHNOLOGIES",
+      "domain": "example.com",
+      "lastVisitedAt": 1795528800000,
+      "technologies": [
+        {
+          "group": "Ecommerce",
+          "category": "Ecommerce",
+          "name": "Shopify"
+        }
+      ],
+      "missing": []
+    }
+  },
+  "ts": "1795528801000",
+  "time": "2026-11-24 21:00:01",
+  "cost": "1000",
+  "traceId": null
+}

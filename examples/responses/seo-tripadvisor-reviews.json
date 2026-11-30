@@ -1,0 +1,41 @@
+{
+  "code": 0,
+  "msg": null,
+  "data": {
+    "callId": "00000000-0000-4000-8000-000000000018",
+    "schemaVersion": "MDX-F2-443-1.0",
+    "status": "SUCCESS",
+    "source": "DATAFORSEO",
+    "requestedAt": 1795528800000,
+    "completedAt": 1795528801000,
+    "coverage": {
+      "status": "COMPLETE",
+      "missing": []
+    },
+    "usage": {
+      "chargedCredits": 10,
+      "billingStatus": "CHARGED"
+    },
+    "result": {
+      "source": "DATAFORSEO_TRIPADVISOR_REVIEWS",
+      "target": "Hotel_Review-g60763-d23462501-Reviews-Example.html",
+      "items": [
+        {
+          "reviewId": "ta-sample-001",
+          "title": "Quiet room",
+          "text": "The room was quiet and check-in was quick.",
+          "language": "en",
+          "rating": 4
+        }
+      ],
+      "missing": [],
+      "sampledAt": 1795528800000,
+      "locationCode": 1023191,
+      "languageCode": null
+    }
+  },
+  "ts": "1795528801000",
+  "time": "2026-11-24 21:00:01",
+  "cost": "1000",
+  "traceId": null
+}

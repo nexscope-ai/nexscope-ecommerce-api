@@ -1,0 +1,12 @@
+{
+  "slug": "seo-domain-technologies",
+  "name": "Domain Technologies",
+  "platform": "seo",
+  "category": "pages-websites",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/api/skill-api/v1/skills/seo-domain-technologies/run",
+  "payload": "payloads/seo-domain-technologies.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/seo-domain-technologies?co-from=github-ecommerce-api"
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "seo-naver-serp",
+  "name": "NAVER Organic SERP",
+  "platform": "seo",
+  "category": "search-results-rankings",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/api/skill-api/v1/skills/seo-naver-serp/run",
+  "payload": "payloads/seo-naver-serp.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/seo-naver-serp?co-from=github-ecommerce-api"
+}

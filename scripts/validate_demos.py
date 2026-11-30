@@ -42,8 +42,8 @@ def main():
             assert config['mode'] in ('mcp', 'rest'), slug
             if config['mode'] == 'mcp':
                 assert config['mcpToolName'] and config['endpoint'].endswith('/mcp'), slug
-    assert len(files) == 257, len(files)
-    assert source_count == {'repository catalog': 196, 'live API Docs': 61}, source_count
+    assert len(files) == 279, len(files)
+    assert source_count == {'repository catalog': 218, 'live API Docs': 61}, source_count
     assert len(list(DEMOS.rglob('request.json'))) == 61
     print(f'PASS: {len(files)} unique demo pages; {source_count}; payloads and links checked.')
 

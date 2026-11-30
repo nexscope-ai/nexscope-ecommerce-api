@@ -1,0 +1,18 @@
+{
+  "type": "object",
+  "properties": {
+    "task_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "productRef": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    }
+  },
+  "required": [
+    "task_id",
+    "productRef"
+  ],
+  "additionalProperties": false
+}

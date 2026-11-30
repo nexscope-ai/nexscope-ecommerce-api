@@ -1,0 +1,12 @@
+{
+  "slug": "seo-web-brand-mentions",
+  "name": "Web Brand Mentions",
+  "platform": "seo",
+  "category": "pages-websites",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/api/skill-api/v1/skills/seo-web-brand-mentions/run",
+  "payload": "payloads/seo-web-brand-mentions.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/seo-web-brand-mentions?co-from=github-ecommerce-api"
+}

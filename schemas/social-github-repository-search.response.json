@@ -1,0 +1,151 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "properties": {
+            "platform": {
+              "type": "string"
+            },
+            "resourceStatus": {
+              "type": "string"
+            },
+            "usage": {
+              "type": "object"
+            },
+            "data": {
+              "additionalProperties": false,
+              "properties": {
+                "hasMore": {
+                  "type": "boolean"
+                },
+                "pageSize": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "page": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "incompleteResults": {
+                  "type": "boolean"
+                },
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "url": {
+                        "type": "string"
+                      },
+                      "forks": {
+                        "type": "integer",
+                        "minimum": 0
+                      },
+                      "language": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "updatedAt": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "stars": {
+                        "type": "integer",
+                        "minimum": 0
+                      },
+                      "description": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "fullName": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "fullName",
+                      "url",
+                      "description",
+                      "language",
+                      "updatedAt",
+                      "stars",
+                      "forks"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "totalCount": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              },
+              "required": [
+                "totalCount",
+                "incompleteResults",
+                "page",
+                "pageSize",
+                "hasMore",
+                "items"
+              ],
+              "type": "object"
+            }
+          },
+          "type": "object",
+          "required": [
+            "platform",
+            "resourceStatus",
+            "data",
+            "usage"
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

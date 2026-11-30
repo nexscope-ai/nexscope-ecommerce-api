@@ -1,0 +1,12 @@
+{
+  "slug": "seo-domain-whois",
+  "name": "Domain Whois Overview",
+  "platform": "seo",
+  "category": "pages-websites",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/api/skill-api/v1/skills/seo-domain-whois/run",
+  "payload": "payloads/seo-domain-whois.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/seo-domain-whois?co-from=github-ecommerce-api"
+}
