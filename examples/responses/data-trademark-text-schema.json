@@ -1,0 +1,36 @@
+{
+  "data": {
+    "upstreamRequestId": "example-request",
+    "data": {
+      "code": "OK",
+      "message": "success",
+      "request_id": "example-request",
+      "data": {
+        "release_version": "v1.0.4",
+        "output_contract": {
+          "version": "business_compact_v2"
+        },
+        "supported_regions": [
+          "US",
+          "EM",
+          "WO",
+          "CA",
+          "AU",
+          "GB",
+          "DE",
+          "CN",
+          "BR"
+        ],
+        "profile_only_regions": [
+          "RU"
+        ]
+      }
+    }
+  },
+  "code": 0,
+  "msg": "ok",
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
+}

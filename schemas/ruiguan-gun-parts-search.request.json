@@ -1,18 +1,17 @@
 {
   "type": "object",
-  "description": "Request parameters documented by ecommerce.ruiguan-gun-parts-search.",
-  "fields": [
-    {
-      "name": "imageUrl",
+  "properties": {
+    "imageUrl": {
       "type": "string",
-      "required": true,
-      "description": "URL of the product image to inspect (maximum 1,000 characters)",
-      "example": "https://m.media-amazon.com/images/I/719mRAn2VrL._AC_SL1500_.jpg",
-      "constraints": {}
+      "description": "Public HTTP(S) image URL up to 1000 characters. Provide a URL to the image, without credentials or a fragment.",
+      "maxLength": 1000,
+      "minLength": 1,
+      "pattern": "^[Hh][Tt][Tt][Pp][Ss]?://[^/?#@\\s]+(?:[/?][^#\\s]*)?$",
+      "format": "uri"
     }
-  ],
-  "example": {
-    "imageUrl": "https://m.media-amazon.com/images/I/719mRAn2VrL._AC_SL1500_.jpg"
   },
-  "jsonSchema": null
+  "required": [
+    "imageUrl"
+  ],
+  "additionalProperties": true
 }

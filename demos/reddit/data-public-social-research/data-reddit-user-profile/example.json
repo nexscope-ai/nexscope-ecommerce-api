@@ -1,0 +1,12 @@
+{
+  "slug": "data-reddit-user-profile",
+  "name": "Reddit User Profile API",
+  "platform": "reddit",
+  "category": "data-public-social-research",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/reddit/userProfile",
+  "payload": "payloads/data-reddit-user-profile.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/data-reddit-user-profile?co-from=github-ecommerce-api"
+}

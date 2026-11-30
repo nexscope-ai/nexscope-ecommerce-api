@@ -1,0 +1,22 @@
+{
+  "type": "object",
+  "properties": {
+    "target": {
+      "type": "string",
+      "description": "Public post URL or ID.",
+      "minLength": 1,
+      "maxLength": 2048,
+      "pattern": "\\S"
+    },
+    "options": {
+      "type": "object",
+      "properties": {},
+      "additionalProperties": false,
+      "description": "Optional parameters for this operation."
+    }
+  },
+  "required": [
+    "target"
+  ],
+  "additionalProperties": false
+}

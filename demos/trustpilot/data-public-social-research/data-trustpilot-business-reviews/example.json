@@ -1,0 +1,12 @@
+{
+  "slug": "data-trustpilot-business-reviews",
+  "name": "Trustpilot Business Reviews API",
+  "platform": "trustpilot",
+  "category": "data-public-social-research",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/trustpilot/businessReviews",
+  "payload": "payloads/data-trustpilot-business-reviews.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/data-trustpilot-business-reviews?co-from=github-ecommerce-api"
+}

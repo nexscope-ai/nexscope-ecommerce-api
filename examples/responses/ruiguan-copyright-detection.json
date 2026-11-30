@@ -1,14 +1,22 @@
 {
-  "total": 1,
-  "data": [
-    {
-      "subRadarResult": 1,
-      "copyrightUrl": "https://example.com/image.jpg",
-      "troCase": false,
-      "troHolder": false
-    }
-  ],
-  "detectId": "example-id",
-  "columns": [],
-  "costToken": 1
+  "data": {
+    "total": 1,
+    "data": [
+      {
+        "subRadarResult": 1,
+        "copyrightUrl": "https://example.com/image.jpg",
+        "troCase": false,
+        "troHolder": false
+      }
+    ],
+    "detectId": "example-id",
+    "columns": [],
+    "costToken": 1
+  },
+  "code": 0,
+  "msg": null,
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
 }

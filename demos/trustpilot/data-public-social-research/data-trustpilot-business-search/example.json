@@ -1,0 +1,12 @@
+{
+  "slug": "data-trustpilot-business-search",
+  "name": "Trustpilot Business Search API",
+  "platform": "trustpilot",
+  "category": "data-public-social-research",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/trustpilot/businessSearch",
+  "payload": "payloads/data-trustpilot-business-search.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/data-trustpilot-business-search?co-from=github-ecommerce-api"
+}

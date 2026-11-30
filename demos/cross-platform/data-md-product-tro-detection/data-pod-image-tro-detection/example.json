@@ -1,0 +1,12 @@
+{
+  "slug": "data-pod-image-tro-detection",
+  "name": "Print-on-Demand Image IP Search API",
+  "platform": "cross-platform",
+  "category": "data-md-product-tro-detection",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/ai/podImageTroDetect",
+  "payload": "payloads/data-pod-image-tro-detection.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/data-pod-image-tro-detection?co-from=github-ecommerce-api"
+}

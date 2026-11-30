@@ -1,0 +1,298 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "data": {
+              "type": [
+                "object",
+                "null"
+              ],
+              "properties": {
+                "type": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "description": "Provider-defined result field."
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "commentsCount": {
+                  "anyOf": [
+                    {
+                      "type": [
+                        "number",
+                        "null"
+                      ],
+                      "description": "Provider-defined result field."
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "comments": {
+                  "anyOf": [
+                    {
+                      "type": "array",
+                      "description": "Public comments or reviews."
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "pagination": {
+                  "anyOf": [
+                    {
+                      "type": "object",
+                      "description": "Continuation flags and opaque cursors."
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              },
+              "description": "Public platform result, or null when the source has no data."
+            },
+            "meta": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "requestId": {
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "description": "Provider request identifier."
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "durationMs": {
+                      "anyOf": [
+                        {
+                          "type": "integer",
+                          "description": "Provider lookup duration in milliseconds."
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costTime": {
+              "anyOf": [
+                {
+                  "type": "integer",
+                  "description": "Service processing duration in milliseconds."
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pointCost": {
+              "type": "number",
+              "description": "Provider points for this response. Nexscope credit settlement uses the gateway token cost.",
+              "minimum": 0
+            },
+            "billing": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "unitPrice": {
+                      "anyOf": [
+                        {
+                          "type": "number",
+                          "description": "Provider points per metered result."
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "billedCount": {
+                      "anyOf": [
+                        {
+                          "type": "integer",
+                          "description": "Count of metered result records."
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "pointCost": {
+                      "anyOf": [
+                        {
+                          "type": "number",
+                          "description": "Provider points for the request."
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "ruleVersion": {
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "description": "Provider metering rule version."
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "counts": {
+                      "anyOf": [
+                        {
+                          "type": "object",
+                          "properties": {
+                            "primaryCount": {
+                              "anyOf": [
+                                {
+                                  "type": "integer",
+                                  "description": "Primary records."
+                                },
+                                {
+                                  "type": "null"
+                                }
+                              ]
+                            },
+                            "rootCommentCount": {
+                              "anyOf": [
+                                {
+                                  "type": "integer",
+                                  "description": "Top-level comments."
+                                },
+                                {
+                                  "type": "null"
+                                }
+                              ]
+                            },
+                            "replyCount": {
+                              "anyOf": [
+                                {
+                                  "type": "integer",
+                                  "description": "Replies."
+                                },
+                                {
+                                  "type": "null"
+                                }
+                              ]
+                            },
+                            "includedWorkCount": {
+                              "anyOf": [
+                                {
+                                  "type": "integer",
+                                  "description": "Associated works."
+                                },
+                                {
+                                  "type": "null"
+                                }
+                              ]
+                            },
+                            "includedRootCommentCount": {
+                              "anyOf": [
+                                {
+                                  "type": "integer",
+                                  "description": "Associated comments."
+                                },
+                                {
+                                  "type": "null"
+                                }
+                              ]
+                            },
+                            "includedReplyCount": {
+                              "anyOf": [
+                                {
+                                  "type": "integer",
+                                  "description": "Associated replies."
+                                },
+                                {
+                                  "type": "null"
+                                }
+                              ]
+                            }
+                          }
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "data",
+            "pointCost"
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

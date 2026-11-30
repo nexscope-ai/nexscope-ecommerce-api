@@ -1,14 +1,4 @@
 {
-  "required": [
-    "code",
-    "msg",
-    "data",
-    "ts",
-    "time",
-    "cost",
-    "traceId"
-  ],
-  "type": "object",
   "properties": {
     "data": {
       "anyOf": [
@@ -459,12 +449,18 @@
                                       "example": "06"
                                     },
                                     "label_zh": {
-                                      "type": "string",
+                                      "type": [
+                                        "string",
+                                        "null"
+                                      ],
                                       "description": "Source Chinese label; missing/null stays unknown.",
                                       "example": null
                                     },
                                     "label_en": {
-                                      "type": "string",
+                                      "type": [
+                                        "string",
+                                        "null"
+                                      ],
                                       "description": "Source English label; missing/null stays unknown.",
                                       "example": null
                                     }
@@ -790,5 +786,15 @@
         "null"
       ]
     }
-  }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
 }

@@ -1,0 +1,12 @@
+{
+  "slug": "data-tiktok-engagement-stats",
+  "name": "TikTok Engagement Statistics API",
+  "platform": "tiktok",
+  "category": "data-public-social-research",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/tiktok/engagementStats",
+  "payload": "payloads/data-tiktok-engagement-stats.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/data-tiktok-engagement-stats?co-from=github-ecommerce-api"
+}

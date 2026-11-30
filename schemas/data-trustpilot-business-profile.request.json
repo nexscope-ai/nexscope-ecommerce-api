@@ -1,0 +1,27 @@
+{
+  "type": "object",
+  "properties": {
+    "target": {
+      "type": "string",
+      "description": "Trustpilot review page URL, merchant domain, or merchant website URL.",
+      "minLength": 1,
+      "maxLength": 2048,
+      "pattern": "\\S"
+    },
+    "options": {
+      "type": "object",
+      "properties": {
+        "includeTopics": {
+          "type": "boolean",
+          "description": "Include the business review topics."
+        }
+      },
+      "additionalProperties": false,
+      "description": "Optional parameters for this operation."
+    }
+  },
+  "required": [
+    "target"
+  ],
+  "additionalProperties": false
+}

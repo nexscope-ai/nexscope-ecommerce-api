@@ -1,0 +1,12 @@
+{
+  "slug": "data-pinterest-engagement-stats",
+  "name": "Pinterest Engagement Statistics API",
+  "platform": "pinterest",
+  "category": "data-public-social-research",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/pinterest/engagementStats",
+  "payload": "payloads/data-pinterest-engagement-stats.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/data-pinterest-engagement-stats?co-from=github-ecommerce-api"
+}

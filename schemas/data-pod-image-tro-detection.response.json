@@ -1,0 +1,306 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "checkId": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Detection identifier."
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "status": {
+              "type": "string",
+              "description": "Completion status."
+            },
+            "resultStatus": {
+              "type": "string",
+              "description": "Business result status."
+            },
+            "checkMode": {
+              "type": "string",
+              "description": "Detection mode."
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Display type."
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "total": {
+              "anyOf": [
+                {
+                  "type": "integer",
+                  "description": "Number of candidates."
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "results": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "ipType": {
+                    "anyOf": [
+                      {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "Candidate IP type."
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "text": {
+                    "anyOf": [
+                      {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "Trademark text or title."
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "ipOwner": {
+                    "anyOf": [
+                      {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "Rights holder."
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "regNo": {
+                    "anyOf": [
+                      {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "Registration number; keep the exact source string."
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "plaintiffName": {
+                    "anyOf": [
+                      {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "Plaintiff name, when available."
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "lastCaseDocket": {
+                    "anyOf": [
+                      {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "Latest court docket, when available."
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "lastCaseDateFiled": {
+                    "anyOf": [
+                      {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "Latest filing date, when available."
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "plaintiffId": {
+                    "anyOf": [
+                      {
+                        "type": [
+                          "integer",
+                          "null"
+                        ],
+                        "description": "Plaintiff identifier, when available."
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "caseId": {
+                    "anyOf": [
+                      {
+                        "type": [
+                          "integer",
+                          "null"
+                        ],
+                        "description": "Case identifier, when available."
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "numberOfCases": {
+                    "anyOf": [
+                      {
+                        "type": [
+                          "integer",
+                          "null"
+                        ],
+                        "description": "Number of related cases, when available."
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "ipAssetUrls": {
+                    "anyOf": [
+                      {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        },
+                        "description": "Candidate evidence image URLs."
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "normalizedScore": {
+                    "anyOf": [
+                      {
+                        "type": "number",
+                        "description": "Similarity score, not a legal probability.",
+                        "minimum": 0,
+                        "maximum": 1
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                }
+              },
+              "description": "Similar IP candidates. An empty array is a successful result."
+            },
+            "columns": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  },
+                  "description": "Display column metadata."
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costToken": {
+              "anyOf": [
+                {
+                  "type": "integer",
+                  "description": "Provider token cost, if present in the response body."
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "status",
+            "resultStatus",
+            "checkMode",
+            "results"
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

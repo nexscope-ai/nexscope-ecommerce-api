@@ -13,16 +13,37 @@ SIF_ENDPOINTS = {'design-similarity-search': 'https://api.nexscope.ai/ai/designS
 
 PROCUREMENT_ENDPOINTS = {'1688-authorize-url': 'https://api.nexscope.ai/alibaba1688/authorizeUrl', '1688-authorized-stores': 'https://api.nexscope.ai/alibaba1688/authorizedStores', '1688-receive-address-list': 'https://api.nexscope.ai/alibaba1688/receiveAddressList', '1688-sku': 'https://api.nexscope.ai/alibaba1688/sku', '1688-order-preview': 'https://api.nexscope.ai/alibaba1688/orderPreview', '1688-create-order': 'https://api.nexscope.ai/alibaba1688/createOrder', '1688-payment-url': 'https://api.nexscope.ai/alibaba1688/paymentUrl', '1688-order-status': 'https://api.nexscope.ai/alibaba1688/orderStatus', '1688-logistics': 'https://api.nexscope.ai/alibaba1688/logistics', '1688-logistics-trace': 'https://api.nexscope.ai/alibaba1688/logisticsTrace', '1688-confirm-receive': 'https://api.nexscope.ai/alibaba1688/confirmReceive', '1688-cancel-order': 'https://api.nexscope.ai/alibaba1688/cancelOrder', '1688-invoice-amount': 'https://api.nexscope.ai/alibaba1688/invoiceAmount', '1688-invoice-apply': 'https://api.nexscope.ai/alibaba1688/invoiceApply'}
 
+RESEARCH_ENDPOINTS = {
+    'data-facebook-engagement-stats': 'https://api.nexscope.ai/facebook/engagementStats',
+    'data-instagram-engagement-stats': 'https://api.nexscope.ai/instagram/engagementStats',
+    'data-pinterest-engagement-stats': 'https://api.nexscope.ai/pinterest/engagementStats',
+    'data-pinterest-pin-comments': 'https://api.nexscope.ai/pinterest/pinComments',
+    'data-pinterest-profile': 'https://api.nexscope.ai/pinterest/profile',
+    'data-pod-image-tro-detection': 'https://api.nexscope.ai/ai/podImageTroDetect',
+    'data-reddit-engagement-stats': 'https://api.nexscope.ai/reddit/engagementStats',
+    'data-reddit-user-activity': 'https://api.nexscope.ai/reddit/userActivity',
+    'data-reddit-user-profile': 'https://api.nexscope.ai/reddit/userProfile',
+    'data-threads-engagement-stats': 'https://api.nexscope.ai/threads/engagementStats',
+    'data-tiktok-engagement-stats': 'https://api.nexscope.ai/tiktok/engagementStats',
+    'data-trademark-text-detection': 'https://api.nexscope.ai/ai/trademarkTextDetect',
+    'data-trademark-text-schema': 'https://api.nexscope.ai/ai/trademarkTextSchema',
+    'data-trustpilot-business-profile': 'https://api.nexscope.ai/trustpilot/businessProfile',
+    'data-trustpilot-business-reviews': 'https://api.nexscope.ai/trustpilot/businessReviews',
+    'data-trustpilot-business-search': 'https://api.nexscope.ai/trustpilot/businessSearch',
+    'data-x-engagement-stats': 'https://api.nexscope.ai/x/engagementStats',
+    'data-youtube-engagement-stats': 'https://api.nexscope.ai/youtube/engagementStats',
+}
+
 def validate():
     catalog = json.loads((ROOT / 'catalog/apis.json').read_text(encoding='utf-8'))
     apis = catalog['apis']
-    assert len(apis) == catalog['count'] == 433
-    assert len({a['slug'] for a in apis}) == 433
-    assert Counter(a['family'] for a in apis) == catalog['counts'] == {'data': 380, 'creative': 53}
+    assert len(apis) == catalog['count'] == 451
+    assert len({a['slug'] for a in apis}) == 451
+    assert Counter(a['family'] for a in apis) == catalog['counts'] == {'data': 398, 'creative': 53}
     assert Counter(a['category'] for a in apis) == {c['name']: c['count'] for c in catalog['categories']}
-    assert len(catalog['categories']) == 27
+    assert len(catalog['categories']) == 28
     scoped = [api for api in apis if 'demo' in api]
-    assert len(scoped) == 22 and sum(api['asyncTask'] for api in scoped) == 14
+    assert len(scoped) == 40 and sum(api['asyncTask'] for api in scoped) == 14
     spapi = [api for api in apis if api['slug'].startswith('amazon-sp-api-')]
     assert len(spapi) == 159 and len({api['endpoint'] for api in spapi}) == 159
     assert sum(api['slug'].startswith('amazon-sp-api-auth-') for api in spapi) == 5
@@ -35,6 +56,7 @@ def validate():
         slug = api['slug']
         assert re.fullmatch(r'[a-z0-9-]+', slug)
         expected = PROCUREMENT_ENDPOINTS.get(slug, SIF_ENDPOINTS.get(slug, WOO_ENDPOINTS.get(slug, f'https://api.nexscope.ai/api/skill-api/v1/skills/{slug}/run')))
+        expected = RESEARCH_ENDPOINTS.get(slug, expected)
         if slug == 'social-github-repository-search':
             assert api['endpoint'] == 'https://api.nexscope.ai/social/github/search/repositories'
         elif not slug.startswith('amazon-sp-api-'):
@@ -68,7 +90,7 @@ def validate():
             for url in re.findall(r'https://www\.nexscope\.ai/[^\s)]+', text):
                 attribution = 'co-from=cline' if path == ROOT / 'llms-install.md' else 'co-from=github-ecommerce-api'
                 assert attribution in url, (path, url)
-    print('PASS: 433 APIs, 27 categories, 433 docs, 866 definitions, 433 payloads, 433 response fixtures; links and attribution checked.')
+    print('PASS: 451 APIs, 28 categories, 451 docs, 902 definitions, 451 payloads, 451 response fixtures; links and attribution checked.')
 
 if __name__ == '__main__':
     validate()

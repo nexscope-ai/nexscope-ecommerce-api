@@ -18,15 +18,15 @@ Execution: synchronous; inspect the response envelope and business fields docume
 
 ## Request parameters
 
-| Name | Type | Required | Description | Constraints |
-|---|---|---|---|---|
-| `imageUrl` | string | Yes | Product image URL or Base64-encoded image data (maximum 1,000 characters) | {} |
-| `topNumber` | integer | Yes | Maximum number of YOLO bounding boxes to return (default 5, maximum 100). The actual result count may be lower | {} |
-| `productTitle` | string | No | Product title used for context-aware detection (maximum 1,000 characters) | {} |
-| `trademarkName` | string | No | Possible graphic-logo name used to narrow the search (maximum 1,000 characters) | {} |
-| `regions` | string | No | Comma-separated country or region codes to inspect. Defaults to all regions. Supported values: US (United States), WO (WIPO), ES (Spain), GB (United Kingdom), DE (Germany), IT (Italy), CA (Canada), MX (Mexico), EM (European Union), AU (Australia), FR (France), JP (Japan), TR (Turkey), BX (Benelux), and CN (China) | {} |
-| `enableLocalizing` | boolean | No | Whether to enable image cropping (default false) | {} |
-| `enableRadar` | boolean | No | Whether to enable radar monitoring (default true) | {} |
+| Name | Type | Required | Description |
+|---|---|---|---|
+| `imageUrl` | string | Yes | Public HTTP(S) image URL up to 1000 characters. Provide a URL to the image, without credentials or a fragment. |
+| `topNumber` | integer | Yes | Returns the maximum number of YOLO coordinates, ranging from 1-100; the actual number returned may be less than the number of parameters passed |
+| `productTitle` | string | No | Product title, used for context-aware detection, max 1000 characters |
+| `trademarkName` | string | No | Possible graphic logo names, used to narrow the search scope, maximum 1000 characters |
+| `regions` | string | No | Country/region codes to be detected, separate with commas if multiple. If not transmitted, all countries will be detected by default. Optional values: `US`, `WO`, `ES`, `GB`, `DE`, `IT`, `CA`, `MX`, `EM`, `AU`, `FR`, `JP`, `TR`, `BX`, `CN` |
+| `enableLocalizing` | boolean | No | Whether to enable image cutting |
+| `enableRadar` | boolean | No | Whether to enable radar monitoring |
 
 The table summarizes the published fields. Consult the full request definition for nested objects, alternatives, and conditional requirements.
 
@@ -46,51 +46,50 @@ bash examples/curl/run.sh ruiguan-trademark-graphic-detection request.json
 
 ```json
 {
-  "enableRadar": false,
-  "regions": "US",
-  "imageUrl": "https://m.media-amazon.com/images/I/719mRAn2VrL._AC_SL1500_.jpg",
-  "topNumber": 10,
-  "enableLocalizing": false
+  "imageUrl": "https://example.com/product-image.jpg",
+  "topNumber": 5,
+  "regions": "US,EM",
+  "enableRadar": true
 }
 ```
 
 ## Response
 
-Follow the response envelope and field paths in the current official API reference linked above. HTTP 200 alone does not establish business success; when the response includes `code`, check that it is `0` before reading `data`. For asynchronous APIs, distinguish the submission receipt from the final task result and follow the documented task polling contract. The response example below is a historical definition-service fixture; it has not been reconciled with the current HTTP response envelope and must not be used to infer top-level field paths.
+Follow the response envelope and field paths in the current official API reference linked above. HTTP 200 alone does not establish business success; when the response includes `code`, check that it is `0` before reading `data`. For asynchronous APIs, distinguish the submission receipt from the final task result and follow the documented task polling contract. The response example below shows the published Nexscope HTTP envelope.
 
 ### Published response example
 
 ```json
 {
-  "boundingBoxCount": 1,
-  "total": 1,
-  "data": [
-    {
-      "image": "https://example.com/image.jpg",
-      "niceClass": [],
-      "similarity": 1,
-      "registrationDate": "2026-01-01",
-      "bid": "example-id",
-      "applicationDate": "2026-01-01"
-    }
-  ],
-  "detectId": "example-id",
-  "columns": [],
-  "costToken": 1
+  "data": {
+    "boundingBoxCount": 0,
+    "radarResult": null,
+    "total": 0,
+    "data": [],
+    "detectId": "example-graphic-detection",
+    "columns": [],
+    "type": "table"
+  },
+  "code": 0,
+  "msg": "ok",
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
 }
 ```
 
 ## Full definitions
 
-- [Request definition](../../schemas/ruiguan-trademark-graphic-detection.request.json) — field-descriptors
-- [Response definition](../../schemas/ruiguan-trademark-graphic-detection.response.json) — field-descriptors
+- [Request definition](../../schemas/ruiguan-trademark-graphic-detection.request.json) — json-schema
+- [Response definition](../../schemas/ruiguan-trademark-graphic-detection.response.json) — json-schema
 - [Editable request sample](../../payloads/ruiguan-trademark-graphic-detection.json)
 - [Response fixture](../../examples/responses/ruiguan-trademark-graphic-detection.json)
 
-Some source definitions use field descriptors rather than JSON Schema; these are preserved and labeled rather than presented as strict validation schemas.
+The linked JSON Schemas describe the public request and HTTP response.
 
 ## MCP
 
 Tool name: `nexscope_ruiguan_trademark_graphic_detection`. See [MCP integration](../calling-apis.md#mcp).
 
-Source retrieved: 2026-09-10. See [source and validation notes](../source-notes.md).
+Contract verified: 2026-11-30. See [source and validation notes](../source-notes.md).

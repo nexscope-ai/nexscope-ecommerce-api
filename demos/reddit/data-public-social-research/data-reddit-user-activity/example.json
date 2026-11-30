@@ -1,0 +1,12 @@
+{
+  "slug": "data-reddit-user-activity",
+  "name": "Reddit User Activity API",
+  "platform": "reddit",
+  "category": "data-public-social-research",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/reddit/userActivity",
+  "payload": "payloads/data-reddit-user-activity.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/data-reddit-user-activity?co-from=github-ecommerce-api"
+}

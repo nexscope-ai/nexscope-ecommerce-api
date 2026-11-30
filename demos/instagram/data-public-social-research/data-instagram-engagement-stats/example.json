@@ -1,0 +1,12 @@
+{
+  "slug": "data-instagram-engagement-stats",
+  "name": "Instagram Engagement Statistics API",
+  "platform": "instagram",
+  "category": "data-public-social-research",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/instagram/engagementStats",
+  "payload": "payloads/data-instagram-engagement-stats.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/data-instagram-engagement-stats?co-from=github-ecommerce-api"
+}

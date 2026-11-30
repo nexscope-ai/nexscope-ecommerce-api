@@ -1,0 +1,12 @@
+{
+  "slug": "data-facebook-engagement-stats",
+  "name": "Facebook Engagement Statistics API",
+  "platform": "facebook",
+  "category": "data-public-social-research",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/facebook/engagementStats",
+  "payload": "payloads/data-facebook-engagement-stats.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/data-facebook-engagement-stats?co-from=github-ecommerce-api"
+}

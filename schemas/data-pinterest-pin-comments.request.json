@@ -1,0 +1,36 @@
+{
+  "type": "object",
+  "properties": {
+    "target": {
+      "type": "string",
+      "description": "Public Pin URL or numeric Pin ID.",
+      "minLength": 1,
+      "maxLength": 2048,
+      "pattern": "\\S"
+    },
+    "options": {
+      "type": "object",
+      "properties": {
+        "maxPages": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5,
+          "description": "Maximum provider pages for this request. Default is 1."
+        },
+        "cursor": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Opaque continuation cursor from the previous response."
+        }
+      },
+      "additionalProperties": false,
+      "description": "Optional parameters for this operation."
+    }
+  },
+  "required": [
+    "target"
+  ],
+  "additionalProperties": false
+}

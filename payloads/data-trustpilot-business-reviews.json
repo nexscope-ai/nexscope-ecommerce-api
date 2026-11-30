@@ -1,0 +1,6 @@
+{
+  "target": "https://www.trustpilot.com/review/trustpilot.com",
+  "options": {
+    "maxPages": 1
+  }
+}

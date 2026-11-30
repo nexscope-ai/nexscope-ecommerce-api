@@ -1,10 +1,10 @@
 {
   "data": {
     "data": {
-      "code": "OK",
       "request_id": "req_example",
+      "code": "OK",
+      "message": "success",
       "data": {
-        "total": 1,
         "candidates": [
           {
             "design_registration_id": "DSR:euipo_design:001694860-0001",
@@ -53,9 +53,9 @@
               "EM"
             ]
           }
-        ]
-      },
-      "message": "success"
+        ],
+        "total": 1
+      }
     }
   },
   "code": 0,

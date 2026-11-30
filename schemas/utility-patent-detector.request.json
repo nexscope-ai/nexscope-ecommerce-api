@@ -1,45 +1,44 @@
 {
   "type": "object",
-  "description": "Request parameters documented by ecommerce.utility-patent-detector.",
-  "fields": [
-    {
-      "name": "productTitle",
+  "properties": {
+    "productTitle": {
       "type": "string",
-      "required": true,
-      "description": "Product title, max 1000 characters",
-      "example": "Magnetic phone case with ring stand",
-      "constraints": {}
+      "description": "Product title, maximum 1000 characters",
+      "maxLength": 1000,
+      "minLength": 1,
+      "pattern": "\\S"
     },
-    {
-      "name": "productDescription",
+    "productDescription": {
       "type": "string",
-      "required": true,
       "description": "Product description, max 1000 characters",
-      "example": "A protective smartphone case with a magnetic ring stand and shockproof corners.",
-      "constraints": {}
+      "maxLength": 1000,
+      "minLength": 1,
+      "pattern": "\\S"
     },
-    {
-      "name": "region",
+    "region": {
       "type": "string",
-      "required": true,
-      "description": "Country/region code(s) where the product is intended for sale, multiple separated by commas. Currently supports US. Default US",
-      "example": "US",
-      "constraints": {}
+      "description": "Target market. Currently only US is supported.",
+      "default": "US",
+      "maxLength": 1000,
+      "minLength": 1,
+      "pattern": "\\S",
+      "enum": [
+        "US"
+      ]
     },
-    {
-      "name": "topNumber",
+    "topNumber": {
       "type": "integer",
-      "required": true,
-      "description": "Number of results to recall, range: 10--200, default 100",
-      "example": 10,
-      "constraints": {}
+      "description": "Recall quantity, range 10-200",
+      "default": 100,
+      "minimum": 10,
+      "maximum": 200
     }
-  ],
-  "example": {
-    "productTitle": "Magnetic phone case with ring stand",
-    "region": "US",
-    "productDescription": "A protective smartphone case with a magnetic ring stand and shockproof corners.",
-    "topNumber": 10
   },
-  "jsonSchema": null
+  "required": [
+    "productTitle",
+    "productDescription",
+    "region",
+    "topNumber"
+  ],
+  "additionalProperties": true
 }

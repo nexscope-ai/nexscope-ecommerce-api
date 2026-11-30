@@ -1,0 +1,16 @@
+{
+  "data": {
+    "data": null,
+    "pointCost": 0,
+    "billing": {
+      "billedCount": 0,
+      "pointCost": 0
+    }
+  },
+  "code": 0,
+  "msg": null,
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
+}

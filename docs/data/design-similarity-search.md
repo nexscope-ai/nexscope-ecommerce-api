@@ -24,6 +24,7 @@ Calling the API consumes account credits under the existing pricing, caching and
 | `imageBase64` | string | Pure Base64 image bytes, 16–20971520 characters; omit imageUrl. |
 | `title` | string | Optional image context, 1–4096 trimmed characters; not a standalone text query. |
 | `topK` | integer | Candidate limit, 1–200; default 20. |
+| `semanticRerank` | boolean | Optional. Default `false`. Set to `true` to request semantic reranking and preserve the returned order. |
 | `regions` | array | Up to 64 distinct two-letter region codes, e.g. US or EM; use EM for EU. |
 | `jurisdictionCodes` | array | Up to 32 distinct source codes of 2–8 letters; intersects regions when both are supplied. |
 | `topLoc` | array | Up to 32 distinct two-digit Locarno prefixes; preserve leading zeros. |
@@ -40,9 +41,10 @@ The [full request schema](../../schemas/design-similarity-search.request.json) d
 
 ```json
 {
+  "imageUrl": "https://example.com/product.png",
+  "semanticRerank": true,
   "topK": 20,
-  "title": "Bottle",
-  "imageUrl": "https://example.com/product.png"
+  "title": "Bottle"
 }
 ```
 
@@ -105,10 +107,10 @@ This is the production Catalog's illustrative response, not a newly executed que
 {
   "data": {
     "data": {
-      "code": "OK",
       "request_id": "req_example",
+      "code": "OK",
+      "message": "success",
       "data": {
-        "total": 1,
         "candidates": [
           {
             "design_registration_id": "DSR:euipo_design:001694860-0001",
@@ -157,9 +159,9 @@ This is the production Catalog's illustrative response, not a newly executed que
               "EM"
             ]
           }
-        ]
-      },
-      "message": "success"
+        ],
+        "total": 1
+      }
     }
   },
   "code": 0,

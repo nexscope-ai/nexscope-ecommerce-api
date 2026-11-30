@@ -1,426 +1,244 @@
 {
-  "type": "object",
-  "description": "Returns the documented upstream API response directly without an additional wrapper.",
-  "fields": [
-    {
-      "name": "total",
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "total": {
+              "anyOf": [
+                {
+                  "type": "integer",
+                  "description": "Total number of patent records returned"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "data": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Patent list (see patent objects below for details)",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "applicationNumber": {
+                        "type": "string",
+                        "description": "Patent application number"
+                      },
+                      "publicationNumber": {
+                        "type": "string",
+                        "description": "Patent publication number"
+                      },
+                      "patentProd": {
+                        "type": "string",
+                        "description": "Patent title (English)"
+                      },
+                      "patentProdCn": {
+                        "type": "string",
+                        "description": "Patent title (Chinese)"
+                      },
+                      "similarity": {
+                        "type": "string",
+                        "description": "Similarity between patent and product pictures (0-1)"
+                      },
+                      "patentImageUrl": {
+                        "type": "string",
+                        "description": "The URL of the patent drawing that is most similar to the product image"
+                      },
+                      "images": {
+                        "type": "array",
+                        "description": "Patent picture list",
+                        "items": {}
+                      },
+                      "abstracts": {
+                        "type": "string",
+                        "description": "Patent abstract"
+                      },
+                      "specification": {
+                        "type": "string",
+                        "description": "patent specification"
+                      },
+                      "inventors": {
+                        "type": "array",
+                        "description": "List of inventors",
+                        "items": {}
+                      },
+                      "applicants": {
+                        "type": "array",
+                        "description": "Applicant list",
+                        "items": {}
+                      },
+                      "applicantAddresses": {
+                        "type": "array",
+                        "description": "Applicant address",
+                        "items": {}
+                      },
+                      "troCase": {
+                        "type": "boolean",
+                        "description": "Do you have a history of TRO rights protection?"
+                      },
+                      "troHolder": {
+                        "type": "boolean",
+                        "description": "Is it the patent of the TRO right holder?"
+                      },
+                      "radarResult": {
+                        "type": "object",
+                        "description": "AI radar analysis results",
+                        "properties": {
+                          "same": {
+                            "type": "boolean",
+                            "description": "Is it suspected of infringement?"
+                          },
+                          "exp": {
+                            "type": "string",
+                            "description": "Expected Description (Radar Determination Instructions)"
+                          }
+                        }
+                      },
+                      "patentLoc": {
+                        "type": "string",
+                        "description": "LOC classification of the patent, multiple separated by commas"
+                      },
+                      "locOneInfo": {
+                        "type": "string",
+                        "description": "LOC Level 1 Details"
+                      },
+                      "locTwoInfo": {
+                        "type": "string",
+                        "description": "LOC Level 2 Details"
+                      },
+                      "patentValidity": {
+                        "type": "string",
+                        "description": "patent validity"
+                      },
+                      "applicationDate": {
+                        "type": "string",
+                        "description": "Patent application date"
+                      },
+                      "publicationDate": {
+                        "type": "string",
+                        "description": "Patent disclosure date"
+                      },
+                      "grantDate": {
+                        "type": "string",
+                        "description": "Patent grant date"
+                      },
+                      "estimatedDueDate": {
+                        "type": "string",
+                        "description": "Estimated maturity date"
+                      },
+                      "registrationOfficeCode": {
+                        "type": "string",
+                        "description": "Patent Registration and Reception Office"
+                      },
+                      "patentFamily": {
+                        "type": "array",
+                        "description": "List of patent families",
+                        "items": {}
+                      },
+                      "globalPatentId": {
+                        "type": "string",
+                        "description": "Global Patent ID"
+                      },
+                      "globalImageId": {
+                        "type": "string",
+                        "description": "ID of the patent image"
+                      },
+                      "isSketchText": {
+                        "type": "string",
+                        "description": "Is it a line drawing?"
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "columns": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Rendered column definitions",
+                  "items": {}
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costToken": {
+              "anyOf": [
+                {
+                  "type": "integer",
+                  "description": "Consume token"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Rendering style"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "additionalProperties": true,
+          "required": []
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
       "type": "integer",
-      "required": false,
-      "description": "Total number of patent records returned",
-      "example": 1,
-      "constraints": {}
+      "description": "0 means accepted or successful; nonzero is a platform error."
     },
-    {
-      "name": "data",
-      "type": "array",
-      "required": false,
-      "description": "Patent records; see the patent fields below",
-      "example": [],
-      "constraints": {}
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
     },
-    {
-      "name": "columns",
-      "type": "array",
-      "required": false,
-      "description": "Column definitions used for rendering",
-      "example": [],
-      "constraints": {}
-    },
-    {
-      "name": "costToken",
-      "type": "integer",
-      "required": false,
-      "description": "Tokens consumed",
-      "example": 1,
-      "constraints": {}
-    },
-    {
-      "name": "type",
+    "ts": {
       "type": "string",
-      "required": false,
-      "description": "Rendering style",
-      "example": null,
-      "constraints": {}
+      "description": "Epoch milliseconds."
     },
-    {
-      "name": "data[].applicationNumber",
+    "time": {
       "type": "string",
-      "required": false,
-      "description": "Patent application number",
-      "example": null,
-      "constraints": {}
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
     },
-    {
-      "name": "data[].publicationNumber",
+    "cost": {
       "type": "string",
-      "required": false,
-      "description": "Patent publication number",
-      "example": null,
-      "constraints": {}
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
     },
-    {
-      "name": "data[].patentProd",
-      "type": "string",
-      "required": false,
-      "description": "Patent title in English",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "data[].patentProdCn",
-      "type": "string",
-      "required": false,
-      "description": "Patent title in Chinese",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "data[].similarity",
-      "type": "string",
-      "required": false,
-      "description": "Similarity between the patent and product image (0-1)",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "data[].patentImageUrl",
-      "type": "string",
-      "required": false,
-      "description": "URL of the patent drawing most similar to the product image",
-      "example": "https://example.com/image.jpg",
-      "constraints": {}
-    },
-    {
-      "name": "data[].images",
-      "type": "array",
-      "required": false,
-      "description": "Patent image URLs",
-      "example": [],
-      "constraints": {}
-    },
-    {
-      "name": "data[].abstracts",
-      "type": "string",
-      "required": false,
-      "description": "Patent abstract",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "data[].specification",
-      "type": "string",
-      "required": false,
-      "description": "Patent specification",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "data[].inventors",
-      "type": "array",
-      "required": false,
-      "description": "Inventors",
-      "example": [],
-      "constraints": {}
-    },
-    {
-      "name": "data[].applicants",
-      "type": "array",
-      "required": false,
-      "description": "Applicants",
-      "example": [],
-      "constraints": {}
-    },
-    {
-      "name": "data[].applicantAddresses",
-      "type": "array",
-      "required": false,
-      "description": "Applicant addresses",
-      "example": [],
-      "constraints": {}
-    },
-    {
-      "name": "data[].troCase",
-      "type": "boolean",
-      "required": false,
-      "description": "Whether the patent has a history of TRO enforcement",
-      "example": false,
-      "constraints": {}
-    },
-    {
-      "name": "data[].troHolder",
-      "type": "boolean",
-      "required": false,
-      "description": "Whether the patent belongs to a TRO rights holder",
-      "example": false,
-      "constraints": {}
-    },
-    {
-      "name": "data[].radarResult",
-      "type": "object",
-      "required": false,
-      "description": "AI radar analysis result",
-      "example": {},
-      "constraints": {}
-    },
-    {
-      "name": "radarResult.same",
-      "type": "boolean",
-      "required": false,
-      "description": "Whether infringement is suspected",
-      "example": false,
-      "constraints": {}
-    },
-    {
-      "name": "radarResult.exp",
-      "type": "string",
-      "required": false,
-      "description": "Radar decision explanation",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "data[].patentLoc",
-      "type": "string",
-      "required": false,
-      "description": "LOC classifications for the patent, separated by commas",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "data[].locOneInfo",
-      "type": "string",
-      "required": false,
-      "description": "Top-level LOC details",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "data[].locTwoInfo",
-      "type": "string",
-      "required": false,
-      "description": "Second-level LOC details",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "data[].patentValidity",
-      "type": "string",
-      "required": false,
-      "description": "Patent validity",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "data[].applicationDate",
-      "type": "string",
-      "required": false,
-      "description": "Patent application date",
-      "example": "2026-01-01",
-      "constraints": {}
-    },
-    {
-      "name": "data[].publicationDate",
-      "type": "string",
-      "required": false,
-      "description": "Patent publication date",
-      "example": "2026-01-01",
-      "constraints": {}
-    },
-    {
-      "name": "data[].grantDate",
-      "type": "string",
-      "required": false,
-      "description": "Patent grant date",
-      "example": "2026-01-01",
-      "constraints": {}
-    },
-    {
-      "name": "data[].estimatedDueDate",
-      "type": "string",
-      "required": false,
-      "description": "Estimated expiration date",
-      "example": "2026-01-01",
-      "constraints": {}
-    },
-    {
-      "name": "data[].registrationOfficeCode",
-      "type": "string",
-      "required": false,
-      "description": "Patent registration office",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "data[].patentFamily",
-      "type": "array",
-      "required": false,
-      "description": "Patent family",
-      "example": [],
-      "constraints": {}
-    },
-    {
-      "name": "data[].globalPatentId",
-      "type": "string",
-      "required": false,
-      "description": "Global patent ID",
-      "example": "example-id",
-      "constraints": {}
-    },
-    {
-      "name": "data[].globalImageId",
-      "type": "string",
-      "required": false,
-      "description": "Patent image ID",
-      "example": "example-id",
-      "constraints": {}
-    },
-    {
-      "name": "data[].isSketchText",
-      "type": "string",
-      "required": false,
-      "description": "Whether the image is a line drawing",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "errcode",
-      "type": "integer",
-      "required": false,
-      "description": "Upstream status code returned by the provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "errmsg",
-      "type": "string",
-      "required": false,
-      "description": "Upstream status message returned by the provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "code",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific status code.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "msg",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific status message.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "message",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific message.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "title",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific response title.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "sourceType",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific source platform type.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "sourceTool",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific source tool name.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "costTime",
-      "type": "integer",
-      "required": false,
-      "description": "Execution time reported by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "page",
-      "type": "integer",
-      "required": false,
-      "description": "Current page returned by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "pageSize",
-      "type": "integer",
-      "required": false,
-      "description": "Page size returned by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "pageItemCount",
-      "type": "integer",
-      "required": false,
-      "description": "Item count on the current page returned by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "totalPage",
-      "type": "integer",
-      "required": false,
-      "description": "Total page count returned by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "dataSnapshotMonth",
-      "type": "string",
-      "required": false,
-      "description": "Data snapshot month returned by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    }
-  ],
-  "example": {
-    "total": 1,
-    "data": [
-      {
-        "patentImageUrl": "https://example.com/image.jpg",
-        "images": [],
-        "inventors": [],
-        "applicants": [],
-        "applicantAddresses": [],
-        "troCase": false,
-        "troHolder": false,
-        "radarResult": {},
-        "applicationDate": "2026-01-01",
-        "publicationDate": "2026-01-01",
-        "grantDate": "2026-01-01",
-        "estimatedDueDate": "2026-01-01",
-        "patentFamily": [],
-        "globalPatentId": "example-id",
-        "globalImageId": "example-id"
-      }
-    ],
-    "columns": [],
-    "costToken": 1,
-    "radarResult": {
-      "same": false
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
     }
   },
-  "jsonSchema": null
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
 }

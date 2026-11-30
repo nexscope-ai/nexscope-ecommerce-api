@@ -1,0 +1,12 @@
+{
+  "slug": "data-pinterest-profile",
+  "name": "Pinterest Profile Details API",
+  "platform": "pinterest",
+  "category": "data-public-social-research",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/pinterest/profile",
+  "payload": "payloads/data-pinterest-profile.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/data-pinterest-profile?co-from=github-ecommerce-api"
+}

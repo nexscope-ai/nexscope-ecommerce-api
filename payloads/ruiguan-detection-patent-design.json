@@ -1,10 +1,10 @@
 {
+  "productTitle": "Magnetic phone case",
+  "patentStatus": "1,0",
+  "queryMode": "physical",
   "productDescription": "A protective smartphone case with a magnetic ring stand and shockproof corners.",
   "topNumber": 10,
   "regions": "US",
   "enableRadar": false,
-  "imageUrl": "https://m.media-amazon.com/images/I/719mRAn2VrL._AC_SL1500_.jpg",
-  "productTitle": "Magnetic phone case",
-  "patentStatus": "1,0",
-  "queryMode": "physical"
+  "imageUrl": "https://m.media-amazon.com/images/I/719mRAn2VrL._AC_SL1500_.jpg"
 }

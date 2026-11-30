@@ -18,18 +18,18 @@ Execution: synchronous; inspect the response envelope and business fields docume
 
 ## Request parameters
 
-| Name | Type | Required | Description | Constraints |
-|---|---|---|---|---|
-| `imageUrl` | string | Yes | Product image URL used for comparison with the patent database (maximum 1,000 characters) | {} |
-| `queryMode` | string | Yes | Search mode: physical for product-photo search, line for line-drawing search, or hybrid for combined search. Maximum 1,000 characters | {} |
-| `topNumber` | integer | Yes | Number of patents to return (maximum 100) | {} |
-| `regions` | string | No | Country or region codes where the product is sold, separated by commas, for example US,EU,CN. Supported values: US, EU, CN, JP, KR, DE, GB, FR, IT, AU, CA, BR, MX, IN, TH, SE, CH, IE, IL, DK, NZ, AT, BX, FI, and WO. Maximum 1,000 characters | {} |
-| `productTitle` | string | No | Product title used to provide additional search context (maximum 1,000 characters) | {} |
-| `productDescription` | string | No | Product description used to provide additional search context (maximum 1,000 characters) | {} |
-| `patentStatus` | string | No | Patent-validity filter: 1 for active patents, 0 for inactive patents, or 1,0 for all patents. Maximum 1,000 characters | {} |
-| `enableRadar` | boolean | No | Whether to enable AI radar analysis for potential infringement | {} |
-| `topLoc` | string | No | Top-level LOC classes to search, for example 06,07. Pattern: ^(0[1-9]\ | {} |
-| `sourceLanguage` | string | No | Source-language code used to translate content into English, for example zh-CN. Leave empty when the text is already English. Maximum 1,000 characters | {} |
+| Name | Type | Required | Description |
+|---|---|---|---|
+| `imageUrl` | string | Yes | Public HTTP(S) image URL up to 1000 characters. Provide a URL to the image, without credentials or a fragment. |
+| `queryMode` | string | Yes | Image search mode. Use physical photos, line drawings or hybrid retrieval. |
+| `topNumber` | integer | Yes | Number of recalled patents, maximum 100 |
+| `regions` | string | No | The country/region codes where the product is sold, separated by commas when selecting multiple items. support `US`, `EU`, `CN`, `JP`, `KR`, `DE`, `GB`, `FR`, `IT`, `AU`, `CA`, `BR`, `MX`, `IN`, `TH`, `SE`, `CH`, `IE`, `IL`, `DK`, `NZ`, `AT`, `BX`, `FI`, `WO`, max. 1000 characters |
+| `productTitle` | string | No | Product title, used to supplement search context, maximum 1000 characters |
+| `productDescription` | string | No | Product description, used to supplement search context, maximum 1000 characters |
+| `patentStatus` | string | No | Patent validity filter: `1` (valid patent), `0` (invalidated patent), `1,0` (all), maximum 1000 characters |
+| `enableRadar` | boolean | No | Whether to enable radar chart (AI infringement determination analysis) |
+| `topLoc` | string | No | First-level Locarno classes 01 through 32, comma-separated, or ALL. Omit to use predicted classes. |
+| `sourceLanguage` | string | No | The original language code needs to be marked for uniform translation into English, such as `zh-CN`; when the text is in English, just pass it empty, the maximum length is 1000 characters |
 
 The table summarizes the published fields. Consult the full request definition for nested objects, alternatives, and conditional requirements.
 
@@ -49,64 +49,71 @@ bash examples/curl/run.sh ruiguan-detection-patent-design request.json
 
 ```json
 {
+  "productTitle": "Magnetic phone case",
+  "patentStatus": "1,0",
+  "queryMode": "physical",
   "productDescription": "A protective smartphone case with a magnetic ring stand and shockproof corners.",
   "topNumber": 10,
   "regions": "US",
   "enableRadar": false,
-  "imageUrl": "https://m.media-amazon.com/images/I/719mRAn2VrL._AC_SL1500_.jpg",
-  "productTitle": "Magnetic phone case",
-  "patentStatus": "1,0",
-  "queryMode": "physical"
+  "imageUrl": "https://m.media-amazon.com/images/I/719mRAn2VrL._AC_SL1500_.jpg"
 }
 ```
 
 ## Response
 
-Follow the response envelope and field paths in the current official API reference linked above. HTTP 200 alone does not establish business success; when the response includes `code`, check that it is `0` before reading `data`. For asynchronous APIs, distinguish the submission receipt from the final task result and follow the documented task polling contract. The response example below is a historical definition-service fixture; it has not been reconciled with the current HTTP response envelope and must not be used to infer top-level field paths.
+Follow the response envelope and field paths in the current official API reference linked above. HTTP 200 alone does not establish business success; when the response includes `code`, check that it is `0` before reading `data`. For asynchronous APIs, distinguish the submission receipt from the final task result and follow the documented task polling contract. The response example below shows the published Nexscope HTTP envelope.
 
 ### Published response example
 
 ```json
 {
-  "total": 1,
-  "data": [
-    {
-      "patentImageUrl": "https://example.com/image.jpg",
-      "images": [],
-      "inventors": [],
-      "applicants": [],
-      "applicantAddresses": [],
-      "troCase": false,
-      "troHolder": false,
-      "radarResult": {},
-      "applicationDate": "2026-01-01",
-      "publicationDate": "2026-01-01",
-      "grantDate": "2026-01-01",
-      "estimatedDueDate": "2026-01-01",
-      "patentFamily": [],
-      "globalPatentId": "example-id",
-      "globalImageId": "example-id"
-    }
-  ],
-  "columns": [],
-  "costToken": 1,
-  "radarResult": {
-    "same": false
-  }
+  "data": {
+    "total": 1,
+    "data": [
+      {
+        "patentImageUrl": "https://example.com/image.jpg",
+        "images": [],
+        "inventors": [],
+        "applicants": [],
+        "applicantAddresses": [],
+        "troCase": false,
+        "troHolder": false,
+        "radarResult": {
+          "same": false
+        },
+        "applicationDate": "2026-01-01",
+        "publicationDate": "2026-01-01",
+        "grantDate": "2026-01-01",
+        "estimatedDueDate": "2026-01-01",
+        "patentFamily": [],
+        "globalPatentId": "example-id",
+        "globalImageId": "example-id"
+      }
+    ],
+    "columns": [],
+    "costToken": 1
+  },
+  "code": 0,
+  "msg": null,
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
 }
 ```
 
 ## Full definitions
 
-- [Request definition](../../schemas/ruiguan-detection-patent-design.request.json) — field-descriptors
-- [Response definition](../../schemas/ruiguan-detection-patent-design.response.json) — field-descriptors
+- [Request definition](../../schemas/ruiguan-detection-patent-design.request.json) — json-schema
+- [Response definition](../../schemas/ruiguan-detection-patent-design.response.json) — json-schema
 - [Editable request sample](../../payloads/ruiguan-detection-patent-design.json)
 - [Response fixture](../../examples/responses/ruiguan-detection-patent-design.json)
 
-Some source definitions use field descriptors rather than JSON Schema; these are preserved and labeled rather than presented as strict validation schemas.
+The linked JSON Schemas describe the public request and HTTP response.
 
 ## MCP
 
 Tool name: `nexscope_ruiguan_detection_patent_design`. See [MCP integration](../calling-apis.md#mcp).
 
-Source retrieved: 2026-09-10. See [source and validation notes](../source-notes.md).
+Contract verified: 2026-11-30. See [source and validation notes](../source-notes.md).

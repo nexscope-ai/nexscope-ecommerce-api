@@ -1,7 +1,6 @@
 {
-  "enableRadar": false,
-  "regions": "US",
-  "imageUrl": "https://m.media-amazon.com/images/I/719mRAn2VrL._AC_SL1500_.jpg",
-  "topNumber": 10,
-  "enableLocalizing": false
+  "imageUrl": "https://example.com/product-image.jpg",
+  "topNumber": 5,
+  "regions": "US,EM",
+  "enableRadar": true
 }

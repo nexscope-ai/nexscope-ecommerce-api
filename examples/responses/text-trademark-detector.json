@@ -1,27 +1,17 @@
 {
-  "total": 1,
-  "data": [
-    {
-      "region": "US",
-      "score": 1,
-      "highestModeScore": 1,
-      "isFamous": false,
-      "isAmazonBrand": false,
-      "isActiveHolder": false,
-      "isCompatibility": false,
-      "isCommonSense": false,
-      "niceClass": [],
-      "originalTextMatches": []
-    }
-  ],
-  "detectId": "example-id",
-  "columns": [],
-  "blacklistTrademarks": [],
-  "whitelistTrademarks": [],
-  "costToken": 1,
-  "blacklisttrademarks": [
-    {
-      "region": "US"
-    }
-  ]
+  "data": {
+    "data": [],
+    "detectId": "example-text-detection",
+    "columns": [],
+    "blacklistTrademarks": [],
+    "type": "table",
+    "whitelistTrademarks": [],
+    "textTrademarkRadar": "0"
+  },
+  "code": 0,
+  "msg": "ok",
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
 }

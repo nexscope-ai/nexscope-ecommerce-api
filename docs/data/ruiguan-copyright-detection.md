@@ -18,11 +18,11 @@ Execution: synchronous; inspect the response envelope and business fields docume
 
 ## Request parameters
 
-| Name | Type | Required | Description | Constraints |
-|---|---|---|---|---|
-| `imageUrl` | string | Yes | URL of the copyrighted image to inspect (maximum 1,000 characters) | {} |
-| `topNumber` | integer | Yes | Maximum number of matches to return (default 100, minimum 10, maximum 200) | {} |
-| `enableRadar` | boolean | Yes | Whether to enable radar detection (default true) | {} |
+| Name | Type | Required | Description |
+|---|---|---|---|
+| `imageUrl` | string | Yes | Public HTTP(S) image URL up to 1000 characters. Provide a URL to the image, without credentials or a fragment. |
+| `topNumber` | integer | Yes | Recall quantity, range 10-200 |
+| `enableRadar` | boolean | Yes | Whether to enable radar detection |
 
 The table summarizes the published fields. Consult the full request definition for nested objects, alternatives, and conditional requirements.
 
@@ -42,46 +42,54 @@ bash examples/curl/run.sh ruiguan-copyright-detection request.json
 
 ```json
 {
-  "imageUrl": "https://m.media-amazon.com/images/I/719mRAn2VrL._AC_SL1500_.jpg",
   "enableRadar": false,
-  "topNumber": 10
+  "topNumber": 10,
+  "imageUrl": "https://m.media-amazon.com/images/I/719mRAn2VrL._AC_SL1500_.jpg"
 }
 ```
 
 ## Response
 
-Follow the response envelope and field paths in the current official API reference linked above. HTTP 200 alone does not establish business success; when the response includes `code`, check that it is `0` before reading `data`. For asynchronous APIs, distinguish the submission receipt from the final task result and follow the documented task polling contract. The response example below is a historical definition-service fixture; it has not been reconciled with the current HTTP response envelope and must not be used to infer top-level field paths.
+Follow the response envelope and field paths in the current official API reference linked above. HTTP 200 alone does not establish business success; when the response includes `code`, check that it is `0` before reading `data`. For asynchronous APIs, distinguish the submission receipt from the final task result and follow the documented task polling contract. The response example below shows the published Nexscope HTTP envelope.
 
 ### Published response example
 
 ```json
 {
-  "total": 1,
-  "data": [
-    {
-      "subRadarResult": 1,
-      "copyrightUrl": "https://example.com/image.jpg",
-      "troCase": false,
-      "troHolder": false
-    }
-  ],
-  "detectId": "example-id",
-  "columns": [],
-  "costToken": 1
+  "data": {
+    "total": 1,
+    "data": [
+      {
+        "subRadarResult": 1,
+        "copyrightUrl": "https://example.com/image.jpg",
+        "troCase": false,
+        "troHolder": false
+      }
+    ],
+    "detectId": "example-id",
+    "columns": [],
+    "costToken": 1
+  },
+  "code": 0,
+  "msg": null,
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
 }
 ```
 
 ## Full definitions
 
-- [Request definition](../../schemas/ruiguan-copyright-detection.request.json) — field-descriptors
-- [Response definition](../../schemas/ruiguan-copyright-detection.response.json) — field-descriptors
+- [Request definition](../../schemas/ruiguan-copyright-detection.request.json) — json-schema
+- [Response definition](../../schemas/ruiguan-copyright-detection.response.json) — json-schema
 - [Editable request sample](../../payloads/ruiguan-copyright-detection.json)
 - [Response fixture](../../examples/responses/ruiguan-copyright-detection.json)
 
-Some source definitions use field descriptors rather than JSON Schema; these are preserved and labeled rather than presented as strict validation schemas.
+The linked JSON Schemas describe the public request and HTTP response.
 
 ## MCP
 
 Tool name: `nexscope_ruiguan_copyright_detection`. See [MCP integration](../calling-apis.md#mcp).
 
-Source retrieved: 2026-09-10. See [source and validation notes](../source-notes.md).
+Contract verified: 2026-11-30. See [source and validation notes](../source-notes.md).

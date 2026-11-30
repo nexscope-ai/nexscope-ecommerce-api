@@ -100,27 +100,27 @@ This is the production Catalog's illustrative response, not a newly executed que
 {
   "data": {
     "data": {
-      "code": "OK",
       "data": {
+        "returned": 1,
         "items": [
           {
-            "simple_legal_status": "inactive",
-            "design_registration_id": "DSR:wipo_hague:EMID.001431738-0001",
-            "as_of_date": "2026-10-09",
             "holder_names": [
               "Example holder"
             ],
+            "as_of_date": "2026-10-09",
+            "design_registration_id": "DSR:wipo_hague:EMID.001431738-0001",
+            "simple_legal_status": "inactive",
+            "primary_identifier": "001431738",
+            "image_count": 5,
+            "has_readable_image": 1,
+            "title_en": "Bottles",
             "designer_names": [
               "Example designer"
-            ],
-            "title_en": "Bottles",
-            "has_readable_image": 1,
-            "image_count": 5,
-            "primary_identifier": "001431738"
+            ]
           }
-        ],
-        "returned": 1
+        ]
       },
+      "code": "OK",
       "request_id": "example-request"
     }
   },

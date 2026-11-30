@@ -1,0 +1,12 @@
+{
+  "slug": "data-threads-engagement-stats",
+  "name": "Threads Engagement Statistics API",
+  "platform": "threads",
+  "category": "data-public-social-research",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/threads/engagementStats",
+  "payload": "payloads/data-threads-engagement-stats.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/data-threads-engagement-stats?co-from=github-ecommerce-api"
+}

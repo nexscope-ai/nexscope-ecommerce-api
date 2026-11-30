@@ -1,0 +1,79 @@
+{
+  "type": "object",
+  "properties": {
+    "target": {
+      "type": "string",
+      "description": "Trustpilot review page URL, merchant domain, or merchant website URL.",
+      "minLength": 1,
+      "maxLength": 2048,
+      "pattern": "\\S"
+    },
+    "options": {
+      "type": "object",
+      "properties": {
+        "maxPages": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5,
+          "description": "Maximum provider pages for this request. Default is 1."
+        },
+        "cursor": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Opaque continuation cursor from the previous response."
+        },
+        "sort": {
+          "type": "string",
+          "description": "Review ordering. Defaults to recency."
+        },
+        "languages": {
+          "type": "string",
+          "description": "Review language filter, such as en or de. Defaults to all."
+        },
+        "stars": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5,
+          "description": "Filter by one rating from 1 through 5."
+        },
+        "date": {
+          "type": "string",
+          "enum": [
+            "last30days",
+            "last3months",
+            "last6months",
+            "last12months"
+          ],
+          "description": "Filter by review age."
+        },
+        "topics": {
+          "oneOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "maxItems": 10
+            },
+            {
+              "type": "string"
+            }
+          ],
+          "description": "Up to ten topic IDs as an array or a comma-separated string. All supplied topics must match.",
+          "type": [
+            "array",
+            "string"
+          ]
+        }
+      },
+      "additionalProperties": false,
+      "description": "Optional parameters for this operation."
+    }
+  },
+  "required": [
+    "target"
+  ],
+  "additionalProperties": false
+}

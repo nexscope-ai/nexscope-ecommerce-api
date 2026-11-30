@@ -1,36 +1,31 @@
 {
   "type": "object",
-  "description": "Request parameters documented by ecommerce.ruiguan-copyright-detection.",
-  "fields": [
-    {
-      "name": "imageUrl",
+  "properties": {
+    "imageUrl": {
       "type": "string",
-      "required": true,
-      "description": "URL of the copyrighted image to inspect (maximum 1,000 characters)",
-      "example": "https://m.media-amazon.com/images/I/719mRAn2VrL._AC_SL1500_.jpg",
-      "constraints": {}
+      "description": "Public HTTP(S) image URL up to 1000 characters. Provide a URL to the image, without credentials or a fragment.",
+      "maxLength": 1000,
+      "minLength": 1,
+      "pattern": "^[Hh][Tt][Tt][Pp][Ss]?://[^/?#@\\s]+(?:[/?][^#\\s]*)?$",
+      "format": "uri"
     },
-    {
-      "name": "topNumber",
+    "topNumber": {
       "type": "integer",
-      "required": true,
-      "description": "Maximum number of matches to return (default 100, minimum 10, maximum 200)",
-      "example": 10,
-      "constraints": {}
+      "description": "Recall quantity, range 10-200",
+      "default": 100,
+      "minimum": 10,
+      "maximum": 200
     },
-    {
-      "name": "enableRadar",
+    "enableRadar": {
       "type": "boolean",
-      "required": true,
-      "description": "Whether to enable radar detection (default true)",
-      "example": false,
-      "constraints": {}
+      "description": "Whether to enable radar detection",
+      "default": true
     }
-  ],
-  "example": {
-    "imageUrl": "https://m.media-amazon.com/images/I/719mRAn2VrL._AC_SL1500_.jpg",
-    "enableRadar": false,
-    "topNumber": 10
   },
-  "jsonSchema": null
+  "required": [
+    "imageUrl",
+    "topNumber",
+    "enableRadar"
+  ],
+  "additionalProperties": true
 }

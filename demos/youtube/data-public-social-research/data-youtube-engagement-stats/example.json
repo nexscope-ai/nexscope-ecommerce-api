@@ -1,0 +1,12 @@
+{
+  "slug": "data-youtube-engagement-stats",
+  "name": "YouTube Engagement Statistics API",
+  "platform": "youtube",
+  "category": "data-public-social-research",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/youtube/engagementStats",
+  "payload": "payloads/data-youtube-engagement-stats.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/data-youtube-engagement-stats?co-from=github-ecommerce-api"
+}

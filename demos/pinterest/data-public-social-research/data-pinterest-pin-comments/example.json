@@ -1,0 +1,12 @@
+{
+  "slug": "data-pinterest-pin-comments",
+  "name": "Pinterest Pin Comments API",
+  "platform": "pinterest",
+  "category": "data-public-social-research",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/pinterest/pinComments",
+  "payload": "payloads/data-pinterest-pin-comments.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/data-pinterest-pin-comments?co-from=github-ecommerce-api"
+}

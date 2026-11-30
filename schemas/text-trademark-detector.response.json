@@ -1,370 +1,261 @@
 {
-  "type": "object",
-  "description": "Returns the documented upstream API response directly without an additional wrapper.",
-  "fields": [
-    {
-      "name": "total",
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "total": {
+              "anyOf": [
+                {
+                  "type": "integer",
+                  "description": "Number of matched trademark records"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "data": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Trademark list (flattened), each element contains the fields below",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "trademarkName": {
+                        "type": "string",
+                        "description": "Trademark word"
+                      },
+                      "region": {
+                        "type": "string",
+                        "description": "Country code"
+                      },
+                      "score": {
+                        "type": "integer",
+                        "description": "risk score"
+                      },
+                      "highestModeScore": {
+                        "type": "integer",
+                        "description": "Maximum risk score, range 0-5"
+                      },
+                      "trademarksStatus": {
+                        "type": "string",
+                        "description": "Highest scoring trademark word status"
+                      },
+                      "regionStatus": {
+                        "type": "string",
+                        "description": "Trademark status in matching regions"
+                      },
+                      "holder": {
+                        "type": "string",
+                        "description": "rights holder"
+                      },
+                      "applicationNumber": {
+                        "type": "string",
+                        "description": "Application number"
+                      },
+                      "registrationNumber": {
+                        "type": "string",
+                        "description": "Registration number"
+                      },
+                      "isFamous": {
+                        "type": "boolean",
+                        "description": "Is it a famous trademark?"
+                      },
+                      "isAmazonBrand": {
+                        "type": "boolean",
+                        "description": "Is it an Amazon hot search brand?"
+                      },
+                      "isActiveHolder": {
+                        "type": "boolean",
+                        "description": "Are you an active rights defender?"
+                      },
+                      "isCompatibility": {
+                        "type": "boolean",
+                        "description": "Compatibility"
+                      },
+                      "isCommonSense": {
+                        "type": "boolean",
+                        "description": "Is it a common word?"
+                      },
+                      "niceClass": {
+                        "type": "array",
+                        "description": "Nice Classification",
+                        "items": {}
+                      },
+                      "originalTextMatches": {
+                        "type": "array",
+                        "description": "The original word that triggered the match",
+                        "items": {}
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "detectId": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Interface call ID"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "columns": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Rendered column definitions",
+                  "items": {}
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "blacklistTrademarks": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Blacklisted trademarks detected in text",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "trademark": {
+                        "type": "string",
+                        "description": "Trade name"
+                      },
+                      "region": {
+                        "type": "string",
+                        "description": "Country code"
+                      },
+                      "note": {
+                        "type": "string",
+                        "description": "Remarks"
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "whitelistTrademarks": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Whitelisted (safe) trademarks detected in text",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "trademark": {
+                        "type": "string",
+                        "description": "Trade name"
+                      },
+                      "region": {
+                        "type": "string",
+                        "description": "Country code"
+                      },
+                      "note": {
+                        "type": "string",
+                        "description": "Remarks"
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "textTrademarkRadar": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Product risk level: `0` is low risk, `1` is pending manual verification, and `2` is high risk"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costToken": {
+              "anyOf": [
+                {
+                  "type": "integer",
+                  "description": "Consume token"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Rendering style"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "additionalProperties": true,
+          "required": []
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
       "type": "integer",
-      "required": false,
-      "description": "Number of matched trademark records",
-      "example": 1,
-      "constraints": {}
+      "description": "0 means accepted or successful; nonzero is a platform error."
     },
-    {
-      "name": "data",
-      "type": "array",
-      "required": false,
-      "description": "Trademark list (flattened), each element contains the following fields",
-      "example": [],
-      "constraints": {}
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
     },
-    {
-      "name": "detectId",
+    "ts": {
       "type": "string",
-      "required": false,
-      "description": "API call ID",
-      "example": "example-id",
-      "constraints": {}
+      "description": "Epoch milliseconds."
     },
-    {
-      "name": "columns",
-      "type": "array",
-      "required": false,
-      "description": "Rendered column definitions",
-      "example": [],
-      "constraints": {}
-    },
-    {
-      "name": "blacklistTrademarks",
-      "type": "array",
-      "required": false,
-      "description": "Blacklisted trademarks detected in the text",
-      "example": [],
-      "constraints": {}
-    },
-    {
-      "name": "whitelistTrademarks",
-      "type": "array",
-      "required": false,
-      "description": "Whitelisted (safe) trademarks detected in the text",
-      "example": [],
-      "constraints": {}
-    },
-    {
-      "name": "data[].textTrademarkRadar",
+    "time": {
       "type": "string",
-      "required": false,
-      "description": "Product risk level: \"0\" = low risk, \"1\" = pending manual review, \"2\" = high risk",
-      "example": null,
-      "constraints": {}
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
     },
-    {
-      "name": "costToken",
-      "type": "integer",
-      "required": false,
-      "description": "Token cost",
-      "example": 1,
-      "constraints": {}
-    },
-    {
-      "name": "type",
+    "cost": {
       "type": "string",
-      "required": false,
-      "description": "Render style",
-      "example": null,
-      "constraints": {}
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
     },
-    {
-      "name": "data[].trademarkName",
-      "type": "string",
-      "required": false,
-      "description": "Trademark word",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "data[].region",
-      "type": "string",
-      "required": false,
-      "description": "Country/region code",
-      "example": "US",
-      "constraints": {}
-    },
-    {
-      "name": "data[].score",
-      "type": "integer",
-      "required": false,
-      "description": "Risk score",
-      "example": 1,
-      "constraints": {}
-    },
-    {
-      "name": "data[].highestModeScore",
-      "type": "integer",
-      "required": false,
-      "description": "Highest risk score (range 0-5)",
-      "example": 1,
-      "constraints": {}
-    },
-    {
-      "name": "data[].trademarksStatus",
-      "type": "string",
-      "required": false,
-      "description": "Status of the highest-score trademark word",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "data[].regionStatus",
-      "type": "string",
-      "required": false,
-      "description": "Trademark status in the matched region",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "data[].holder",
-      "type": "string",
-      "required": false,
-      "description": "Rights holder",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "data[].applicationNumber",
-      "type": "string",
-      "required": false,
-      "description": "Application number",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "data[].registrationNumber",
-      "type": "string",
-      "required": false,
-      "description": "Registration number",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "data[].isFamous",
-      "type": "boolean",
-      "required": false,
-      "description": "Whether it is a famous trademark",
-      "example": false,
-      "constraints": {}
-    },
-    {
-      "name": "data[].isAmazonBrand",
-      "type": "boolean",
-      "required": false,
-      "description": "Whether it is an Amazon hot search brand",
-      "example": false,
-      "constraints": {}
-    },
-    {
-      "name": "data[].isActiveHolder",
-      "type": "boolean",
-      "required": false,
-      "description": "Whether the holder is an active enforcer",
-      "example": false,
-      "constraints": {}
-    },
-    {
-      "name": "data[].isCompatibility",
-      "type": "boolean",
-      "required": false,
-      "description": "Whether it is compatibility",
-      "example": false,
-      "constraints": {}
-    },
-    {
-      "name": "data[].isCommonSense",
-      "type": "boolean",
-      "required": false,
-      "description": "Whether it is a common word",
-      "example": false,
-      "constraints": {}
-    },
-    {
-      "name": "data[].niceClass",
-      "type": "array",
-      "required": false,
-      "description": "Nice classification",
-      "example": [],
-      "constraints": {}
-    },
-    {
-      "name": "data[].originalTextMatches",
-      "type": "array",
-      "required": false,
-      "description": "Original matched trigger words",
-      "example": [],
-      "constraints": {}
-    },
-    {
-      "name": "blacklisttrademarks[].trademark",
-      "type": "string",
-      "required": false,
-      "description": "Trademark name",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "blacklisttrademarks[].region",
-      "type": "string",
-      "required": false,
-      "description": "Country/region code",
-      "example": "US",
-      "constraints": {}
-    },
-    {
-      "name": "blacklisttrademarks[].note",
-      "type": "string",
-      "required": false,
-      "description": "Remarks",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "errcode",
-      "type": "integer",
-      "required": false,
-      "description": "Upstream status code returned by the provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "errmsg",
-      "type": "string",
-      "required": false,
-      "description": "Upstream status message returned by the provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "code",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific status code.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "msg",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific status message.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "message",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific message.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "title",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific response title.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "sourceType",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific source platform type.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "sourceTool",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific source tool name.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "costTime",
-      "type": "integer",
-      "required": false,
-      "description": "Execution time reported by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "page",
-      "type": "integer",
-      "required": false,
-      "description": "Current page returned by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "pageSize",
-      "type": "integer",
-      "required": false,
-      "description": "Page size returned by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "pageItemCount",
-      "type": "integer",
-      "required": false,
-      "description": "Item count on the current page returned by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "totalPage",
-      "type": "integer",
-      "required": false,
-      "description": "Total page count returned by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "dataSnapshotMonth",
-      "type": "string",
-      "required": false,
-      "description": "Data snapshot month returned by the upstream provider.",
-      "example": null,
-      "constraints": {}
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
     }
-  ],
-  "example": {
-    "total": 1,
-    "data": [
-      {
-        "region": "US",
-        "score": 1,
-        "highestModeScore": 1,
-        "isFamous": false,
-        "isAmazonBrand": false,
-        "isActiveHolder": false,
-        "isCompatibility": false,
-        "isCommonSense": false,
-        "niceClass": [],
-        "originalTextMatches": []
-      }
-    ],
-    "detectId": "example-id",
-    "columns": [],
-    "blacklistTrademarks": [],
-    "whitelistTrademarks": [],
-    "costToken": 1,
-    "blacklisttrademarks": [
-      {
-        "region": "US"
-      }
-    ]
   },
-  "jsonSchema": null
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
 }

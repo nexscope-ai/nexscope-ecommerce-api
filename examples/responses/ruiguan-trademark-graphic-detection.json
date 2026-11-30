@@ -1,17 +1,17 @@
 {
-  "boundingBoxCount": 1,
-  "total": 1,
-  "data": [
-    {
-      "image": "https://example.com/image.jpg",
-      "niceClass": [],
-      "similarity": 1,
-      "registrationDate": "2026-01-01",
-      "bid": "example-id",
-      "applicationDate": "2026-01-01"
-    }
-  ],
-  "detectId": "example-id",
-  "columns": [],
-  "costToken": 1
+  "data": {
+    "boundingBoxCount": 0,
+    "radarResult": null,
+    "total": 0,
+    "data": [],
+    "detectId": "example-graphic-detection",
+    "columns": [],
+    "type": "table"
+  },
+  "code": 0,
+  "msg": "ok",
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
 }

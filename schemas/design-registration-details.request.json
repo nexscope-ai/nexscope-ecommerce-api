@@ -1,6 +1,34 @@
 {
+  "additionalProperties": false,
+  "properties": {
+    "jurisdictionIso2": {
+      "type": "string",
+      "pattern": "^[A-Za-z]{2}$"
+    },
+    "designRegistrationIds": {
+      "maxItems": 200,
+      "items": {
+        "maxLength": 128,
+        "minLength": 1,
+        "pattern": "^\\S(?:[^\\r\\n]*\\S)?$",
+        "type": "string"
+      },
+      "type": "array",
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "primaryIdentifier": {
+      "maxLength": 128,
+      "minLength": 1,
+      "pattern": "^\\S(?:[^\\r\\n]*\\S)?$",
+      "type": "string"
+    }
+  },
   "oneOf": [
     {
+      "required": [
+        "designRegistrationIds"
+      ],
       "not": {
         "anyOf": [
           {
@@ -14,46 +42,18 @@
             ]
           }
         ]
-      },
-      "required": [
-        "designRegistrationIds"
-      ]
+      }
     },
     {
+      "required": [
+        "primaryIdentifier"
+      ],
       "not": {
         "required": [
           "designRegistrationIds"
         ]
-      },
-      "required": [
-        "primaryIdentifier"
-      ]
+      }
     }
   ],
-  "properties": {
-    "jurisdictionIso2": {
-      "type": "string",
-      "pattern": "^[A-Za-z]{2}$"
-    },
-    "primaryIdentifier": {
-      "maxLength": 128,
-      "type": "string",
-      "pattern": "^\\S(?:[^\\r\\n]*\\S)?$",
-      "minLength": 1
-    },
-    "designRegistrationIds": {
-      "items": {
-        "maxLength": 128,
-        "type": "string",
-        "pattern": "^\\S(?:[^\\r\\n]*\\S)?$",
-        "minLength": 1
-      },
-      "maxItems": 200,
-      "minItems": 1,
-      "uniqueItems": true,
-      "type": "array"
-    }
-  },
-  "additionalProperties": false,
   "type": "object"
 }

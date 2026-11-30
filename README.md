@@ -2,7 +2,7 @@
 
 Connect ecommerce workflows to marketplace data, product research, and AI image and video creation through Nexscope APIs.
 
-**Repository snapshot: 433 APIs · 380 Data APIs · 53 Creative APIs · 27 categories**
+**Repository snapshot: 451 APIs · 398 Data APIs · 53 Creative APIs · 28 categories**
 
 [Get an API key](https://www.nexscope.ai/seller/api-access?co-from=github-ecommerce-api) · [Official API docs](https://www.nexscope.ai/api-docs?co-from=github-ecommerce-api) · [Complete catalog](#complete-api-catalog) · [Integration guide](docs/calling-apis.md)
 
@@ -168,7 +168,7 @@ The helpers surface non-2xx responses and print the returned JSON. They do not c
 
 This catalog retains the original 225 entries and adds 11 WooCommerce production APIs (2026-10-29). It also adds two SIF production APIs (2026-11-02, reflecting the 2026-10-31 source contract). Other entries keep their documented snapshot dates. Each entry links to its definitions, sample payload and official reference.
 
-### Data APIs — 221
+### Data APIs — 239
 
 #### Amazon Marketplace Intelligence (26)
 
@@ -410,7 +410,7 @@ This catalog retains the original 225 entries and adds 11 WooCommerce production
 |---|---|
 | [Product Description Generator API](docs/data/product-description-generator.md) | Create or query asynchronous product-description generation tasks. |
 
-#### Patent & IP Risk (25)
+#### Patent & IP Risk (28)
 
 | API | Purpose |
 |---|---|
@@ -439,6 +439,9 @@ This catalog retains the original 225 entries and adds 11 WooCommerce production
 | [Nexscope Utility Patent Image Search API](docs/data/zhihuiya-utility-patent-image-search.md) | Perform visual similarity search for utility model patents using an image URL, with filtering by country, legal status, date ranges, and assignee. Supports utility model patents only (type U) with shape-only or shape+pattern+color matching models. |
 | [Design Similarity Search API](docs/data/design-similarity-search.md) | Find similar design-registration candidates from a product image. |
 | [Design Registration Details API](docs/data/design-registration-details.md) | Look up design-registration details by ID or primary number. |
+| [Trademark Text Detection API](docs/data/data-trademark-text-detection.md) | Screen product titles or descriptions for trademark matches, risk-ranked candidates, jurisdiction coverage and registration evidence. |
+| [Trademark Detection Field Reference API](docs/data/data-trademark-text-schema.md) | Retrieve supported jurisdictions, field definitions, detection limits and the current trademark data version. |
+| [Print-on-Demand Image IP Search API](docs/data/data-pod-image-tro-detection.md) | Find similar IP for print-on-demand artwork and review similarity scores and any available temporary restraining order case details. |
 
 #### Product & Market Research (2)
 
@@ -507,6 +510,26 @@ This catalog retains the original 225 entries and adds 11 WooCommerce production
 | API | Description |
 | --- | --- |
 | [GitHub Repository Search](docs/data/social-github-repository-search.md) | GitHub Repository Search |
+
+#### Public Social Media Research (15)
+
+| API | Purpose |
+|---|---|
+| [Facebook Engagement Statistics API](docs/data/data-facebook-engagement-stats.md) | Read engagement metrics for a public Facebook item. The provider typically meters one valid statistics object. |
+| [Instagram Engagement Statistics API](docs/data/data-instagram-engagement-stats.md) | Read engagement metrics for a public Instagram item. The provider typically meters one valid statistics object. |
+| [Pinterest Pin Comments API](docs/data/data-pinterest-pin-comments.md) | Read comments and their continuation cursor for a public Pin. The provider meters returned reviews or comments and eligible replies. Total comment count does not determine the current charge. |
+| [Pinterest Profile Details API](docs/data/data-pinterest-profile.md) | Read the profile of a public Pinterest account. The provider typically meters one valid profile. See the receipt for any included records. |
+| [Pinterest Engagement Statistics API](docs/data/data-pinterest-engagement-stats.md) | Read engagement metrics for a public Pinterest item. The provider typically meters one valid statistics object. |
+| [Reddit User Profile API](docs/data/data-reddit-user-profile.md) | Look up public Reddit account details and activity metadata. The provider typically meters one valid profile. See the receipt for any included records. |
+| [Reddit Engagement Statistics API](docs/data/data-reddit-engagement-stats.md) | Read engagement metrics for a public Reddit item. The provider typically meters one valid statistics object. |
+| [Reddit User Activity API](docs/data/data-reddit-user-activity.md) | Read public submissions or comments from a Reddit account. The provider meters the valid records returned for this request. Each continuation is a separate query. |
+| [Threads Engagement Statistics API](docs/data/data-threads-engagement-stats.md) | Read engagement metrics for a public Threads item. The provider typically meters one valid statistics object. |
+| [TikTok Engagement Statistics API](docs/data/data-tiktok-engagement-stats.md) | Read engagement metrics for a public TikTok item. The provider typically meters one valid statistics object. |
+| [Trustpilot Business Reviews API](docs/data/data-trustpilot-business-reviews.md) | Read public business reviews with rating, language, date and topic filters. The provider meters returned reviews or comments and eligible replies. Total comment count does not determine the current charge. |
+| [Trustpilot Business Profile API](docs/data/data-trustpilot-business-profile.md) | Look up a business profile, rating and review topics. The provider typically meters one valid profile. See the receipt for any included records. |
+| [Trustpilot Business Search API](docs/data/data-trustpilot-business-search.md) | Find reviewed businesses by keyword. The provider meters the valid records returned for this request. Each continuation is a separate query. |
+| [X Engagement Statistics API](docs/data/data-x-engagement-stats.md) | Read engagement metrics for a public X item. The provider typically meters one valid statistics object. |
+| [YouTube Engagement Statistics API](docs/data/data-youtube-engagement-stats.md) | Read engagement metrics for a public YouTube item. The provider typically meters one valid statistics object. |
 
 ### Creative APIs — 53
 

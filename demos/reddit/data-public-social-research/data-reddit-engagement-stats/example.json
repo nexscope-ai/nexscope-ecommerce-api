@@ -1,0 +1,12 @@
+{
+  "slug": "data-reddit-engagement-stats",
+  "name": "Reddit Engagement Statistics API",
+  "platform": "reddit",
+  "category": "data-public-social-research",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/reddit/engagementStats",
+  "payload": "payloads/data-reddit-engagement-stats.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/data-reddit-engagement-stats?co-from=github-ecommerce-api"
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "data-trademark-text-detection",
+  "name": "Trademark Text Detection API",
+  "platform": "cross-platform",
+  "category": "data-trademark-compliance",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/ai/trademarkTextDetect",
+  "payload": "payloads/data-trademark-text-detection.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/data-trademark-text-detection?co-from=github-ecommerce-api"
+}

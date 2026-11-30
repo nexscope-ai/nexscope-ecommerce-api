@@ -1,211 +1,144 @@
 {
-  "type": "object",
-  "description": "Returns the documented upstream API response directly without an additional wrapper.",
-  "fields": [
-    {
-      "name": "total",
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "total": {
+              "anyOf": [
+                {
+                  "type": "integer",
+                  "description": "Number of records"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "data": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "List of detected policy violating products (see element fields below for details)",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "pdImgOssUrl": {
+                        "type": "string",
+                        "description": "Matched offending product image URL"
+                      },
+                      "cosine": {
+                        "type": "number",
+                        "description": "Detect similarity between products and illegal products"
+                      },
+                      "pdTitle": {
+                        "type": "string",
+                        "description": "Matched offending product titles"
+                      },
+                      "pdTitleCHNCensored": {
+                        "type": "string",
+                        "description": "Matched Chinese title of the illegal product"
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "detectId": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Test record ID"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "columns": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Rendered columns",
+                  "items": {}
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costToken": {
+              "anyOf": [
+                {
+                  "type": "integer",
+                  "description": "Consume token"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Rendering style"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "additionalProperties": true,
+          "required": []
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
       "type": "integer",
-      "required": false,
-      "description": "Number of records",
-      "example": 1,
-      "constraints": {}
+      "description": "0 means accepted or successful; nonzero is a platform error."
     },
-    {
-      "name": "data",
-      "type": "array",
-      "required": false,
-      "description": "Detected policy-violating products; see the fields below",
-      "example": [],
-      "constraints": {}
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
     },
-    {
-      "name": "detectId",
+    "ts": {
       "type": "string",
-      "required": false,
-      "description": "Detection record ID",
-      "example": "example-id",
-      "constraints": {}
+      "description": "Epoch milliseconds."
     },
-    {
-      "name": "columns",
-      "type": "array",
-      "required": false,
-      "description": "Column definitions used for rendering",
-      "example": [],
-      "constraints": {}
-    },
-    {
-      "name": "costToken",
-      "type": "integer",
-      "required": false,
-      "description": "Tokens consumed",
-      "example": 1,
-      "constraints": {}
-    },
-    {
-      "name": "type",
+    "time": {
       "type": "string",
-      "required": false,
-      "description": "Rendering style",
-      "example": null,
-      "constraints": {}
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
     },
-    {
-      "name": "data[].pdImgOssUrl",
+    "cost": {
       "type": "string",
-      "required": false,
-      "description": "Image URL of the matched policy-violating product",
-      "example": "https://example.com/image.jpg",
-      "constraints": {}
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
     },
-    {
-      "name": "data[].cosine",
-      "type": "number",
-      "required": false,
-      "description": "Similarity between the inspected product and the policy-violating product",
-      "example": 1,
-      "constraints": {}
-    },
-    {
-      "name": "data[].pdTitle",
-      "type": "string",
-      "required": false,
-      "description": "Title of the matched policy-violating product",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "data[].pdTitleCHNCensored",
-      "type": "string",
-      "required": false,
-      "description": "Chinese title of the matched policy-violating product",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "errcode",
-      "type": "integer",
-      "required": false,
-      "description": "Upstream status code returned by the provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "errmsg",
-      "type": "string",
-      "required": false,
-      "description": "Upstream status message returned by the provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "code",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific status code.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "msg",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific status message.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "message",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific message.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "title",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific response title.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "sourceType",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific source platform type.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "sourceTool",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific source tool name.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "costTime",
-      "type": "integer",
-      "required": false,
-      "description": "Execution time reported by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "page",
-      "type": "integer",
-      "required": false,
-      "description": "Current page returned by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "pageSize",
-      "type": "integer",
-      "required": false,
-      "description": "Page size returned by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "pageItemCount",
-      "type": "integer",
-      "required": false,
-      "description": "Item count on the current page returned by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "totalPage",
-      "type": "integer",
-      "required": false,
-      "description": "Total page count returned by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "dataSnapshotMonth",
-      "type": "string",
-      "required": false,
-      "description": "Data snapshot month returned by the upstream provider.",
-      "example": null,
-      "constraints": {}
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
     }
-  ],
-  "example": {
-    "total": 1,
-    "data": [
-      {
-        "pdImgOssUrl": "https://example.com/image.jpg",
-        "cosine": 1
-      }
-    ],
-    "detectId": "example-id",
-    "columns": [],
-    "costToken": 1
   },
-  "jsonSchema": null
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
 }

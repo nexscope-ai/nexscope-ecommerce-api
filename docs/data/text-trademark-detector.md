@@ -18,12 +18,12 @@ Execution: synchronous; inspect the response envelope and business fields docume
 
 ## Request parameters
 
-| Name | Type | Required | Description | Constraints |
-|---|---|---|---|---|
-| `productTitle` | string | Yes | Product title, used for trademark detection (max 1000 characters) | {} |
-| `regions` | string | No | Country/region codes, multiple separated by commas. Supported values: US, EM, GB, DE, FR, IT, ES, AU, CA, MX, JP, CN, WO, TR, BX | {} |
-| `limit` | integer | Yes | Limit on the number of returned results (default 100, max 500) | {} |
-| `productText` | string | No | Other product text information, such as bullet points or product description (max 1000 characters) | {} |
+| Name | Type | Required | Description |
+|---|---|---|---|
+| `productTitle` | string | Yes | Product title, used for trademark detection, maximum 1000 characters |
+| `regions` | string | No | Country/region codes, separate multiples with commas. support `US`, `EM`, `GB`, `DE`, `FR`, `IT`, `ES`, `AU`, `CA`, `MX`, `JP`, `CN`, `WO`, `TR`, `BX` |
+| `limit` | integer | Yes | Limit on the number of returned results, maximum 500 |
+| `productText` | string | No | Other text information about the product, such as five-point description or product description, maximum 1000 characters |
 
 The table summarizes the published fields. Consult the full request definition for nested objects, alternatives, and conditional requirements.
 
@@ -43,60 +43,49 @@ bash examples/curl/run.sh text-trademark-detector request.json
 
 ```json
 {
+  "productTitle": "Wireless Bluetooth Headphones Noise Cancelling Over Ear",
   "regions": "US",
-  "productTitle": "MagSafe Phone Case for iPhone",
-  "limit": 10,
-  "productText": "Protective magnetic phone case with shockproof corners."
+  "limit": 10
 }
 ```
 
 ## Response
 
-Follow the response envelope and field paths in the current official API reference linked above. HTTP 200 alone does not establish business success; when the response includes `code`, check that it is `0` before reading `data`. For asynchronous APIs, distinguish the submission receipt from the final task result and follow the documented task polling contract. The response example below is a historical definition-service fixture; it has not been reconciled with the current HTTP response envelope and must not be used to infer top-level field paths.
+Follow the response envelope and field paths in the current official API reference linked above. HTTP 200 alone does not establish business success; when the response includes `code`, check that it is `0` before reading `data`. For asynchronous APIs, distinguish the submission receipt from the final task result and follow the documented task polling contract. The response example below shows the published Nexscope HTTP envelope.
 
 ### Published response example
 
 ```json
 {
-  "total": 1,
-  "data": [
-    {
-      "region": "US",
-      "score": 1,
-      "highestModeScore": 1,
-      "isFamous": false,
-      "isAmazonBrand": false,
-      "isActiveHolder": false,
-      "isCompatibility": false,
-      "isCommonSense": false,
-      "niceClass": [],
-      "originalTextMatches": []
-    }
-  ],
-  "detectId": "example-id",
-  "columns": [],
-  "blacklistTrademarks": [],
-  "whitelistTrademarks": [],
-  "costToken": 1,
-  "blacklisttrademarks": [
-    {
-      "region": "US"
-    }
-  ]
+  "data": {
+    "data": [],
+    "detectId": "example-text-detection",
+    "columns": [],
+    "blacklistTrademarks": [],
+    "type": "table",
+    "whitelistTrademarks": [],
+    "textTrademarkRadar": "0"
+  },
+  "code": 0,
+  "msg": "ok",
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
 }
 ```
 
 ## Full definitions
 
-- [Request definition](../../schemas/text-trademark-detector.request.json) — field-descriptors
-- [Response definition](../../schemas/text-trademark-detector.response.json) — field-descriptors
+- [Request definition](../../schemas/text-trademark-detector.request.json) — json-schema
+- [Response definition](../../schemas/text-trademark-detector.response.json) — json-schema
 - [Editable request sample](../../payloads/text-trademark-detector.json)
 - [Response fixture](../../examples/responses/text-trademark-detector.json)
 
-Some source definitions use field descriptors rather than JSON Schema; these are preserved and labeled rather than presented as strict validation schemas.
+The linked JSON Schemas describe the public request and HTTP response.
 
 ## MCP
 
 Tool name: `nexscope_text_trademark_detector`. See [MCP integration](../calling-apis.md#mcp).
 
-Source retrieved: 2026-09-10. See [source and validation notes](../source-notes.md).
+Contract verified: 2026-11-30. See [source and validation notes](../source-notes.md).

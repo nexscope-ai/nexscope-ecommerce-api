@@ -1,97 +1,82 @@
 {
   "type": "object",
-  "description": "Request parameters documented by ecommerce.ruiguan-detection-patent-design.",
-  "fields": [
-    {
-      "name": "imageUrl",
+  "properties": {
+    "imageUrl": {
       "type": "string",
-      "required": true,
-      "description": "Product image URL used for comparison with the patent database (maximum 1,000 characters)",
-      "example": "https://m.media-amazon.com/images/I/719mRAn2VrL._AC_SL1500_.jpg",
-      "constraints": {}
+      "description": "Public HTTP(S) image URL up to 1000 characters. Provide a URL to the image, without credentials or a fragment.",
+      "maxLength": 1000,
+      "minLength": 1,
+      "pattern": "^[Hh][Tt][Tt][Pp][Ss]?://[^/?#@\\s]+(?:[/?][^#\\s]*)?$",
+      "format": "uri"
     },
-    {
-      "name": "queryMode",
+    "queryMode": {
       "type": "string",
-      "required": true,
-      "description": "Search mode: physical for product-photo search, line for line-drawing search, or hybrid for combined search. Maximum 1,000 characters",
-      "example": "physical",
-      "constraints": {}
+      "description": "Image search mode. Use physical photos, line drawings or hybrid retrieval.",
+      "default": "hybrid",
+      "maxLength": 1000,
+      "minLength": 1,
+      "pattern": "\\S",
+      "enum": [
+        "physical",
+        "line",
+        "hybrid"
+      ]
     },
-    {
-      "name": "topNumber",
+    "topNumber": {
       "type": "integer",
-      "required": true,
-      "description": "Number of patents to return (maximum 100)",
-      "example": 10,
-      "constraints": {}
+      "description": "Number of recalled patents, maximum 100",
+      "default": 100,
+      "maximum": 100
     },
-    {
-      "name": "regions",
+    "regions": {
       "type": "string",
-      "required": false,
-      "description": "Country or region codes where the product is sold, separated by commas, for example US,EU,CN. Supported values: US, EU, CN, JP, KR, DE, GB, FR, IT, AU, CA, BR, MX, IN, TH, SE, CH, IE, IL, DK, NZ, AT, BX, FI, and WO. Maximum 1,000 characters",
-      "example": "US",
-      "constraints": {}
+      "description": "The country/region codes where the product is sold, separated by commas when selecting multiple items. support `US`, `EU`, `CN`, `JP`, `KR`, `DE`, `GB`, `FR`, `IT`, `AU`, `CA`, `BR`, `MX`, `IN`, `TH`, `SE`, `CH`, `IE`, `IL`, `DK`, `NZ`, `AT`, `BX`, `FI`, `WO`, max. 1000 characters",
+      "default": "US",
+      "maxLength": 1000,
+      "pattern": "^(?:US|EU|CN|JP|KR|DE|GB|FR|IT|AU|CA|BR|MX|IN|TH|SE|CH|IE|IL|DK|NZ|AT|BX|FI|WO)(?:,(?:US|EU|CN|JP|KR|DE|GB|FR|IT|AU|CA|BR|MX|IN|TH|SE|CH|IE|IL|DK|NZ|AT|BX|FI|WO))*$"
     },
-    {
-      "name": "productTitle",
+    "productTitle": {
       "type": "string",
-      "required": false,
-      "description": "Product title used to provide additional search context (maximum 1,000 characters)",
-      "example": "Magnetic phone case",
-      "constraints": {}
+      "description": "Product title, used to supplement search context, maximum 1000 characters",
+      "maxLength": 1000
     },
-    {
-      "name": "productDescription",
+    "productDescription": {
       "type": "string",
-      "required": false,
-      "description": "Product description used to provide additional search context (maximum 1,000 characters)",
-      "example": "A protective smartphone case with a magnetic ring stand and shockproof corners.",
-      "constraints": {}
+      "description": "Product description, used to supplement search context, maximum 1000 characters",
+      "maxLength": 1000
     },
-    {
-      "name": "patentStatus",
+    "patentStatus": {
       "type": "string",
-      "required": false,
-      "description": "Patent-validity filter: 1 for active patents, 0 for inactive patents, or 1,0 for all patents. Maximum 1,000 characters",
-      "example": "1,0",
-      "constraints": {}
+      "description": "Patent validity filter: `1` (valid patent), `0` (invalidated patent), `1,0` (all), maximum 1000 characters",
+      "default": "1",
+      "maxLength": 1000,
+      "enum": [
+        "1",
+        "0",
+        "1,0"
+      ]
     },
-    {
-      "name": "enableRadar",
+    "enableRadar": {
       "type": "boolean",
-      "required": false,
-      "description": "Whether to enable AI radar analysis for potential infringement",
-      "example": false,
-      "constraints": {}
+      "description": "Whether to enable radar chart (AI infringement determination analysis)",
+      "default": true
     },
-    {
-      "name": "topLoc",
+    "topLoc": {
       "type": "string",
-      "required": false,
-      "description": "Top-level LOC classes to search, for example 06,07. Pattern: ^(0[1-9]\\",
-      "example": null,
-      "constraints": {}
+      "description": "First-level Locarno classes 01 through 32, comma-separated, or ALL. Omit to use predicted classes.",
+      "maxLength": 1000,
+      "pattern": "^(?:0[1-9]|[12][0-9]|3[0-2]|ALL)(?:,(?:0[1-9]|[12][0-9]|3[0-2]|ALL))*$"
     },
-    {
-      "name": "sourceLanguage",
+    "sourceLanguage": {
       "type": "string",
-      "required": false,
-      "description": "Source-language code used to translate content into English, for example zh-CN. Leave empty when the text is already English. Maximum 1,000 characters",
-      "example": null,
-      "constraints": {}
+      "description": "The original language code needs to be marked for uniform translation into English, such as `zh-CN`; when the text is in English, just pass it empty, the maximum length is 1000 characters",
+      "maxLength": 1000
     }
-  ],
-  "example": {
-    "productDescription": "A protective smartphone case with a magnetic ring stand and shockproof corners.",
-    "topNumber": 10,
-    "regions": "US",
-    "enableRadar": false,
-    "imageUrl": "https://m.media-amazon.com/images/I/719mRAn2VrL._AC_SL1500_.jpg",
-    "productTitle": "Magnetic phone case",
-    "patentStatus": "1,0",
-    "queryMode": "physical"
   },
-  "jsonSchema": null
+  "required": [
+    "imageUrl",
+    "queryMode",
+    "topNumber"
+  ],
+  "additionalProperties": true
 }

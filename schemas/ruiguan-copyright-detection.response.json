@@ -1,261 +1,179 @@
 {
-  "type": "object",
-  "description": "Returns the documented upstream API response directly without an additional wrapper.",
-  "fields": [
-    {
-      "name": "total",
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "total": {
+              "anyOf": [
+                {
+                  "type": "integer",
+                  "description": "Number of records"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "data": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Test result list (see test result objects below for details)",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "path": {
+                        "type": "string",
+                        "description": "Copyright painting picture path"
+                      },
+                      "pathThumb": {
+                        "type": "string",
+                        "description": "Copyright painting thumbnail path"
+                      },
+                      "similarity": {
+                        "type": "string",
+                        "description": "Similarity as a decimal string. Higher values indicate a closer match."
+                      },
+                      "subRadarResult": {
+                        "anyOf": [
+                          {
+                            "type": "integer",
+                            "enum": [
+                              0,
+                              1
+                            ]
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ],
+                        "description": "1 indicates a radar match, 0 indicates no radar match, and null means radar analysis was not performed."
+                      },
+                      "copyrightUrl": {
+                        "type": "string",
+                        "description": "Source"
+                      },
+                      "copyrightCode": {
+                        "type": "string",
+                        "description": "Copyright identification code"
+                      },
+                      "rightsOwner": {
+                        "type": "string",
+                        "description": "rights holder"
+                      },
+                      "link": {
+                        "type": "string",
+                        "description": "Copyright official website link"
+                      },
+                      "troCase": {
+                        "type": "boolean",
+                        "description": "Do you have a history of TRO rights protection?"
+                      },
+                      "troHolder": {
+                        "type": "boolean",
+                        "description": "Is it the copyright of the TRO rights holder?"
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "detectId": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Detection ID"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "columns": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Rendered columns",
+                  "items": {}
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costToken": {
+              "anyOf": [
+                {
+                  "type": "integer",
+                  "description": "Consume token"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Rendering style"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "additionalProperties": true,
+          "required": []
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
       "type": "integer",
-      "required": false,
-      "description": "Number of records",
-      "example": 1,
-      "constraints": {}
+      "description": "0 means accepted or successful; nonzero is a platform error."
     },
-    {
-      "name": "data",
-      "type": "array",
-      "required": false,
-      "description": "Detection results; see the fields below",
-      "example": [],
-      "constraints": {}
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
     },
-    {
-      "name": "detectId",
+    "ts": {
       "type": "string",
-      "required": false,
-      "description": "Detection ID",
-      "example": "example-id",
-      "constraints": {}
+      "description": "Epoch milliseconds."
     },
-    {
-      "name": "columns",
-      "type": "array",
-      "required": false,
-      "description": "Column definitions used for rendering",
-      "example": [],
-      "constraints": {}
-    },
-    {
-      "name": "costToken",
-      "type": "integer",
-      "required": false,
-      "description": "Tokens consumed",
-      "example": 1,
-      "constraints": {}
-    },
-    {
-      "name": "type",
+    "time": {
       "type": "string",
-      "required": false,
-      "description": "Rendering style",
-      "example": null,
-      "constraints": {}
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
     },
-    {
-      "name": "data[].path",
+    "cost": {
       "type": "string",
-      "required": false,
-      "description": "Path to the copyrighted artwork",
-      "example": null,
-      "constraints": {}
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
     },
-    {
-      "name": "data[].pathThumb",
-      "type": "string",
-      "required": false,
-      "description": "Thumbnail path for the copyrighted artwork",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "data[].similarity",
-      "type": "string",
-      "required": false,
-      "description": "Similarity score",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "data[].subRadarResult",
-      "type": "integer",
-      "required": false,
-      "description": "Radar result: 1 means infringement, 0 means no infringement, and null means radar detection was not performed",
-      "example": 1,
-      "constraints": {}
-    },
-    {
-      "name": "data[].copyrightUrl",
-      "type": "string",
-      "required": false,
-      "description": "Source URL",
-      "example": "https://example.com/image.jpg",
-      "constraints": {}
-    },
-    {
-      "name": "data[].copyrightCode",
-      "type": "string",
-      "required": false,
-      "description": "Copyright identifier",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "data[].rightsOwner",
-      "type": "string",
-      "required": false,
-      "description": "Rights owner",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "data[].link",
-      "type": "string",
-      "required": false,
-      "description": "Official copyright website URL",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "data[].troCase",
-      "type": "boolean",
-      "required": false,
-      "description": "Whether the copyright has a history of TRO enforcement",
-      "example": false,
-      "constraints": {}
-    },
-    {
-      "name": "data[].troHolder",
-      "type": "boolean",
-      "required": false,
-      "description": "Whether the copyright belongs to a TRO rights holder",
-      "example": false,
-      "constraints": {}
-    },
-    {
-      "name": "errcode",
-      "type": "integer",
-      "required": false,
-      "description": "Upstream status code returned by the provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "errmsg",
-      "type": "string",
-      "required": false,
-      "description": "Upstream status message returned by the provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "code",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific status code.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "msg",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific status message.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "message",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific message.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "title",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific response title.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "sourceType",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific source platform type.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "sourceTool",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific source tool name.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "costTime",
-      "type": "integer",
-      "required": false,
-      "description": "Execution time reported by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "page",
-      "type": "integer",
-      "required": false,
-      "description": "Current page returned by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "pageSize",
-      "type": "integer",
-      "required": false,
-      "description": "Page size returned by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "pageItemCount",
-      "type": "integer",
-      "required": false,
-      "description": "Item count on the current page returned by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "totalPage",
-      "type": "integer",
-      "required": false,
-      "description": "Total page count returned by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "dataSnapshotMonth",
-      "type": "string",
-      "required": false,
-      "description": "Data snapshot month returned by the upstream provider.",
-      "example": null,
-      "constraints": {}
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
     }
-  ],
-  "example": {
-    "total": 1,
-    "data": [
-      {
-        "subRadarResult": 1,
-        "copyrightUrl": "https://example.com/image.jpg",
-        "troCase": false,
-        "troHolder": false
-      }
-    ],
-    "detectId": "example-id",
-    "columns": [],
-    "costToken": 1
   },
-  "jsonSchema": null
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
 }

@@ -41,3 +41,7 @@ Added only Design Similarity Search and Design Registration Details from the pro
 Both JSON Schemas and illustrative HTTP response fixtures are copied from production. Preferred short paths are `/ai/designSimilaritySearch` and `/ai/designRegistrationDetails`; existing aliases, slugs and MCP tool names are retained. Search documents all 29 candidate fields, exact image-source XOR, Base64 limit 20971520, filter-array constraints, tracing and error semantics. Detail retains its items structure and unchanged identifier limits. Upstream usage is not user pricing.
 
 Offline checks cover catalog totals, local links, attribution, request preparation, image placeholder rejection, and HTTP fixture semantics for both SIF operations. No authenticated or billable business calls were made. Historical verification limits remain applicable to other APIs.
+
+## November 30 research contract refresh
+
+The production Catalog, OpenAPI, and MCP tools/list confirm 18 new trademark, design, and public social research tools and eight updated public IP research contracts. The new examples and two updated trademark examples match the published documentation data. The 15 social response fixtures show the no-data format. Per-API demos use the publicly listed ready endpoints and preview requests by default.

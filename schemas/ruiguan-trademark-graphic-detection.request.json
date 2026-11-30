@@ -1,70 +1,51 @@
 {
   "type": "object",
-  "description": "Request parameters documented by ecommerce.ruiguan-trademark-graphic-detection.",
-  "fields": [
-    {
-      "name": "imageUrl",
+  "properties": {
+    "imageUrl": {
       "type": "string",
-      "required": true,
-      "description": "Product image URL or Base64-encoded image data (maximum 1,000 characters)",
-      "example": "https://m.media-amazon.com/images/I/719mRAn2VrL._AC_SL1500_.jpg",
-      "constraints": {}
+      "description": "Public HTTP(S) image URL up to 1000 characters. Provide a URL to the image, without credentials or a fragment.",
+      "maxLength": 1000,
+      "minLength": 1,
+      "pattern": "^[Hh][Tt][Tt][Pp][Ss]?://[^/?#@\\s]+(?:[/?][^#\\s]*)?$",
+      "format": "uri"
     },
-    {
-      "name": "topNumber",
+    "topNumber": {
       "type": "integer",
-      "required": true,
-      "description": "Maximum number of YOLO bounding boxes to return (default 5, maximum 100). The actual result count may be lower",
-      "example": 1,
-      "constraints": {}
+      "description": "Returns the maximum number of YOLO coordinates, ranging from 1-100; the actual number returned may be less than the number of parameters passed",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 100
     },
-    {
-      "name": "productTitle",
+    "productTitle": {
       "type": "string",
-      "required": false,
-      "description": "Product title used for context-aware detection (maximum 1,000 characters)",
-      "example": null,
-      "constraints": {}
+      "description": "Product title, used for context-aware detection, max 1000 characters",
+      "maxLength": 1000
     },
-    {
-      "name": "trademarkName",
+    "trademarkName": {
       "type": "string",
-      "required": false,
-      "description": "Possible graphic-logo name used to narrow the search (maximum 1,000 characters)",
-      "example": null,
-      "constraints": {}
+      "description": "Possible graphic logo names, used to narrow the search scope, maximum 1000 characters",
+      "maxLength": 1000
     },
-    {
-      "name": "regions",
+    "regions": {
       "type": "string",
-      "required": false,
-      "description": "Comma-separated country or region codes to inspect. Defaults to all regions. Supported values: US (United States), WO (WIPO), ES (Spain), GB (United Kingdom), DE (Germany), IT (Italy), CA (Canada), MX (Mexico), EM (European Union), AU (Australia), FR (France), JP (Japan), TR (Turkey), BX (Benelux), and CN (China)",
-      "example": "US",
-      "constraints": {}
+      "description": "Country/region codes to be detected, separate with commas if multiple. If not transmitted, all countries will be detected by default. Optional values: `US`, `WO`, `ES`, `GB`, `DE`, `IT`, `CA`, `MX`, `EM`, `AU`, `FR`, `JP`, `TR`, `BX`, `CN`",
+      "pattern": "^(?:US|EM|GB|DE|FR|IT|ES|AU|CA|MX|JP|CN|WO|TR|BX)(?:,(?:US|EM|GB|DE|FR|IT|ES|AU|CA|MX|JP|CN|WO|TR|BX))*$",
+      "maxLength": 1000
     },
-    {
-      "name": "enableLocalizing",
+    "enableLocalizing": {
       "type": "boolean",
-      "required": false,
-      "description": "Whether to enable image cropping (default false)",
-      "example": false,
-      "constraints": {}
+      "description": "Whether to enable image cutting",
+      "default": false
     },
-    {
-      "name": "enableRadar",
+    "enableRadar": {
       "type": "boolean",
-      "required": false,
-      "description": "Whether to enable radar monitoring (default true)",
-      "example": false,
-      "constraints": {}
+      "description": "Whether to enable radar monitoring",
+      "default": true
     }
-  ],
-  "example": {
-    "enableRadar": false,
-    "regions": "US",
-    "imageUrl": "https://m.media-amazon.com/images/I/719mRAn2VrL._AC_SL1500_.jpg",
-    "topNumber": 10,
-    "enableLocalizing": false
   },
-  "jsonSchema": null
+  "required": [
+    "imageUrl",
+    "topNumber"
+  ],
+  "additionalProperties": true
 }

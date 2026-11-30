@@ -1,0 +1,68 @@
+{
+  "data": {
+    "upstreamRequestId": "example-request",
+    "data": {
+      "code": "OK",
+      "message": "success",
+      "request_id": "example-request",
+      "data": {
+        "detectId": "example-detection",
+        "mode": "smart",
+        "riskMode": "balanced",
+        "textTrademarkRadar": 1,
+        "coverage": {
+          "requestedRegions": [
+            "US",
+            "EM"
+          ],
+          "supportedRegions": [
+            "US",
+            "EM"
+          ],
+          "profileOnlyRegions": [],
+          "uncoveredRegions": [],
+          "covered": true
+        },
+        "data": [
+          {
+            "trademarkName": "EXAMPLE",
+            "registrationNumber": "0123456",
+            "applicationNumber": "0678901",
+            "region": "EM",
+            "riskVisibility": "risk"
+          }
+        ],
+        "total": 1,
+        "riskCandidates": [
+          {
+            "trademarkName": "EXAMPLE",
+            "registrationNumbers": [
+              "0123456"
+            ],
+            "numberDetails": [
+              {
+                "registrationNumber": "0123456",
+                "region": "EM"
+              }
+            ]
+          }
+        ],
+        "matchedEvidence": [
+          {
+            "trademarkName": "EXAMPLE",
+            "matchedText": "EXAMPLE"
+          }
+        ],
+        "dataTruncated": false,
+        "riskCandidatesTruncated": false,
+        "matchedEvidenceTruncated": false
+      }
+    }
+  },
+  "code": 0,
+  "msg": "ok",
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
+}

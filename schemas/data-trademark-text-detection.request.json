@@ -1,0 +1,90 @@
+{
+  "type": "object",
+  "properties": {
+    "productTitle": {
+      "type": "string",
+      "description": "Product title. Supply a title, product text, or both. No surrounding whitespace.",
+      "minLength": 1,
+      "maxLength": 5000,
+      "pattern": "^\\S(?:[\\s\\S]*\\S)?$"
+    },
+    "productText": {
+      "type": "string",
+      "description": "Product description or bullet points. No surrounding whitespace.",
+      "minLength": 1,
+      "maxLength": 50000,
+      "pattern": "^\\S(?:[\\s\\S]*\\S)?$"
+    },
+    "regions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Za-z]{2}$"
+      },
+      "description": "Two-letter codes. EU maps to EM. At most 20 distinct codes after normalization. Omit or pass [] for unrestricted coverage."
+    },
+    "mode": {
+      "type": "string",
+      "description": "Smart can review and rerank rule matches. Fast uses rules only.",
+      "enum": [
+        "smart",
+        "fast"
+      ],
+      "default": "smart"
+    },
+    "riskMode": {
+      "type": "string",
+      "description": "Balanced excludes low-risk candidates rejected in review. Strict keeps review-approved or high-risk candidates. Full keeps all candidates. Fast always uses full.",
+      "enum": [
+        "balanced",
+        "strict",
+        "full"
+      ],
+      "default": "balanced"
+    },
+    "limit": {
+      "type": "integer",
+      "description": "Maximum registration-level rows.",
+      "minimum": 1,
+      "maximum": 500,
+      "default": 100
+    },
+    "nameLimit": {
+      "type": "integer",
+      "description": "Maximum name-level risk candidates.",
+      "minimum": 1,
+      "maximum": 200,
+      "default": 100
+    },
+    "evidenceLimit": {
+      "type": "integer",
+      "description": "Maximum name-level match evidence records.",
+      "minimum": 1,
+      "maximum": 200,
+      "default": 200
+    },
+    "includeDead": {
+      "type": "boolean",
+      "description": "Include expired records. Pending or unknown status can still appear when false.",
+      "default": true
+    },
+    "includeNumberDetails": {
+      "type": "boolean",
+      "description": "Expand up to 2,000 nested number details. Registration-level results remain available when false.",
+      "default": true
+    }
+  },
+  "additionalProperties": false,
+  "anyOf": [
+    {
+      "required": [
+        "productTitle"
+      ]
+    },
+    {
+      "required": [
+        "productText"
+      ]
+    }
+  ]
+}

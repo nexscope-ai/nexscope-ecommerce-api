@@ -1,0 +1,12 @@
+{
+  "slug": "data-x-engagement-stats",
+  "name": "X Engagement Statistics API",
+  "platform": "x",
+  "category": "data-public-social-research",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/x/engagementStats",
+  "payload": "payloads/data-x-engagement-stats.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/data-x-engagement-stats?co-from=github-ecommerce-api"
+}

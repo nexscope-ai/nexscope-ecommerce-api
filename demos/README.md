@@ -2,7 +2,7 @@
 
 Runnable Python, Node.js, and Java demos for public, ready Nexscope APIs.
 
-279 demos: 218 use this repository's reviewed catalog and payloads; 61 use the current published API Docs contract.
+297 demos: 236 use this repository's reviewed catalog and payloads; 61 use the current published API Docs contract.
 
 The older repository catalog also contains snapshot entries that are not currently in the public ready list; they remain in the API reference and are not advertised here as runnable demos.
 
@@ -168,7 +168,7 @@ Use the official documentation for current request fields, account access, costs
 - [Amazon Market Product Detail API](amazon/data-st/amazon-market-product-detail/README.md) · `amazon-market-product-detail` (REST)
 - [Amazon Market Product Search API](amazon/data-st/amazon-market-product-search/README.md) · `amazon-market-product-search` (REST)
 
-### cross-platform (26)
+### cross-platform (29)
 
 **ai-content-generation**
 
@@ -176,6 +176,7 @@ Use the official documentation for current request fields, account access, costs
 
 **data-md-product-tro-detection**
 
+- [Print-on-Demand Image IP Search API](cross-platform/data-md-product-tro-detection/data-pod-image-tro-detection/README.md) · `data-pod-image-tro-detection` (REST)
 - [Product TRO Detection API](cross-platform/data-md-product-tro-detection/maidalv-product-tro-detection/README.md) · `maidalv-product-tro-detection` (REST)
 
 **data-rg-ip-detection**
@@ -186,6 +187,11 @@ Use the official documentation for current request fields, account access, costs
 - [Ruiguan Trademark Graphic Detection API](cross-platform/data-rg-ip-detection/ruiguan-trademark-graphic-detection/README.md) · `ruiguan-trademark-graphic-detection` (REST)
 - [Text Trademark Detector API](cross-platform/data-rg-ip-detection/text-trademark-detector/README.md) · `text-trademark-detector` (REST)
 - [Utility Patent Detector API](cross-platform/data-rg-ip-detection/utility-patent-detector/README.md) · `utility-patent-detector` (REST)
+
+**data-trademark-compliance**
+
+- [Trademark Text Detection API](cross-platform/data-trademark-compliance/data-trademark-text-detection/README.md) · `data-trademark-text-detection` (REST)
+- [Trademark Detection Field Reference API](cross-platform/data-trademark-compliance/data-trademark-text-schema/README.md) · `data-trademark-text-schema` (REST)
 
 **data-web-search**
 
@@ -229,6 +235,12 @@ Use the official documentation for current request fields, account access, costs
 - [Etsy Product Query API](etsy/data-etsy-data/etsy-product-query/README.md) · `etsy-product-query` (REST)
 - [Etsy Store Query API](etsy/data-etsy-data/etsy-store-query/README.md) · `etsy-store-query` (REST)
 
+### facebook (1)
+
+**data-public-social-research**
+
+- [Facebook Engagement Statistics API](facebook/data-public-social-research/data-facebook-engagement-stats/README.md) · `data-facebook-engagement-stats` (REST)
+
 ### google (4)
 
 **data-google-tools**
@@ -237,6 +249,12 @@ Use the official documentation for current request fields, account access, costs
 - [Google Patent Search API](google/data-google-tools/google-patent-search/README.md) · `google-patent-search` (REST)
 - [Google Trends By Keywords API](google/data-google-tools/google-trends-by-keywords/README.md) · `google-trends-by-keywords` (REST)
 - [Google Trends By Time API](google/data-google-tools/google-trends-by-time/README.md) · `google-trends-by-time` (REST)
+
+### instagram (1)
+
+**data-public-social-research**
+
+- [Instagram Engagement Statistics API](instagram/data-public-social-research/data-instagram-engagement-stats/README.md) · `data-instagram-engagement-stats` (REST)
 
 ### mercado-libre (2)
 
@@ -268,6 +286,22 @@ Use the official documentation for current request fields, account access, costs
 - [Ozon Product Detail Search API](ozon/data-sr-ozon/ozon-product-detail-search/README.md) · `ozon-product-detail-search` (REST)
 - [Ozon Product Report Search API](ozon/data-sr-ozon/ozon-product-report-search/README.md) · `ozon-product-report-search` (REST)
 - [Ozon Shop Search API](ozon/data-sr-ozon/ozon-shop-search/README.md) · `ozon-shop-search` (REST)
+
+### pinterest (3)
+
+**data-public-social-research**
+
+- [Pinterest Engagement Statistics API](pinterest/data-public-social-research/data-pinterest-engagement-stats/README.md) · `data-pinterest-engagement-stats` (REST)
+- [Pinterest Pin Comments API](pinterest/data-public-social-research/data-pinterest-pin-comments/README.md) · `data-pinterest-pin-comments` (REST)
+- [Pinterest Profile Details API](pinterest/data-public-social-research/data-pinterest-profile/README.md) · `data-pinterest-profile` (REST)
+
+### reddit (3)
+
+**data-public-social-research**
+
+- [Reddit Engagement Statistics API](reddit/data-public-social-research/data-reddit-engagement-stats/README.md) · `data-reddit-engagement-stats` (REST)
+- [Reddit User Activity API](reddit/data-public-social-research/data-reddit-user-activity/README.md) · `data-reddit-user-activity` (REST)
+- [Reddit User Profile API](reddit/data-public-social-research/data-reddit-user-profile/README.md) · `data-reddit-user-profile` (REST)
 
 ### seo (21)
 
@@ -340,7 +374,13 @@ Use the official documentation for current request fields, account access, costs
 - [Temu Product Source Query API](temu/data-temu-data/temu-product-source-query/README.md) · `temu-product-source-query` (REST)
 - [Temu Store Source Query API](temu/data-temu-data/temu-store-source-query/README.md) · `temu-store-source-query` (REST)
 
-### tiktok (61)
+### threads (1)
+
+**data-public-social-research**
+
+- [Threads Engagement Statistics API](threads/data-public-social-research/data-threads-engagement-stats/README.md) · `data-threads-engagement-stats` (REST)
+
+### tiktok (62)
 
 **data-cj-tiktok**
 
@@ -414,9 +454,21 @@ Use the official documentation for current request fields, account access, costs
 - [TikTok Shop Analytics API](tiktok/data-kd-tiktok/tiktok-shop-analytics/README.md) · `tiktok-shop-analytics` (REST)
 - [TikTok Video Analytics API](tiktok/data-kd-tiktok/tiktok-video-analytics/README.md) · `tiktok-video-analytics` (REST)
 
+**data-public-social-research**
+
+- [TikTok Engagement Statistics API](tiktok/data-public-social-research/data-tiktok-engagement-stats/README.md) · `data-tiktok-engagement-stats` (REST)
+
 **data-tiktok-shop-product-detail**
 
 - [TikTok Shop Product Detail API](tiktok/data-tiktok-shop-product-detail/tiktok-shop-product-detail/README.md) · `tiktok-shop-product-detail` (REST)
+
+### trustpilot (3)
+
+**data-public-social-research**
+
+- [Trustpilot Business Profile API](trustpilot/data-public-social-research/data-trustpilot-business-profile/README.md) · `data-trustpilot-business-profile` (REST)
+- [Trustpilot Business Reviews API](trustpilot/data-public-social-research/data-trustpilot-business-reviews/README.md) · `data-trustpilot-business-reviews` (REST)
+- [Trustpilot Business Search API](trustpilot/data-public-social-research/data-trustpilot-business-search/README.md) · `data-trustpilot-business-search` (REST)
 
 ### walmart (5)
 
@@ -446,6 +498,18 @@ Use the official documentation for current request fields, account access, costs
 - [WooCommerce Product Tags API](woocommerce/woocommerce/woocommerce-product-tags/README.md) · `woocommerce-product-tags` (REST)
 - [WooCommerce Product Variations API](woocommerce/woocommerce/woocommerce-product-variations/README.md) · `woocommerce-product-variations` (REST)
 - [WooCommerce Products API](woocommerce/woocommerce/woocommerce-products/README.md) · `woocommerce-products` (REST)
+
+### x (1)
+
+**data-public-social-research**
+
+- [X Engagement Statistics API](x/data-public-social-research/data-x-engagement-stats/README.md) · `data-x-engagement-stats` (REST)
+
+### youtube (1)
+
+**data-public-social-research**
+
+- [YouTube Engagement Statistics API](youtube/data-public-social-research/data-youtube-engagement-stats/README.md) · `data-youtube-engagement-stats` (REST)
 
 ## Refreshing
 

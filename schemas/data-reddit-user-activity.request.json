@@ -1,0 +1,45 @@
+{
+  "type": "object",
+  "properties": {
+    "target": {
+      "type": "string",
+      "description": "Public Reddit profile URL or username, with optional u/ prefix.",
+      "minLength": 1,
+      "maxLength": 2048,
+      "pattern": "\\S"
+    },
+    "options": {
+      "type": "object",
+      "properties": {
+        "tab": {
+          "type": "string",
+          "enum": [
+            "submitted",
+            "comments",
+            "overview"
+          ],
+          "description": "Choose submissions, comments, or the public activity overview."
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100,
+          "description": "Maximum public activity records to request."
+        },
+        "after": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Continuation cursor returned by the previous page."
+        }
+      },
+      "additionalProperties": false,
+      "description": "Optional parameters for this operation."
+    }
+  },
+  "required": [
+    "target"
+  ],
+  "additionalProperties": false
+}

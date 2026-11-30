@@ -18,9 +18,9 @@ Execution: synchronous; inspect the response envelope and business fields docume
 
 ## Request parameters
 
-| Name | Type | Required | Description | Constraints |
-|---|---|---|---|---|
-| `imageUrl` | string | Yes | URL of the product image to inspect (maximum 1,000 characters) | {} |
+| Name | Type | Required | Description |
+|---|---|---|---|
+| `imageUrl` | string | Yes | Public HTTP(S) image URL up to 1000 characters. Provide a URL to the image, without credentials or a fragment. |
 
 The table summarizes the published fields. Consult the full request definition for nested objects, alternatives, and conditional requirements.
 
@@ -46,36 +46,44 @@ bash examples/curl/run.sh ruiguan-gun-parts-search request.json
 
 ## Response
 
-Follow the response envelope and field paths in the current official API reference linked above. HTTP 200 alone does not establish business success; when the response includes `code`, check that it is `0` before reading `data`. For asynchronous APIs, distinguish the submission receipt from the final task result and follow the documented task polling contract. The response example below is a historical definition-service fixture; it has not been reconciled with the current HTTP response envelope and must not be used to infer top-level field paths.
+Follow the response envelope and field paths in the current official API reference linked above. HTTP 200 alone does not establish business success; when the response includes `code`, check that it is `0` before reading `data`. For asynchronous APIs, distinguish the submission receipt from the final task result and follow the documented task polling contract. The response example below shows the published Nexscope HTTP envelope.
 
 ### Published response example
 
 ```json
 {
-  "total": 1,
-  "data": [
-    {
-      "pdImgOssUrl": "https://example.com/image.jpg",
-      "cosine": 1
-    }
-  ],
-  "detectId": "example-id",
-  "columns": [],
-  "costToken": 1
+  "data": {
+    "total": 1,
+    "data": [
+      {
+        "pdImgOssUrl": "https://example.com/image.jpg",
+        "cosine": 1
+      }
+    ],
+    "detectId": "example-id",
+    "columns": [],
+    "costToken": 1
+  },
+  "code": 0,
+  "msg": null,
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
 }
 ```
 
 ## Full definitions
 
-- [Request definition](../../schemas/ruiguan-gun-parts-search.request.json) — field-descriptors
-- [Response definition](../../schemas/ruiguan-gun-parts-search.response.json) — field-descriptors
+- [Request definition](../../schemas/ruiguan-gun-parts-search.request.json) — json-schema
+- [Response definition](../../schemas/ruiguan-gun-parts-search.response.json) — json-schema
 - [Editable request sample](../../payloads/ruiguan-gun-parts-search.json)
 - [Response fixture](../../examples/responses/ruiguan-gun-parts-search.json)
 
-Some source definitions use field descriptors rather than JSON Schema; these are preserved and labeled rather than presented as strict validation schemas.
+The linked JSON Schemas describe the public request and HTTP response.
 
 ## MCP
 
 Tool name: `nexscope_ruiguan_gun_parts_search`. See [MCP integration](../calling-apis.md#mcp).
 
-Source retrieved: 2026-09-10. See [source and validation notes](../source-notes.md).
+Contract verified: 2026-11-30. See [source and validation notes](../source-notes.md).

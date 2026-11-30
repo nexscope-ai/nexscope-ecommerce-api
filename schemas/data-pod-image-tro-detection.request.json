@@ -1,0 +1,28 @@
+{
+  "type": "object",
+  "properties": {
+    "mainProductImage": {
+      "type": "string",
+      "description": "Public HTTP(S) image URL, Base64 data URI, or raw Base64. JPEG, PNG, WEBP, and GIF up to 10 MiB.",
+      "minLength": 1
+    },
+    "description": {
+      "type": "string",
+      "description": "Optional short product or artwork description.",
+      "maxLength": 1000
+    },
+    "language": {
+      "type": "string",
+      "description": "Response text language.",
+      "enum": [
+        "en",
+        "zh"
+      ],
+      "default": "zh"
+    }
+  },
+  "required": [
+    "mainProductImage"
+  ],
+  "additionalProperties": false
+}

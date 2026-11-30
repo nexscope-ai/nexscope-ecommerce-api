@@ -1,0 +1,490 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "upstreamRequestId": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Source request identifier."
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "requestId": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Gateway request identifier."
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "data": {
+              "type": "object",
+              "properties": {
+                "code": {
+                  "type": "string",
+                  "description": "Business status. OK indicates success."
+                },
+                "message": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "description": "Business message."
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "request_id": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "description": "Source request identifier."
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "data": {
+                  "type": "object",
+                  "properties": {
+                    "asset": {
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "description": "Data asset identifier."
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "asset_code": {
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "description": "Data asset code."
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "description": {
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "description": "Detection and result overview."
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "release_version": {
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "description": "Operation release."
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "data_version": {
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "description": "Trademark data version."
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "not_supported": {
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "description": "Coverage limitations."
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "scope_note": {
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "description": "Scope and result usage."
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "required_filters": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          },
+                          "description": "Detection input conditions."
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "supported_regions": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          },
+                          "description": "Jurisdictions with text detection."
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "profile_only_regions": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          },
+                          "description": "Jurisdictions with registry profiles only."
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "unsupported_regions": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          },
+                          "description": "Uncovered jurisdictions."
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "data_sources": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          },
+                          "description": "Source names."
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "input_fields": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "name": {
+                                "type": "string",
+                                "description": "Field name."
+                              },
+                              "comment": {
+                                "type": "string",
+                                "description": "Field meaning."
+                              }
+                            }
+                          },
+                          "description": "Detector input definitions."
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "candidate_fields": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "name": {
+                                "type": "string",
+                                "description": "Field name."
+                              },
+                              "comment": {
+                                "type": "string",
+                                "description": "Field meaning."
+                              }
+                            }
+                          },
+                          "description": "Name-level candidate definitions."
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "data_fields": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "name": {
+                                "type": "string",
+                                "description": "Field name."
+                              },
+                              "comment": {
+                                "type": "string",
+                                "description": "Field meaning."
+                              }
+                            }
+                          },
+                          "description": "Registration-level result definitions."
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "number_detail_fields": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "name": {
+                                "type": "string",
+                                "description": "Field name."
+                              },
+                              "comment": {
+                                "type": "string",
+                                "description": "Field meaning."
+                              }
+                            }
+                          },
+                          "description": "Number detail definitions."
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "input_aliases": {
+                      "anyOf": [
+                        {
+                          "type": "object",
+                          "description": "Input alias mapping."
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "smart_mode": {
+                      "anyOf": [
+                        {
+                          "type": "object",
+                          "description": "Smart mode defaults."
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "risk_calibration": {
+                      "anyOf": [
+                        {
+                          "type": "object",
+                          "description": "Risk calibration rules."
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "risk_ranking": {
+                      "anyOf": [
+                        {
+                          "type": "object",
+                          "description": "Risk ranking rules."
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "limits": {
+                      "anyOf": [
+                        {
+                          "type": "object",
+                          "description": "Input and output limits."
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "profile_hydration": {
+                      "anyOf": [
+                        {
+                          "type": "object",
+                          "description": "Registry detail enrichment."
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "brand_dictionary": {
+                      "anyOf": [
+                        {
+                          "type": "object",
+                          "description": "Brand flag coverage."
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "output_contract": {
+                      "anyOf": [
+                        {
+                          "type": "object",
+                          "properties": {
+                            "version": {
+                              "anyOf": [
+                                {
+                                  "type": "string",
+                                  "description": "Output structure version."
+                                },
+                                {
+                                  "type": "null"
+                                }
+                              ]
+                            }
+                          }
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "region_coverage": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "region": {
+                                "type": "string",
+                                "description": "Jurisdiction code."
+                              },
+                              "status": {
+                                "type": "string",
+                                "description": "Coverage status."
+                              },
+                              "note": {
+                                "type": "string",
+                                "description": "Coverage note."
+                              }
+                            }
+                          },
+                          "description": "Coverage by jurisdiction."
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "required": [
+                "code",
+                "data"
+              ]
+            }
+          },
+          "required": [
+            "data"
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}
