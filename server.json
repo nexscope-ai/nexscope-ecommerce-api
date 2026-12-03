@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.nexscope/ecommerce",
+  "description": "Ecommerce data MCP: Amazon, TikTok Shop, Walmart, Temu, Ozon, Shopee, 1688, Etsy, eBay & more",
+  "title": "Nexscope",
+  "repository": {
+    "url": "https://github.com/nexscope-ai/nexscope-ecommerce-api",
+    "source": "github"
+  },
+  "version": "1.0.4",
+  "websiteUrl": "https://www.nexscope.ai/mcp-map?co-from=mcp-registry",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.nexscope.ai/mcp",
+      "headers": [
+        {
+          "description": "Bearer API key from Nexscope (or use OAuth sign-in in clients that support it)",
+          "isSecret": true,
+          "name": "Authorization"
+        }
+      ]
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://www.nexscope.ai/favicon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "280x280"
+      ]
+    }
+  ]
+}
