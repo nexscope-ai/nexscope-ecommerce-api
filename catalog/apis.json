@@ -2,9 +2,9 @@
   "title": "Nexscope Ecommerce API",
   "retrievedAt": "2026-09-10",
   "source": "https://www.nexscope.ai/api-docs?co-from=github-ecommerce-api",
-  "count": 451,
+  "count": 452,
   "counts": {
-    "data": 398,
+    "data": 399,
     "creative": 53
   },
   "categories": [
@@ -110,7 +110,7 @@
     },
     {
       "name": "Pages & Websites",
-      "count": 4
+      "count": 5
     },
     {
       "name": "Social Media Data",
@@ -11571,6 +11571,32 @@
       "demo": {
         "platform": "seo",
         "category": "reviews-reputation"
+      }
+    },
+    {
+      "slug": "chrome-ux-report",
+      "name": "Chrome UX Report",
+      "family": "data",
+      "category": "Pages & Websites",
+      "summary": "Look up mobile real-user Core Web Vitals for a public page.",
+      "documentation": "https://www.nexscope.ai/api-docs/chrome-ux-report?co-from=github-ecommerce-api",
+      "localDoc": "docs/data/chrome-ux-report.md",
+      "endpoint": "https://api.nexscope.ai/api/skill-api/v1/skills/chrome-ux-report/run",
+      "method": "POST",
+      "asyncTask": false,
+      "taskResultEndpoint": null,
+      "mcpToolName": "nexscope_chrome_ux_report",
+      "requestSchema": "schemas/chrome-ux-report.request.json",
+      "responseSchema": "schemas/chrome-ux-report.response.json",
+      "requestSchemaFormat": "json-schema",
+      "responseSchemaFormat": "json-schema",
+      "payload": "payloads/chrome-ux-report.json",
+      "responseExample": "examples/responses/chrome-ux-report.json",
+      "requiredAnyGroups": [],
+      "assetUploadConstraints": [],
+      "demo": {
+        "platform": "seo",
+        "category": "pages-websites"
       }
     },
     {

@@ -2,7 +2,7 @@
 
 Runnable Python, Node.js, and Java demos for public, ready Nexscope APIs.
 
-297 demos: 236 use this repository's reviewed catalog and payloads; 61 use the current published API Docs contract.
+298 demos: 237 use this repository's reviewed catalog and payloads; 61 use the current published API Docs contract.
 
 The older repository catalog also contains snapshot entries that are not currently in the public ready list; they remain in the API reference and are not advertised here as runnable demos.
 
@@ -303,10 +303,11 @@ Use the official documentation for current request fields, account access, costs
 - [Reddit User Activity API](reddit/data-public-social-research/data-reddit-user-activity/README.md) · `data-reddit-user-activity` (REST)
 - [Reddit User Profile API](reddit/data-public-social-research/data-reddit-user-profile/README.md) · `data-reddit-user-profile` (REST)
 
-### seo (21)
+### seo (22)
 
 **pages-websites**
 
+- [Chrome UX Report](seo/pages-websites/chrome-ux-report/README.md) · `chrome-ux-report` (REST)
 - [Domain Technologies](seo/pages-websites/seo-domain-technologies/README.md) · `seo-domain-technologies` (REST)
 - [Domain Whois Overview](seo/pages-websites/seo-domain-whois/README.md) · `seo-domain-whois` (REST)
 - [Domains by Technology](seo/pages-websites/seo-domains-by-technology/README.md) · `seo-domains-by-technology` (REST)

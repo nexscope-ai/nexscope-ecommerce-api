@@ -2,7 +2,7 @@
 
 Connect ecommerce workflows to marketplace data, product research, and AI image and video creation through Nexscope APIs.
 
-**Repository snapshot: 451 APIs · 398 Data APIs · 53 Creative APIs · 28 categories**
+**Repository snapshot: 452 APIs · 399 Data APIs · 53 Creative APIs · 28 categories**
 
 [Get an API key](https://www.nexscope.ai/seller/api-access?co-from=github-ecommerce-api) · [Official API docs](https://www.nexscope.ai/api-docs?co-from=github-ecommerce-api) · [Complete catalog](#complete-api-catalog) · [Integration guide](docs/calling-apis.md)
 
@@ -155,12 +155,12 @@ The helpers surface non-2xx responses and print the returned JSON. They do not c
 
 | Path | Contents |
 |---|---|
-| [docs/data/](docs/data/) | 199 Data API references |
+| [docs/data/](docs/data/) | 399 Data API references |
 | [docs/creative/](docs/creative/) | 53 Creative API references |
 | [catalog/apis.json](catalog/apis.json) | Complete inventory, categories, links, endpoints, and definition formats |
-| [schemas/](schemas/) | 433 request and 433 response definitions |
-| [payloads/](payloads/) | 433 published request samples |
-| [examples/responses/](examples/responses/) | 433 published response fixtures |
+| [schemas/](schemas/) | 452 request and 452 response definitions |
+| [payloads/](payloads/) | 452 published request samples |
+| [examples/responses/](examples/responses/) | 452 published response fixtures |
 | [examples/](examples/) | cURL, JavaScript, and Python clients for every catalog entry |
 | [docs/calling-apis.md](docs/calling-apis.md) | Authentication, tasks, media, and MCP guidance |
 
@@ -168,7 +168,7 @@ The helpers surface non-2xx responses and print the returned JSON. They do not c
 
 This catalog retains the original 225 entries and adds 11 WooCommerce production APIs (2026-10-29). It also adds two SIF production APIs (2026-11-02, reflecting the 2026-10-31 source contract). Other entries keep their documented snapshot dates. Each entry links to its definitions, sample payload and official reference.
 
-### Data APIs — 239
+### Data APIs — 240
 
 #### Amazon Marketplace Intelligence (26)
 
@@ -496,10 +496,11 @@ This catalog retains the original 225 entries and adds 11 WooCommerce production
 | [SEZNAM Organic SERP](docs/data/seo-seznam-serp.md) | Bounded seznam organic search results with observed ranking and source URLs. |
 | [SERP AI Summary](docs/data/seo-serp-ai-summary.md) | Retrieve bounded Nexscope SERP AI Summary results. |
 
-#### Pages & Websites (4)
+#### Pages & Websites (5)
 
 | API | Description |
 | --- | --- |
+| [Chrome UX Report](docs/data/chrome-ux-report.md) | Look up mobile real-user Core Web Vitals for a public page. |
 | [Domain Technologies](docs/data/seo-domain-technologies.md) | Bounded technology observations for one public domain. |
 | [Web Brand Mentions](docs/data/seo-web-brand-mentions.md) | Bounded Web Brand Mentions observations. |
 | [Domains by Technology](docs/data/seo-domains-by-technology.md) | Bounded Domains by Technology observations. |
@@ -768,6 +769,8 @@ These tools use an owned Seller Central connection where required. The JSON exam
 | [Amazon SP-API POST /uploads/2020-11-01/uploadDestinations/{resource}](docs/data/amazon-sp-api-uploads-createuploaddestinationforresource.md) | `POST /spapi/createUploadDestinationForResource` |
 
 ## Source, coverage, and validation
+
+Chrome UX Report was synced on 2026-12-08 from [production API Docs](https://api.nexscope.ai/api/skill-api/v1/api-docs), the published examples, and production MCP discovery.
 
 Snapshot: **2026-09-10**, from the [official API directory](https://www.nexscope.ai/api-docs?co-from=github-ecommerce-api) and its public definition service. Counts refer to documented API entries, not every supporting HTTP route. The original 225-entry inventory plus the scoped WooCommerce and SIF additions is included; live documentation can change after each recorded snapshot.
 

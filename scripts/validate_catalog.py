@@ -37,13 +37,13 @@ RESEARCH_ENDPOINTS = {
 def validate():
     catalog = json.loads((ROOT / 'catalog/apis.json').read_text(encoding='utf-8'))
     apis = catalog['apis']
-    assert len(apis) == catalog['count'] == 451
-    assert len({a['slug'] for a in apis}) == 451
-    assert Counter(a['family'] for a in apis) == catalog['counts'] == {'data': 398, 'creative': 53}
+    assert len(apis) == catalog['count'] == 452
+    assert len({a['slug'] for a in apis}) == 452
+    assert Counter(a['family'] for a in apis) == catalog['counts'] == {'data': 399, 'creative': 53}
     assert Counter(a['category'] for a in apis) == {c['name']: c['count'] for c in catalog['categories']}
     assert len(catalog['categories']) == 28
     scoped = [api for api in apis if 'demo' in api]
-    assert len(scoped) == 40 and sum(api['asyncTask'] for api in scoped) == 14
+    assert len(scoped) == 41 and sum(api['asyncTask'] for api in scoped) == 14
     spapi = [api for api in apis if api['slug'].startswith('amazon-sp-api-')]
     assert len(spapi) == 159 and len({api['endpoint'] for api in spapi}) == 159
     assert sum(api['slug'].startswith('amazon-sp-api-auth-') for api in spapi) == 5
@@ -90,7 +90,7 @@ def validate():
             for url in re.findall(r'https://www\.nexscope\.ai/[^\s)]+', text):
                 attribution = 'co-from=cline' if path == ROOT / 'llms-install.md' else 'co-from=github-ecommerce-api'
                 assert attribution in url, (path, url)
-    print('PASS: 451 APIs, 28 categories, 451 docs, 902 definitions, 451 payloads, 451 response fixtures; links and attribution checked.')
+    print('PASS: 452 APIs, 28 categories, 452 docs, 904 definitions, 452 payloads, 452 response fixtures; links and attribution checked.')
 
 if __name__ == '__main__':
     validate()

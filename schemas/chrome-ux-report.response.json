@@ -1,0 +1,137 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "required": [
+            "status",
+            "level",
+            "target",
+            "firstDate",
+            "lastDate",
+            "p75"
+          ],
+          "properties": {
+            "p75": {
+              "required": [
+                "lcpMs",
+                "inpMs",
+                "cls"
+              ],
+              "properties": {
+                "cls": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "description": "Unitless Cumulative Layout Shift p75."
+                },
+                "inpMs": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "description": "Interaction to Next Paint p75 in milliseconds."
+                },
+                "lcpMs": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "description": "Largest Contentful Paint p75 in milliseconds."
+                }
+              },
+              "additionalProperties": false,
+              "type": [
+                "object",
+                "null"
+              ]
+            },
+            "firstDate": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "Inclusive first observation date in YYYY-MM-DD."
+            },
+            "level": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "URL",
+                "ORIGIN",
+                null
+              ]
+            },
+            "status": {
+              "type": "string",
+              "enum": [
+                "AVAILABLE",
+                "NO_DATA"
+              ]
+            },
+            "target": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "Page URL or origin that supplied the measurements."
+            },
+            "lastDate": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "Inclusive last observation date in YYYY-MM-DD."
+            }
+          },
+          "additionalProperties": false,
+          "type": "object"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ],
+  "type": "object"
+}
