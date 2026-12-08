@@ -1,36 +1,121 @@
 {
   "type": "object",
-  "description": "Search parameters for the patent provider.",
+  "description": "Patent search parameters.",
   "fields": [
     {
       "name": "queryText",
       "type": "string",
-      "required": false,
-      "description": "Optional patent Analytics query expression forwarded as documented by the provider.",
-      "example": "TI=(wireless speaker)",
+      "required": true,
+      "description": "Analytics query expression, at most 12,000 characters; supports TACD:, TAC:, TA: and AND/OR/NOT.",
+      "example": "TACD: virtual reality",
       "constraints": {}
     },
     {
-      "name": "pageNum",
+      "name": "limit",
       "type": "integer",
       "required": false,
-      "description": "Page number.",
-      "example": 1,
+      "description": "Number of records, 1–1000; default 10.",
+      "example": 10,
       "constraints": {}
     },
     {
-      "name": "pageSize",
+      "name": "offset",
       "type": "integer",
       "required": false,
-      "description": "Results per page.",
-      "example": 20,
+      "description": "Offset, 0–19,999; limit + offset must not exceed 20,000; default 0.",
+      "example": 0,
+      "constraints": {}
+    },
+    {
+      "name": "sort",
+      "type": "array",
+      "required": false,
+      "description": "Optional sort rules. Each item requires a field and an order. Field values are PBDT_YEARMONTHDAY, APD_YEARMONTHDAY, ISD, and SCORE. Order values are DESC and ASC.",
+      "example": [
+        {
+          "field": "SCORE",
+          "order": "DESC"
+        }
+      ],
+      "constraints": {
+        "items": {
+          "required": [
+            "field",
+            "order"
+          ],
+          "type": "object",
+          "properties": {
+            "field": {
+              "type": "string",
+              "enum": [
+                "PBDT_YEARMONTHDAY",
+                "APD_YEARMONTHDAY",
+                "ISD",
+                "SCORE"
+              ]
+            },
+            "order": {
+              "type": "string",
+              "enum": [
+                "DESC",
+                "ASC"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "stemming",
+      "type": "integer",
+      "required": false,
+      "description": "Stemming: 1 enabled, 0 disabled (default).",
+      "example": 0,
+      "constraints": {}
+    },
+    {
+      "name": "collapseType",
+      "type": "string",
+      "required": false,
+      "description": "Deduplication: ALL (default), APNO, DOCDB, INPADOC or EXTEND.",
+      "example": "ALL",
+      "constraints": {}
+    },
+    {
+      "name": "collapseBy",
+      "type": "string",
+      "required": false,
+      "description": "Deduplication sort field: APD, PBD, AUTHORITY or SCORE.",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "collapseOrder",
+      "type": "string",
+      "required": false,
+      "description": "Deduplication order: OLDEST or LATEST.",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "collapseOrderAuthority",
+      "type": "array",
+      "required": false,
+      "description": "Authority priority when collapseBy=AUTHORITY.",
+      "example": [],
       "constraints": {}
     }
   ],
   "example": {
-    "pageSize": 20,
-    "queryText": "TI=(wireless speaker)",
-    "pageNum": 1
+    "queryText": "TACD: virtual reality",
+    "limit": 10,
+    "offset": 0,
+    "sort": [
+      {
+        "field": "SCORE",
+        "order": "DESC"
+      }
+    ]
   },
   "jsonSchema": null
 }

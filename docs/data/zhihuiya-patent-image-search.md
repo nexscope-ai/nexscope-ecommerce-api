@@ -1,12 +1,12 @@
 # Nexscope Patent Image Search API
 
-Perform visual similarity search for design patents using an image URL, with filtering by country, legal status, date ranges, Locarno classification, and assignee. Supports design patent types only (type D).
+Find visually similar design and utility model patents from an image URL.
 
 [All APIs](../../README.md#complete-api-catalog) · [Official documentation](https://www.nexscope.ai/api-docs/zhihuiya-patent-image-search?view=api&co-from=github-ecommerce-api)
 
 Category: Patent & IP Risk · Data API
 
-Perform visual similarity search for design patents using an image URL, with filtering by country, legal status, date ranges, Locarno classification, and assignee. Supports design patent types only (type D).
+Find visually similar design and utility model patents from an image URL.
 
 ## Endpoint
 
@@ -21,8 +21,8 @@ Execution: synchronous; inspect the response envelope and business fields docume
 | Name | Type | Required | Description | Constraints |
 |---|---|---|---|---|
 | `url` | string | Yes | Image URL (maximum 1,000 characters) | {} |
-| `patentType` | string | Yes | Patent type: D for a design patent or U for a utility model patent. Default: D | {} |
-| `model` | integer | Yes | Image-search model. Design patents: 1 (smart association, recommended) or 2 (search this image). Utility model patents: 3 (match shape) or 4 (match shape, pattern, and color; recommended) | {} |
+| `patentType` | string | Yes | Use D for design patents or U for utility model patents. | {"allowedValues": ["D", "U"]} |
+| `model` | integer | No | Required for D: 1 (smart association) or 2 (search this image). For U: 3 (match shape) or 4 (match shape, pattern, and color), default 4. | {"allowedValues": [1, 2, 3, 4]} |
 | `country` | string | No | Patent authority codes for countries, organizations, or regions, separated by commas, for example CN,US,JP. Omit to search all patent authorities | {} |
 | `loc` | string | No | LOC classifications (Locarno classification numbers). Join multiple classifications with AND, OR, or NOT | {} |
 | `legalStatus` | string | No | Comma-separated patent legal-status codes. Values: 1 (published), 2 (substantive examination), 3 (granted), 8 (duplicate-grant avoidance), 11 (withdrawn), 12 (withdrawn-unspecified), 17 (deemed withdrawn), 18 (voluntarily withdrawn), 13 (rejected), 14 (fully revoked), 15 (expired), 16 (annual fee unpaid), 21 (rights restored), 22 (rights terminated), 23 (partially invalid), 24 (application terminated), 30 (abandoned), 19 (deemed abandoned), 20 (voluntarily abandoned), 25 (abandoned-unspecified), 222 (PCT did not enter designated state within designation period), 223 (PCT entered designated state within designation period), 224 (PCT entered designated state after designation period), and 225 (PCT did not enter designated state after designation period) | {} |
@@ -77,35 +77,43 @@ bash examples/curl/run.sh zhihuiya-patent-image-search request.json
 
 ## Response
 
-Follow the response envelope and field paths in the current official API reference linked above. HTTP 200 alone does not establish business success; when the response includes `code`, check that it is `0` before reading `data`. For asynchronous APIs, distinguish the submission receipt from the final task result and follow the documented task polling contract. The response example below is a historical definition-service fixture; it has not been reconciled with the current HTTP response envelope and must not be used to infer top-level field paths.
+Check that the HTTP request succeeded and that the response envelope has `code: 0`. Read the operation result in `data`.
 
 ### Published response example
 
 ```json
 {
-  "total": 1,
-  "allRecordsCount": 1,
-  "data": [
-    {
-      "patentId": "example-id",
-      "url": "https://example.com/image.jpg",
-      "score": 1,
-      "loc": [],
-      "locMatch": 1,
-      "apdt": 1,
-      "pbdt": 1,
-      "imgId": "example-id"
-    }
-  ],
-  "columns": [],
-  "costToken": 1
+  "data": {
+    "total": 1,
+    "allRecordsCount": 1,
+    "data": [
+      {
+        "patentId": "example-id",
+        "url": "https://example.com/image.jpg",
+        "score": 1,
+        "loc": [],
+        "locMatch": 1,
+        "apdt": 1,
+        "pbdt": 1,
+        "imgId": "example-id"
+      }
+    ],
+    "columns": [],
+    "costToken": 1
+  },
+  "code": 0,
+  "msg": null,
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
 }
 ```
 
 ## Full definitions
 
 - [Request definition](../../schemas/zhihuiya-patent-image-search.request.json) — field-descriptors
-- [Response definition](../../schemas/zhihuiya-patent-image-search.response.json) — field-descriptors
+- [Response definition](../../schemas/zhihuiya-patent-image-search.response.json) — json-schema
 - [Editable request sample](../../payloads/zhihuiya-patent-image-search.json)
 - [Response fixture](../../examples/responses/zhihuiya-patent-image-search.json)
 
@@ -115,4 +123,4 @@ Some source definitions use field descriptors rather than JSON Schema; these are
 
 Tool name: `nexscope_zhihuiya_patent_image_search`. See [MCP integration](../calling-apis.md#mcp).
 
-Source retrieved: 2026-09-10. See [source and validation notes](../source-notes.md).
+Production contract verified: 2026-12-08. See [source and validation notes](../source-notes.md).

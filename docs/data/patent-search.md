@@ -20,9 +20,15 @@ Execution: synchronous; inspect the response envelope and business fields docume
 
 | Name | Type | Required | Description | Constraints |
 |---|---|---|---|---|
-| `queryText` | string | No | Optional patent Analytics query expression forwarded as documented by the provider. | {} |
-| `pageNum` | integer | No | Page number. | {} |
-| `pageSize` | integer | No | Results per page. | {} |
+| `queryText` | string | Yes | Analytics query expression, at most 12,000 characters; supports TACD:, TAC:, TA: and AND/OR/NOT. | {} |
+| `limit` | integer | No | Number of records, 1–1000; default 10. | {} |
+| `offset` | integer | No | Offset, 0–19,999; limit + offset must not exceed 20,000; default 0. | {} |
+| `sort` | array | No | Optional sort rules. Each item requires a field and an order. Field values are PBDT_YEARMONTHDAY, APD_YEARMONTHDAY, ISD, and SCORE. Order values are DESC and ASC. | {"items": {"required": ["field", "order"], "type": "object", "properties": {"field": {"type": "string", "enum": ["PBDT_YEARMONTHDAY", "APD_YEARMONTHDAY", "ISD", "SCORE"]}, "order": {"type": "string", "enum": ["DESC", "ASC"]}}}} |
+| `stemming` | integer | No | Stemming: 1 enabled, 0 disabled (default). | {} |
+| `collapseType` | string | No | Deduplication: ALL (default), APNO, DOCDB, INPADOC or EXTEND. | {} |
+| `collapseBy` | string | No | Deduplication sort field: APD, PBD, AUTHORITY or SCORE. | {} |
+| `collapseOrder` | string | No | Deduplication order: OLDEST or LATEST. | {} |
+| `collapseOrderAuthority` | array | No | Authority priority when collapseBy=AUTHORITY. | {} |
 
 The table summarizes the published fields. Consult the full request definition for nested objects, alternatives, and conditional requirements.
 
@@ -38,38 +44,62 @@ bash examples/curl/run.sh patent-search request.json
 # Or: python3 examples/python/run.py patent-search request.json
 ```
 
-### Published request example
+### Request example
 
 ```json
 {
-  "pageSize": 20,
-  "queryText": "TI=(wireless speaker)",
-  "pageNum": 1
+  "queryText": "TACD: virtual reality",
+  "limit": 10,
+  "offset": 0,
+  "sort": [
+    {
+      "field": "SCORE",
+      "order": "DESC"
+    }
+  ]
 }
 ```
 
 ## Response
 
-Follow the response envelope and field paths in the current official API reference linked above. HTTP 200 alone does not establish business success; when the response includes `code`, check that it is `0` before reading `data`. For asynchronous APIs, distinguish the submission receipt from the final task result and follow the documented task polling contract. The response example below is a historical definition-service fixture; it has not been reconciled with the current HTTP response envelope and must not be used to infer top-level field paths.
+Check that the HTTP request succeeded and that the response envelope has `code: 0`. Read the operation result in `data`. Within the result, `total` counts records in the current response, `allRecordsCount` gives the full hit count, and `data[]` contains records with publication number `pn`.
 
 ### Published response example
 
 ```json
 {
-  "data": [
-    {
-      "patentId": "CN123456789",
-      "publicationNumber": "CN123456789A"
-    }
-  ],
-  "total": 1
+  "data": {
+    "total": 1,
+    "allRecordsCount": 1,
+    "data": [
+      {
+        "patentId": "123456789",
+        "pn": "CN123456789A",
+        "title": "Virtual reality display",
+        "apdt": 20200101,
+        "pbdt": 20210101,
+        "apno": "CN202010000001",
+        "authority": "CN",
+        "inventor": "A | B",
+        "originalAssignee": "Company A",
+        "currentAssignee": "Company B"
+      }
+    ],
+    "columns": []
+  },
+  "code": 0,
+  "msg": null,
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
 }
 ```
 
 ## Full definitions
 
 - [Request definition](../../schemas/patent-search.request.json) — field-descriptors
-- [Response definition](../../schemas/patent-search.response.json) — field-descriptors
+- [Response definition](../../schemas/patent-search.response.json) — json-schema
 - [Editable request sample](../../payloads/patent-search.json)
 - [Response fixture](../../examples/responses/patent-search.json)
 
@@ -79,4 +109,4 @@ Some source definitions use field descriptors rather than JSON Schema; these are
 
 Tool name: `nexscope_patent_search`. See [MCP integration](../calling-apis.md#mcp).
 
-Source retrieved: 2026-09-10. See [source and validation notes](../source-notes.md).
+Production contract verified: 2026-12-08. See [source and validation notes](../source-notes.md).

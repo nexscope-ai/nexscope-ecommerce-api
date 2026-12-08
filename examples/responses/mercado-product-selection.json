@@ -1,15 +1,19 @@
 {
-  "code": "200",
+  "data": {
+    "type": "rawMcpToolResult",
+    "toolName": "categorySearch",
+    "charged": false,
+    "data": {},
+    "contentText": "Category results...",
+    "textParsedAsJson": true,
+    "total": 1,
+    "costToken": 0,
+    "costTime": 308
+  },
+  "code": 0,
   "msg": "ok",
-  "errcode": 200,
-  "errmsg": "ok",
-  "type": "rawMcpToolResult",
-  "toolName": "categorySearch",
-  "charged": false,
-  "data": {},
-  "contentText": "Category results...",
-  "textParsedAsJson": true,
-  "total": 1,
-  "costToken": 0,
-  "costTime": 308
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
 }

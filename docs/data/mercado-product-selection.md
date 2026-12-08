@@ -1,6 +1,6 @@
 # Mercado Product Selection API
 
-Run one of 24 documented Mercado Libre product, category, trend, seller, review, rate, or usage tools.
+Run one of 23 documented Mercado Libre product, category, trend, seller, review, or exchange-rate tools.
 
 [All APIs](../../README.md#complete-api-catalog) · [Official documentation](https://www.nexscope.ai/api-docs/mercado-product-selection?view=api&co-from=github-ecommerce-api)
 
@@ -20,7 +20,7 @@ Execution: synchronous; inspect the response envelope and business fields docume
 
 | Name | Type | Required | Description | Constraints |
 |---|---|---|---|---|
-| `toolName` | string | Yes | Exact Mercado tool name. | {"allowedValues": ["catalogHistory", "catalogInfo", "catalogSearch", "categorySearch", "categorySmallSearch", "itemHistory", "itemInfo", "itemSearch", "keywordDateSearch", "keywordMonthSearch", "keywordReverse", "myUsage", "rateInfo", "reviewSearch", "sellerSearch", "trendBrandTopBrand", "trendBrandTopItem", "trendBrandTopSeller", "trendNewItems", "trendPrice", "trendSale", "trendSoldHis", "trendStatistical", "trendStoreInventoryType"]} |
+| `toolName` | string | Yes | Exact Mercado tool name. | {"allowedValues": ["catalogHistory", "catalogInfo", "catalogSearch", "categorySearch", "categorySmallSearch", "itemHistory", "itemInfo", "itemSearch", "keywordDateSearch", "keywordMonthSearch", "keywordReverse", "rateInfo", "reviewSearch", "sellerSearch", "trendBrandTopBrand", "trendBrandTopItem", "trendBrandTopSeller", "trendNewItems", "trendPrice", "trendSale", "trendSoldHis", "trendStatistical", "trendStoreInventoryType"]} |
 | `arguments` | object | Yes | Arguments for the selected tool. | {} |
 
 The table summarizes the published fields. Consult the full request definition for nested objects, alternatives, and conditional requirements.
@@ -51,32 +51,36 @@ bash examples/curl/run.sh mercado-product-selection request.json
 
 ## Response
 
-Follow the response envelope and field paths in the current official API reference linked above. HTTP 200 alone does not establish business success; when the response includes `code`, check that it is `0` before reading `data`. For asynchronous APIs, distinguish the submission receipt from the final task result and follow the documented task polling contract. The response example below is a historical definition-service fixture; it has not been reconciled with the current HTTP response envelope and must not be used to infer top-level field paths.
+Check that the HTTP request succeeded and that the response envelope has `code: 0`. Read the operation result in `data`.
 
 ### Published response example
 
 ```json
 {
-  "code": "200",
+  "data": {
+    "type": "rawMcpToolResult",
+    "toolName": "categorySearch",
+    "charged": false,
+    "data": {},
+    "contentText": "Category results...",
+    "textParsedAsJson": true,
+    "total": 1,
+    "costToken": 0,
+    "costTime": 308
+  },
+  "code": 0,
   "msg": "ok",
-  "errcode": 200,
-  "errmsg": "ok",
-  "type": "rawMcpToolResult",
-  "toolName": "categorySearch",
-  "charged": false,
-  "data": {},
-  "contentText": "Category results...",
-  "textParsedAsJson": true,
-  "total": 1,
-  "costToken": 0,
-  "costTime": 308
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
 }
 ```
 
 ## Full definitions
 
 - [Request definition](../../schemas/mercado-product-selection.request.json) — field-descriptors
-- [Response definition](../../schemas/mercado-product-selection.response.json) — field-descriptors
+- [Response definition](../../schemas/mercado-product-selection.response.json) — json-schema
 - [Editable request sample](../../payloads/mercado-product-selection.json)
 - [Response fixture](../../examples/responses/mercado-product-selection.json)
 
@@ -86,4 +90,4 @@ Some source definitions use field descriptors rather than JSON Schema; these are
 
 Tool name: `nexscope_mercado_product_selection`. See [MCP integration](../calling-apis.md#mcp).
 
-Source retrieved: 2026-09-10. See [source and validation notes](../source-notes.md).
+Production contract verified: 2026-12-08. See [source and validation notes](../source-notes.md).

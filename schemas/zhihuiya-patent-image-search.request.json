@@ -1,6 +1,6 @@
 {
   "type": "object",
-  "description": "Request parameters documented by ecommerce.Nexscope-patent-image-search.",
+  "description": "Image search parameters for design and utility model patents.",
   "fields": [
     {
       "name": "url",
@@ -14,17 +14,29 @@
       "name": "patentType",
       "type": "string",
       "required": true,
-      "description": "Patent type: D for a design patent or U for a utility model patent. Default: D",
+      "description": "Use D for design patents or U for utility model patents.",
       "example": "D",
-      "constraints": {}
+      "constraints": {
+        "allowedValues": [
+          "D",
+          "U"
+        ]
+      }
     },
     {
       "name": "model",
       "type": "integer",
-      "required": true,
-      "description": "Image-search model. Design patents: 1 (smart association, recommended) or 2 (search this image). Utility model patents: 3 (match shape) or 4 (match shape, pattern, and color; recommended)",
+      "required": false,
+      "description": "Required for D: 1 (smart association) or 2 (search this image). For U: 3 (match shape) or 4 (match shape, pattern, and color), default 4.",
       "example": 1,
-      "constraints": {}
+      "constraints": {
+        "allowedValues": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
     },
     {
       "name": "country",
@@ -103,7 +115,7 @@
       "type": "integer",
       "required": false,
       "description": "Number of patents to return, from 1 to 100. Default: 10",
-      "example": 5,
+      "example": 10,
       "constraints": {}
     },
     {
@@ -183,7 +195,7 @@
       "type": "integer",
       "required": false,
       "description": "Whether to return images over HTTPS: 1 for HTTPS and 0 for HTTP. Default: 0",
-      "example": 1,
+      "example": 0,
       "constraints": {}
     },
     {
@@ -196,15 +208,15 @@
     }
   ],
   "example": {
+    "limit": 10,
+    "isHttps": 0,
+    "preFilter": 1,
+    "model": 1,
+    "patentType": "D",
     "url": "https://m.media-amazon.com/images/I/719mRAn2VrL._AC_SL1500_.jpg",
     "country": "US",
     "offset": 0,
-    "stemming": 0,
-    "limit": 5,
-    "isHttps": 1,
-    "preFilter": 1,
-    "model": 1,
-    "patentType": "D"
+    "stemming": 0
   },
   "jsonSchema": null
 }

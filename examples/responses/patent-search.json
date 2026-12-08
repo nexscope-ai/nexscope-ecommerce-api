@@ -1,9 +1,27 @@
 {
-  "data": [
-    {
-      "patentId": "CN123456789",
-      "publicationNumber": "CN123456789A"
-    }
-  ],
-  "total": 1
+  "data": {
+    "total": 1,
+    "allRecordsCount": 1,
+    "data": [
+      {
+        "patentId": "123456789",
+        "pn": "CN123456789A",
+        "title": "Virtual reality display",
+        "apdt": 20200101,
+        "pbdt": 20210101,
+        "apno": "CN202010000001",
+        "authority": "CN",
+        "inventor": "A | B",
+        "originalAssignee": "Company A",
+        "currentAssignee": "Company B"
+      }
+    ],
+    "columns": []
+  },
+  "code": 0,
+  "msg": null,
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
 }

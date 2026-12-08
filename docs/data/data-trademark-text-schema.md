@@ -12,7 +12,7 @@ Category: Patent & IP Risk · Data API
 
 Send `Authorization: Bearer YOUR_API_KEY` and `Content-Type: application/json`.
 
-Supply an empty JSON object or omit the body. This endpoint returns the detector field reference.
+Supply an empty JSON object or omit the body. This free endpoint returns the detector field reference.
 
 ## Request fields
 

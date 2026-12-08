@@ -1,14 +1,22 @@
 {
-  "total": 1,
-  "data": [
-    {
-      "patentId": "example-id",
-      "simpleLegalStatus": [],
-      "legalStatus": [],
-      "eventStatus": [],
-      "legalDate": 1
-    }
-  ],
-  "columns": [],
-  "costToken": 1
+  "data": {
+    "total": 1,
+    "data": [
+      {
+        "patentId": "example-id",
+        "simpleLegalStatus": [],
+        "legalStatus": [],
+        "eventStatus": [],
+        "legalDate": 20190702
+      }
+    ],
+    "columns": [],
+    "costToken": 1
+  },
+  "code": 0,
+  "msg": null,
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
 }

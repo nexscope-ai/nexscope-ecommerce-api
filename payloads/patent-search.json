@@ -1,5 +1,11 @@
 {
-  "pageSize": 20,
-  "queryText": "TI=(wireless speaker)",
-  "pageNum": 1
+  "queryText": "TACD: virtual reality",
+  "limit": 10,
+  "offset": 0,
+  "sort": [
+    {
+      "field": "SCORE",
+      "order": "DESC"
+    }
+  ]
 }

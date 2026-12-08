@@ -1,6 +1,6 @@
 {
   "type": "object",
-  "description": "toolName must be one of the 24 documented values. Required argument fields depend on toolName.",
+  "description": "toolName must be one of the 23 documented values. Required argument fields depend on toolName.",
   "fields": [
     {
       "name": "toolName",
@@ -21,7 +21,6 @@
           "keywordDateSearch",
           "keywordMonthSearch",
           "keywordReverse",
-          "myUsage",
           "rateInfo",
           "reviewSearch",
           "sellerSearch",
@@ -43,16 +42,16 @@
       "required": true,
       "description": "Arguments for the selected tool.",
       "example": {
-        "searchText": "Auriculares",
-        "siteId": "MLM"
+        "siteId": "MLM",
+        "searchText": "Auriculares"
       },
       "constraints": {}
     }
   ],
   "example": {
     "arguments": {
-      "searchText": "Auriculares",
-      "siteId": "MLM"
+      "siteId": "MLM",
+      "searchText": "Auriculares"
     },
     "toolName": "categorySearch"
   },

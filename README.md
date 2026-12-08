@@ -435,12 +435,12 @@ This catalog retains the original 225 entries and adds 11 WooCommerce production
 | [Ruiguan Trademark Graphic Detection API](docs/data/ruiguan-trademark-graphic-detection.md) | Detect graphic trademarks in product images by comparing against registered trademark databases across 15 major trademark offices using YOLO-based object detection and visual similarity. |
 | [Text Trademark Detector API](docs/data/text-trademark-detector.md) | Text trademark detection and infringement risk analysis for e-commerce product listings. |
 | [Utility Patent Detector API](docs/data/utility-patent-detector.md) | Detect and search for similar utility/invention patents based on product information. |
-| [Nexscope Patent Image Search API](docs/data/zhihuiya-patent-image-search.md) | Perform visual similarity search for design patents using an image URL, with filtering by country, legal status, date ranges, Locarno classification, and assignee. Supports design patent types only (type D). |
+| [Nexscope Patent Image Search API](docs/data/zhihuiya-patent-image-search.md) | Find visually similar design and utility model patents from an image URL. |
 | [Nexscope Utility Patent Image Search API](docs/data/zhihuiya-utility-patent-image-search.md) | Perform visual similarity search for utility model patents using an image URL, with filtering by country, legal status, date ranges, and assignee. Supports utility model patents only (type U) with shape-only or shape+pattern+color matching models. |
 | [Design Similarity Search API](docs/data/design-similarity-search.md) | Find similar design-registration candidates from a product image. |
 | [Design Registration Details API](docs/data/design-registration-details.md) | Look up design-registration details by ID or primary number. |
 | [Trademark Text Detection API](docs/data/data-trademark-text-detection.md) | Screen product titles or descriptions for trademark matches, risk-ranked candidates, jurisdiction coverage and registration evidence. |
-| [Trademark Detection Field Reference API](docs/data/data-trademark-text-schema.md) | Retrieve supported jurisdictions, field definitions, detection limits and the current trademark data version. |
+| [Trademark Detection Field Reference API](docs/data/data-trademark-text-schema.md) | Retrieve supported jurisdictions, field definitions, detection limits and the current trademark data version at no credit cost. |
 | [Print-on-Demand Image IP Search API](docs/data/data-pod-image-tro-detection.md) | Find similar IP for print-on-demand artwork and review similarity scores and any available temporary restraining order case details. |
 
 #### Product & Market Research (2)
@@ -448,7 +448,7 @@ This catalog retains the original 225 entries and adds 11 WooCommerce production
 | API | Purpose |
 |---|---|
 | [Mercado Market Intelligence API](docs/data/mercado-market-intelligence.md) | Mercado Market Intelligence public data API. |
-| [Mercado Product Selection API](docs/data/mercado-product-selection.md) | Run one of 24 documented Mercado Libre product, category, trend, seller, review, rate, or usage tools. |
+| [Mercado Product Selection API](docs/data/mercado-product-selection.md) | Run one of 23 documented Mercado Libre product, category, trend, seller, review, or exchange-rate tools. |
 
 #### Amazon Advertising (8)
 

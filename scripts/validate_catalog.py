@@ -57,7 +57,10 @@ def validate():
         assert re.fullmatch(r'[a-z0-9-]+', slug)
         expected = PROCUREMENT_ENDPOINTS.get(slug, SIF_ENDPOINTS.get(slug, WOO_ENDPOINTS.get(slug, f'https://api.nexscope.ai/api/skill-api/v1/skills/{slug}/run')))
         expected = RESEARCH_ENDPOINTS.get(slug, expected)
-        if slug == 'social-github-repository-search':
+        if slug == 'zhihuiya-utility-patent-image-search':
+            assert api['endpoint'] == 'https://api.nexscope.ai/api/skill-api/v1/skills/zhihuiya-patent-image-search/run'
+            assert api['mcpToolName'] == 'nexscope_zhihuiya_patent_image_search'
+        elif slug == 'social-github-repository-search':
             assert api['endpoint'] == 'https://api.nexscope.ai/social/github/search/repositories'
         elif not slug.startswith('amazon-sp-api-'):
             assert api['endpoint'] == expected

@@ -6,6 +6,5 @@
   "limit": 5,
   "isHttps": 1,
   "preFilter": 1,
-  "model": 4,
   "patentType": "U"
 }

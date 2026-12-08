@@ -47,31 +47,39 @@ bash examples/curl/run.sh patent-legal-status-data request.json
 
 ## Response
 
-Follow the response envelope and field paths in the current official API reference linked above. HTTP 200 alone does not establish business success; when the response includes `code`, check that it is `0` before reading `data`. For asynchronous APIs, distinguish the submission receipt from the final task result and follow the documented task polling contract. The response example below is a historical definition-service fixture; it has not been reconciled with the current HTTP response envelope and must not be used to infer top-level field paths.
+Check that the HTTP request succeeded and that the response envelope has `code: 0`. Read the operation result in `data`. The `legalDate` field is an eight-digit `YYYYMMDD` integer. Format a valid date for display and preserve unrecognized values as returned.
 
 ### Published response example
 
 ```json
 {
-  "total": 1,
-  "data": [
-    {
-      "patentId": "example-id",
-      "simpleLegalStatus": [],
-      "legalStatus": [],
-      "eventStatus": [],
-      "legalDate": 1
-    }
-  ],
-  "columns": [],
-  "costToken": 1
+  "data": {
+    "total": 1,
+    "data": [
+      {
+        "patentId": "example-id",
+        "simpleLegalStatus": [],
+        "legalStatus": [],
+        "eventStatus": [],
+        "legalDate": 20190702
+      }
+    ],
+    "columns": [],
+    "costToken": 1
+  },
+  "code": 0,
+  "msg": null,
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
 }
 ```
 
 ## Full definitions
 
 - [Request definition](../../schemas/patent-legal-status-data.request.json) — field-descriptors
-- [Response definition](../../schemas/patent-legal-status-data.response.json) — field-descriptors
+- [Response definition](../../schemas/patent-legal-status-data.response.json) — json-schema
 - [Editable request sample](../../payloads/patent-legal-status-data.json)
 - [Response fixture](../../examples/responses/patent-legal-status-data.json)
 
@@ -81,4 +89,4 @@ Some source definitions use field descriptors rather than JSON Schema; these are
 
 Tool name: `nexscope_patent_legal_status_data`. See [MCP integration](../calling-apis.md#mcp).
 
-Source retrieved: 2026-09-10. See [source and validation notes](../source-notes.md).
+Production contract verified: 2026-12-08. See [source and validation notes](../source-notes.md).

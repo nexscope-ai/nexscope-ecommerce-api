@@ -1,6 +1,6 @@
 {
   "type": "object",
-  "description": "Request parameters documented by ecommerce.Nexscope-utility-patent-image-search.",
+  "description": "Utility model patent image search parameters. Use patentType U on the shared patent image search endpoint.",
   "fields": [
     {
       "name": "url",
@@ -14,17 +14,26 @@
       "name": "patentType",
       "type": "string",
       "required": true,
-      "description": "Patent type: U for a utility model patent. Default: U",
+      "description": "Set to U for utility model patents.",
       "example": "U",
-      "constraints": {}
+      "constraints": {
+        "allowedValues": [
+          "U"
+        ]
+      }
     },
     {
       "name": "model",
       "type": "integer",
-      "required": true,
-      "description": "Image-search model. Design patents: 1 (smart association, recommended) or 2 (search this image). Utility model patents: 3 (match shape) or 4 (match shape, pattern, and color; recommended)",
+      "required": false,
+      "description": "3 matches shape. The default 4 matches shape, pattern, and color.",
       "example": 4,
-      "constraints": {}
+      "constraints": {
+        "allowedValues": [
+          3,
+          4
+        ]
+      }
     },
     {
       "name": "country",
@@ -103,7 +112,7 @@
       "type": "integer",
       "required": false,
       "description": "Number of patents to return, from 1 to 100. Default: 10",
-      "example": 5,
+      "example": 10,
       "constraints": {}
     },
     {
@@ -183,7 +192,7 @@
       "type": "integer",
       "required": false,
       "description": "Whether to return images over HTTPS: 1 for HTTPS and 0 for HTTP. Default: 0",
-      "example": 1,
+      "example": 0,
       "constraints": {}
     },
     {
@@ -203,7 +212,6 @@
     "limit": 5,
     "isHttps": 1,
     "preFilter": 1,
-    "model": 4,
     "patentType": "U"
   },
   "jsonSchema": null

@@ -45,3 +45,9 @@ Offline checks cover catalog totals, local links, attribution, request preparati
 ## November 30 research contract refresh
 
 The production Catalog, OpenAPI, and MCP tools/list confirm 18 new trademark, design, and public social research tools and eight updated public IP research contracts. The new examples and two updated trademark examples match the published documentation data. The 15 social response fixtures show the no-data format. Per-API demos use the publicly listed ready endpoints and preview requests by default.
+
+## Patent, trademark and Mercado Libre contract synchronization (2026-12-08)
+
+Reconciled the patent search, legal status, patent image search and Mercado Libre contracts using the [production API definitions](https://api.nexscope.ai/api/skill-api/v1/api-docs) and [OpenAPI](https://api.nexscope.ai/openapi.json). The existing utility-model example uses the shared patent image search endpoint with `patentType: U`. The trademark field reference documents its free usage. Examples are illustrative production documentation fixtures.
+
+Source snapshot SHA-256: `cfd5aa15fa56df48bb684f5618ce0d822e7062508559110e08e2efdfd66fec14` (API definitions), `e8f77ca8acfab03fc179d865e7cff8b1935c65d230028ede3196c8ed41b1de76` (OpenAPI).
