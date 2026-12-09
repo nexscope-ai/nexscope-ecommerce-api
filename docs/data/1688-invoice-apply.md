@@ -1,10 +1,10 @@
 # 1688 Invoice Apply API
 
-Invoice Apply for the currently authenticated Nexscope user. Use your Nexscope API key. Requires an ACTIVE, unexpired 1688 authorization owned by the current user. Procurement responses are live; do not cache or automatically retry writes. Inspect every successList and failedList item. INVOICE_ALREADY_APPLIED means already invoiced. Issued invoices cannot be rolled back here.
+Invoice Apply for the currently authenticated Nexscope user. Use your Nexscope API key. Requires an ACTIVE, unexpired 1688 authorization owned by the current user. Procurement responses are live; do not cache or automatically retry writes. Inspect every successList and failedList item. INVOICE_ALREADY_APPLIED means already invoiced. Issued invoices cannot be rolled back here. Keep invoice amount exactly as returned by invoiceAmount in cents; inspect successList and failedList per order. Optional buyerAccountId selects one authorized buyer. Omit it for the original default buyer; never pass accountName or multiple IDs as a selector.
 
 [All APIs](../../README.md#complete-api-catalog) · [Official documentation](https://www.nexscope.ai/api-docs/1688-invoice-apply?view=api&co-from=github-ecommerce-api)
 
-Category: 1688 Procurement · Data API · Contract refreshed: 2026-11-09
+Category: 1688 Procurement · Data API · Contract refreshed: 2026-12-09
 
 ## Endpoint
 
@@ -20,6 +20,7 @@ Read the [1688 authorization and procurement guide](../1688-procurement-guide.md
 
 | Name | Type | Required | Description | Constraints |
 |---|---|---|---|---|
+| `buyerAccountId` | string | No | Select one buyer from authorizedStores; omit for default. | UUID |
 | `invoiceApplyModelList` | array | Yes | invoiceApplyModelList | {"minItems": 1} |
 | `confirmApplyInvoice` | boolean | Yes | Must be JSON true after separate explicit user confirmation. Examples default to false and do not authorize this action. | {} |
 

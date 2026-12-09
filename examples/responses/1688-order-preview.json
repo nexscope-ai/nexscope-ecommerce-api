@@ -11,7 +11,30 @@
         "finalUnitPrice": 4.2,
         "amount": 8.4
       }
-    ]
+    ],
+    "previewResults": [
+      {
+        "status": true,
+        "sumPayment": 840,
+        "sumCarriage": 0,
+        "discountFee": 0,
+        "sumPaymentNoCarriage": 840,
+        "cargoList": [
+          {
+            "offerId": "1234567890123456789",
+            "quantity": 2,
+            "finalUnitPrice": 4.2,
+            "amount": 8.4
+          }
+        ],
+        "tradeModelList": [],
+        "payChannelInfos": [],
+        "shopPromotionList": [],
+        "tradeModeNameList": []
+      }
+    ],
+    "sumPaymentNoCarriage": 840,
+    "tradeModeNameList": []
   },
   "code": 0,
   "msg": null,

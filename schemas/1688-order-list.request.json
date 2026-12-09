@@ -1,0 +1,55 @@
+{
+  "type": "object",
+  "properties": {
+    "buyerAccountId": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$",
+      "description": "Stable ID from authorizedStores. Omit for the default buyer.",
+      "example": "11111111-1111-1111-1111-111111111111"
+    },
+    "page": {
+      "type": "integer",
+      "minimum": 1,
+      "default": 1
+    },
+    "pageSize": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 20,
+      "default": 20
+    },
+    "isHis": {
+      "type": "boolean",
+      "default": false
+    },
+    "orderStatus": {
+      "type": "string"
+    },
+    "refundStatus": {
+      "type": "string"
+    },
+    "createStartTime": {
+      "type": "string"
+    },
+    "createEndTime": {
+      "type": "string"
+    },
+    "modifyStartTime": {
+      "type": "string"
+    },
+    "modifyEndTime": {
+      "type": "string"
+    },
+    "sellerLoginId": {
+      "type": "string"
+    },
+    "sellerMemberId": {
+      "type": "string"
+    },
+    "productName": {
+      "type": "string"
+    }
+  },
+  "required": [],
+  "additionalProperties": false
+}

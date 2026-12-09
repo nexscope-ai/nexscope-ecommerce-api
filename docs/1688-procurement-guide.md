@@ -1,14 +1,15 @@
 # 1688 authorization and procurement
 
-The 14 procurement APIs use your Nexscope API key and your own authorized 1688 buyer account. They complement the four public 1688 sourcing APIs; product discovery alone does not authorize purchases.
+The 16 procurement APIs use your Nexscope API key and your own authorized 1688 buyer account. They complement the four public 1688 sourcing APIs; product discovery alone does not authorize purchases.
 
 ## Authorize your buyer account
 
-1. Call [Authorize URL](data/1688-authorize-url.md) with a recognizable `accountName`.
+1. Call [Authorize URL](data/1688-authorize-url.md) with a recognizable `accountName`. Set `createNew=true` to add another buyer, or pass `buyerAccountId` to reauthorize an existing buyer; omit both for the original default. The two selectors cannot be combined.
 2. Open the returned URL yourself and complete authorization within 10 minutes. Authorization is supported by **LinkFox Agent, Nexscope's strategic partner in China**; that is the application name shown by 1688. No separate LinkFox account or API key is required.
 3. The permission descriptions and agreement notice are in Chinese. Use your browser's translation feature and select English. Changing the browser language alone does not switch these sections to English.
 4. Call [Authorized Stores](data/1688-authorized-stores.md) and verify the intended account is `ACTIVE` with `expired=false`. A success redirect or the reference screenshot alone does not prove authorization. If the link expires or authorization fails, request a fresh URL and repeat the check.
-5. Before previewing or placing an order, bind an Alipay account to that same 1688 buyer account on 1688. An `ACTIVE` authorization does not confirm Alipay binding. If preview says the buyer has not bound Alipay (provider diagnostic `BUYER_NOT_BIND_ALIPAY`), complete the binding on 1688 and then submit a new preview. Nexscope does not collect your Alipay credentials.
+5. Copy the intended account's `buyerAccountId` from Authorized Stores into each later request. Omit it to use the original default (`isDefault=true`). One request selects one buyer; `sellerLoginId` and `sellerMemberId` filter sellers only within that buyer. Query each buyer separately for a combined view.
+6. Before previewing or placing an order, bind an Alipay account to that same 1688 buyer account on 1688. An `ACTIVE` authorization does not confirm Alipay binding. If preview says the buyer has not bound Alipay (provider diagnostic `BUYER_NOT_BIND_ALIPAY`), complete the binding on 1688 and then submit a new preview. Nexscope does not collect your Alipay credentials.
 
 ![English reference translation of the 1688 authorization page](../assets/1688-authorization-reference-en.png)
 
@@ -23,6 +24,7 @@ Example product, SKU, address, order and logistics IDs are illustrative, not ver
 | `offerId` | Select a real 1688 product using the public sourcing APIs or the product page. |
 | `specId` | Inspect [SKU](data/1688-sku.md) for that product. |
 | `addressId` | Select your buyer's address from [Receive Address List](data/1688-receive-address-list.md). |
+| `buyerAccountId` | Copy one stable ID from Authorized Stores; omit for default. |
 | `aliOrderId`, `orderIdList`, `orderIds` | Use actual order IDs returned for your buyer; preserve each operation's field name. |
 | `logisticsId` | Use a logistics identifier returned for that order when needed. |
 
@@ -58,4 +60,4 @@ Inspect the Nexscope outer `code` and then the nested business result. `code=0` 
 
 Provider error codes inside `data` are a separate layer and must not be treated as Nexscope outer error codes. Gateway HTTP 401/402 may also indicate authentication or credit errors. Preserve the trace identifier when reporting a problem. Do not expose buyer personal/address details unnecessarily.
 
-[All procurement APIs](../README.md#1688-procurement-14) · [Official authorization guide](https://www.nexscope.ai/api-docs/1688-authorize-url?view=api&co-from=github-ecommerce-api)
+[All procurement APIs](../README.md#1688-procurement-16) · [Official authorization guide](https://www.nexscope.ai/api-docs/1688-authorize-url?view=api&co-from=github-ecommerce-api)

@@ -2,7 +2,7 @@
 
 Connect ecommerce workflows to marketplace data, product research, and AI image and video creation through Nexscope APIs.
 
-**Repository snapshot: 452 APIs · 399 Data APIs · 53 Creative APIs · 28 categories**
+**Repository snapshot: 454 APIs · 401 Data APIs · 53 Creative APIs · 28 categories**
 
 [Get an API key](https://www.nexscope.ai/seller/api-access?co-from=github-ecommerce-api) · [Official API docs](https://www.nexscope.ai/api-docs?co-from=github-ecommerce-api) · [Complete catalog](#complete-api-catalog) · [Integration guide](docs/calling-apis.md)
 
@@ -158,9 +158,9 @@ The helpers surface non-2xx responses and print the returned JSON. They do not c
 | [docs/data/](docs/data/) | 399 Data API references |
 | [docs/creative/](docs/creative/) | 53 Creative API references |
 | [catalog/apis.json](catalog/apis.json) | Complete inventory, categories, links, endpoints, and definition formats |
-| [schemas/](schemas/) | 452 request and 452 response definitions |
-| [payloads/](payloads/) | 452 published request samples |
-| [examples/responses/](examples/responses/) | 452 published response fixtures |
+| [schemas/](schemas/) | 454 request and 454 response definitions |
+| [payloads/](payloads/) | 454 published request samples |
+| [examples/responses/](examples/responses/) | 454 published response fixtures |
 | [examples/](examples/) | cURL, JavaScript, and Python clients for every catalog entry |
 | [docs/calling-apis.md](docs/calling-apis.md) | Authentication, tasks, media, and MCP guidance |
 
@@ -315,7 +315,7 @@ This catalog retains the original 225 entries and adds 11 WooCommerce production
 | [1688 Product Search API](docs/data/1688-product-search.md) | Search and analyze products on the Chinese 1688 wholesale platform (Alibaba domestic B2B market) for sourcing, supplier discovery, and product selection. |
 | [1688 Search By Image API](docs/data/1688-search-by-image.md) | Perform image-based product search on the 1688 platform. Use an image URL to find visually similar supplier products, returning title, price, minimum order quantity, monthly sales, repurchase rate, trade score, and seller identity. |
 
-#### 1688 Procurement (14)
+#### 1688 Procurement (16)
 
 [Authorization, English reference image, placeholder IDs and confirmation guide](docs/1688-procurement-guide.md).
 
@@ -335,6 +335,9 @@ This catalog retains the original 225 entries and adds 11 WooCommerce production
 | [1688 Cancel Order API](docs/data/1688-cancel-order.md) | Cancel Order for the currently authenticated Nexscope user. Use your Nexscope API key. Requires an ACTIVE, unexpired 1688 authorization owned by the current user. Procurement responses are live; do not cache or automatically retry writes. Cancellation is not a refund. Eligibility depends on the current 1688 order state. |
 | [1688 Invoice Amount API](docs/data/1688-invoice-amount.md) | Invoice Amount for the currently authenticated Nexscope user. Use your Nexscope API key. Requires an ACTIVE, unexpired 1688 authorization owned by the current user. Procurement responses are live; do not cache or automatically retry writes. |
 | [1688 Invoice Apply API](docs/data/1688-invoice-apply.md) | Invoice Apply for the currently authenticated Nexscope user. Use your Nexscope API key. Requires an ACTIVE, unexpired 1688 authorization owned by the current user. Procurement responses are live; do not cache or automatically retry writes. Inspect every successList and failedList item. INVOICE_ALREADY_APPLIED means already invoiced. Issued invoices cannot be rolled back here. |
+
+| [1688 Order List API](docs/data/1688-order-list.md) | List one page of the current buyer's 1688 orders. Current and historical tables are paged separately. Uses the currently authenticated Nexscope user's 1688 buyer authorization. Orders are read live through the existing 1688 connection. The buyer identity comes from the server, and results are not cached. Optional buyerAccountId selects one authorized buyer. Omit it for the original default buyer; never pass accountName or multiple IDs as a selector. sellerLoginId and sellerMemberId filter sellers within the selected buyer only. |
+| [1688 Order Detail API](docs/data/1688-order-detail.md) | Read an order belonging to the current 1688 buyer, including orders placed directly on 1688. Uses the currently authenticated Nexscope user's 1688 buyer authorization. Orders are read live through the existing 1688 connection. The buyer identity comes from the server, and results are not cached. Optional buyerAccountId selects one authorized buyer. Omit it for the original default buyer; never pass accountName or multiple IDs as a selector. |
 
 #### Shopify Commerce (2)
 

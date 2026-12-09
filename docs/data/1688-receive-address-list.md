@@ -1,10 +1,10 @@
 # 1688 Receive Address List API
 
-Receive Address List for the currently authenticated Nexscope user. Use your Nexscope API key. Requires an ACTIVE, unexpired 1688 authorization owned by the current user. Procurement responses are live; do not cache or automatically retry writes.
+Receive Address List for the currently authenticated Nexscope user. Use your Nexscope API key. Requires an ACTIVE, unexpired 1688 authorization owned by the current user. Procurement responses are live; do not cache or automatically retry writes. Optional buyerAccountId selects one authorized buyer. Omit it for the original default buyer; never pass accountName or multiple IDs as a selector.
 
 [All APIs](../../README.md#complete-api-catalog) · [Official documentation](https://www.nexscope.ai/api-docs/1688-receive-address-list?view=api&co-from=github-ecommerce-api)
 
-Category: 1688 Procurement · Data API · Contract refreshed: 2026-11-09
+Category: 1688 Procurement · Data API · Contract refreshed: 2026-12-09
 
 ## Endpoint
 
@@ -20,6 +20,7 @@ Read the [1688 authorization and procurement guide](../1688-procurement-guide.md
 
 | Name | Type | Required | Description | Constraints |
 |---|---|---|---|---|
+| `buyerAccountId` | string | No | Select one buyer from authorizedStores; omit for default. | UUID |
 | (none) | object | No | Send an empty JSON object: `{}`. | |
 
 The [complete request definition](../../schemas/1688-receive-address-list.request.json) contains nested fields and conditional requirements. Required alternatives: `[]`. Preserve the documented names and types; examples are illustrative.

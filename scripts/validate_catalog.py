@@ -11,7 +11,7 @@ WOO_ENDPOINTS = {'woocommerce-products': 'https://api.nexscope.ai/woocommerce/pr
 
 SIF_ENDPOINTS = {'design-similarity-search': 'https://api.nexscope.ai/ai/designSimilaritySearch', 'design-registration-details': 'https://api.nexscope.ai/ai/designRegistrationDetails'}
 
-PROCUREMENT_ENDPOINTS = {'1688-authorize-url': 'https://api.nexscope.ai/alibaba1688/authorizeUrl', '1688-authorized-stores': 'https://api.nexscope.ai/alibaba1688/authorizedStores', '1688-receive-address-list': 'https://api.nexscope.ai/alibaba1688/receiveAddressList', '1688-sku': 'https://api.nexscope.ai/alibaba1688/sku', '1688-order-preview': 'https://api.nexscope.ai/alibaba1688/orderPreview', '1688-create-order': 'https://api.nexscope.ai/alibaba1688/createOrder', '1688-payment-url': 'https://api.nexscope.ai/alibaba1688/paymentUrl', '1688-order-status': 'https://api.nexscope.ai/alibaba1688/orderStatus', '1688-logistics': 'https://api.nexscope.ai/alibaba1688/logistics', '1688-logistics-trace': 'https://api.nexscope.ai/alibaba1688/logisticsTrace', '1688-confirm-receive': 'https://api.nexscope.ai/alibaba1688/confirmReceive', '1688-cancel-order': 'https://api.nexscope.ai/alibaba1688/cancelOrder', '1688-invoice-amount': 'https://api.nexscope.ai/alibaba1688/invoiceAmount', '1688-invoice-apply': 'https://api.nexscope.ai/alibaba1688/invoiceApply'}
+PROCUREMENT_ENDPOINTS = {'1688-authorize-url': 'https://api.nexscope.ai/alibaba1688/authorizeUrl', '1688-authorized-stores': 'https://api.nexscope.ai/alibaba1688/authorizedStores', '1688-receive-address-list': 'https://api.nexscope.ai/alibaba1688/receiveAddressList', '1688-sku': 'https://api.nexscope.ai/alibaba1688/sku', '1688-order-preview': 'https://api.nexscope.ai/alibaba1688/orderPreview', '1688-create-order': 'https://api.nexscope.ai/alibaba1688/createOrder', '1688-payment-url': 'https://api.nexscope.ai/alibaba1688/paymentUrl', '1688-order-status': 'https://api.nexscope.ai/alibaba1688/orderStatus', '1688-logistics': 'https://api.nexscope.ai/alibaba1688/logistics', '1688-logistics-trace': 'https://api.nexscope.ai/alibaba1688/logisticsTrace', '1688-confirm-receive': 'https://api.nexscope.ai/alibaba1688/confirmReceive', '1688-cancel-order': 'https://api.nexscope.ai/alibaba1688/cancelOrder', '1688-invoice-amount': 'https://api.nexscope.ai/alibaba1688/invoiceAmount', '1688-invoice-apply': 'https://api.nexscope.ai/alibaba1688/invoiceApply', '1688-order-list': 'https://api.nexscope.ai/alibaba1688/orderList', '1688-order-detail': 'https://api.nexscope.ai/alibaba1688/orderDetail'}
 
 RESEARCH_ENDPOINTS = {
     'data-facebook-engagement-stats': 'https://api.nexscope.ai/facebook/engagementStats',
@@ -37,9 +37,9 @@ RESEARCH_ENDPOINTS = {
 def validate():
     catalog = json.loads((ROOT / 'catalog/apis.json').read_text(encoding='utf-8'))
     apis = catalog['apis']
-    assert len(apis) == catalog['count'] == 452
-    assert len({a['slug'] for a in apis}) == 452
-    assert Counter(a['family'] for a in apis) == catalog['counts'] == {'data': 399, 'creative': 53}
+    assert len(apis) == catalog['count'] == 454
+    assert len({a['slug'] for a in apis}) == 454
+    assert Counter(a['family'] for a in apis) == catalog['counts'] == {'data': 401, 'creative': 53}
     assert Counter(a['category'] for a in apis) == {c['name']: c['count'] for c in catalog['categories']}
     assert len(catalog['categories']) == 28
     scoped = [api for api in apis if 'demo' in api]
@@ -93,7 +93,7 @@ def validate():
             for url in re.findall(r'https://www\.nexscope\.ai/[^\s)]+', text):
                 attribution = 'co-from=cline' if path == ROOT / 'llms-install.md' else 'co-from=github-ecommerce-api'
                 assert attribution in url, (path, url)
-    print('PASS: 452 APIs, 28 categories, 452 docs, 904 definitions, 452 payloads, 452 response fixtures; links and attribution checked.')
+    print('PASS: 454 APIs, 28 categories, 454 docs, 908 definitions, 454 payloads, 454 response fixtures; links and attribution checked.')
 
 if __name__ == '__main__':
     validate()

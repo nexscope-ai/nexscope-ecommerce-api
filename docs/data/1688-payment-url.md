@@ -1,10 +1,10 @@
 # 1688 Payment URL API
 
-Payment URL for the currently authenticated Nexscope user. Use your Nexscope API key. Requires an ACTIVE, unexpired 1688 authorization owned by the current user. Procurement responses are live; do not cache or automatically retry writes. Returns a payment link only; never opens it or pays automatically.
+Payment URL for the currently authenticated Nexscope user. Use your Nexscope API key. Requires an ACTIVE, unexpired 1688 authorization owned by the current user. Procurement responses are live; do not cache or automatically retry writes. Returns a payment link only; never opens it or pays automatically. Optional buyerAccountId selects one authorized buyer. Omit it for the original default buyer; never pass accountName or multiple IDs as a selector.
 
 [All APIs](../../README.md#complete-api-catalog) · [Official documentation](https://www.nexscope.ai/api-docs/1688-payment-url?view=api&co-from=github-ecommerce-api)
 
-Category: 1688 Procurement · Data API · Contract refreshed: 2026-11-09
+Category: 1688 Procurement · Data API · Contract refreshed: 2026-12-09
 
 ## Endpoint
 
@@ -20,6 +20,7 @@ Read the [1688 authorization and procurement guide](../1688-procurement-guide.md
 
 | Name | Type | Required | Description | Constraints |
 |---|---|---|---|---|
+| `buyerAccountId` | string | No | Select one buyer from authorizedStores; omit for default. | UUID |
 | `orderIdList` | array | Yes | orderIdList | {"minItems": 1} |
 | `confirmGetPaymentUrl` | boolean | Yes | Must be JSON true after separate explicit user confirmation. Examples default to false and do not authorize this action. | {} |
 

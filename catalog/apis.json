@@ -2,9 +2,9 @@
   "title": "Nexscope Ecommerce API",
   "retrievedAt": "2026-09-10",
   "source": "https://www.nexscope.ai/api-docs?co-from=github-ecommerce-api",
-  "count": 452,
+  "count": 454,
   "counts": {
-    "data": 399,
+    "data": 401,
     "creative": 53
   },
   "categories": [
@@ -94,7 +94,7 @@
     },
     {
       "name": "1688 Procurement",
-      "count": 14
+      "count": 16
     },
     {
       "name": "Amazon Selling Partner API",
@@ -7416,7 +7416,7 @@
       "name": "1688 Authorize URL API",
       "family": "data",
       "category": "1688 Procurement",
-      "summary": "Authorize URL for the currently authenticated Nexscope user. Use your Nexscope API key. Complete authorization manually, then verify ACTIVE and expired=false. Before previewing or placing an order, bind Alipay to that same 1688 buyer account on 1688. OAuth authorization alone does not complete this step. Procurement responses are live; do not cache or automatically retry writes.",
+      "summary": "Authorize URL for the currently authenticated Nexscope user. Use your Nexscope API key. Complete authorization manually, then verify ACTIVE and expired=false. Before previewing or placing an order, bind Alipay to that same 1688 buyer account on 1688. OAuth authorization alone does not complete this step. Procurement responses are live; do not cache or automatically retry writes. With createNew=true, add another buyer. With buyerAccountId, reauthorize that buyer. Omit both to reauthorize the default buyer. The two selectors cannot be combined.",
       "documentation": "https://www.nexscope.ai/api-docs/1688-authorize-url?view=api&co-from=github-ecommerce-api",
       "localDoc": "docs/data/1688-authorize-url.md",
       "endpoint": "https://api.nexscope.ai/alibaba1688/authorizeUrl",
@@ -7433,14 +7433,14 @@
       "requiredAnyGroups": [],
       "assetUploadConstraints": [],
       "sourceSlug": "data-alibaba1688-authorize-url",
-      "contractUpdatedAt": "2026-11-09"
+      "contractUpdatedAt": "2026-12-09"
     },
     {
       "slug": "1688-authorized-stores",
       "name": "1688 Authorized Stores API",
       "family": "data",
       "category": "1688 Procurement",
-      "summary": "Authorized Stores for the currently authenticated Nexscope user. Use your Nexscope API key. Complete authorization manually, then verify ACTIVE and expired=false. Before previewing or placing an order, bind Alipay to that same 1688 buyer account on 1688. An ACTIVE store does not confirm Alipay binding. Procurement responses are live; do not cache or automatically retry writes.",
+      "summary": "Authorized Stores for the currently authenticated Nexscope user. Use your Nexscope API key. Complete authorization manually, then verify ACTIVE and expired=false. Before previewing or placing an order, bind Alipay to that same 1688 buyer account on 1688. An ACTIVE store does not confirm Alipay binding. Procurement responses are live; do not cache or automatically retry writes. Returns all active buyer accounts with stable buyerAccountId and isDefault; accountName is a label, not a selector.",
       "documentation": "https://www.nexscope.ai/api-docs/1688-authorized-stores?view=api&co-from=github-ecommerce-api",
       "localDoc": "docs/data/1688-authorized-stores.md",
       "endpoint": "https://api.nexscope.ai/alibaba1688/authorizedStores",
@@ -7457,14 +7457,14 @@
       "requiredAnyGroups": [],
       "assetUploadConstraints": [],
       "sourceSlug": "data-alibaba1688-authorized-stores",
-      "contractUpdatedAt": "2026-11-09"
+      "contractUpdatedAt": "2026-12-09"
     },
     {
       "slug": "1688-receive-address-list",
       "name": "1688 Receive Address List API",
       "family": "data",
       "category": "1688 Procurement",
-      "summary": "Receive Address List for the currently authenticated Nexscope user. Use your Nexscope API key. Requires an ACTIVE, unexpired 1688 authorization owned by the current user. Procurement responses are live; do not cache or automatically retry writes.",
+      "summary": "Receive Address List for the currently authenticated Nexscope user. Use your Nexscope API key. Requires an ACTIVE, unexpired 1688 authorization owned by the current user. Procurement responses are live; do not cache or automatically retry writes. Optional buyerAccountId selects one authorized buyer. Omit it for the original default buyer; never pass accountName or multiple IDs as a selector.",
       "documentation": "https://www.nexscope.ai/api-docs/1688-receive-address-list?view=api&co-from=github-ecommerce-api",
       "localDoc": "docs/data/1688-receive-address-list.md",
       "endpoint": "https://api.nexscope.ai/alibaba1688/receiveAddressList",
@@ -7481,14 +7481,14 @@
       "requiredAnyGroups": [],
       "assetUploadConstraints": [],
       "sourceSlug": "data-alibaba1688-receive-address-list",
-      "contractUpdatedAt": "2026-11-09"
+      "contractUpdatedAt": "2026-12-09"
     },
     {
       "slug": "1688-sku",
       "name": "1688 SKU API",
       "family": "data",
       "category": "1688 Procurement",
-      "summary": "SKU for the currently authenticated Nexscope user. Use your Nexscope API key. Requires an ACTIVE, unexpired 1688 authorization owned by the current user. Procurement responses are live; do not cache or automatically retry writes.",
+      "summary": "SKU for the currently authenticated Nexscope user. Use your Nexscope API key. Requires an ACTIVE, unexpired 1688 authorization owned by the current user. Procurement responses are live; do not cache or automatically retry writes. Optional buyerAccountId selects one authorized buyer. Omit it for the original default buyer; never pass accountName or multiple IDs as a selector.",
       "documentation": "https://www.nexscope.ai/api-docs/1688-sku?view=api&co-from=github-ecommerce-api",
       "localDoc": "docs/data/1688-sku.md",
       "endpoint": "https://api.nexscope.ai/alibaba1688/sku",
@@ -7505,14 +7505,14 @@
       "requiredAnyGroups": [],
       "assetUploadConstraints": [],
       "sourceSlug": "data-alibaba1688-sku",
-      "contractUpdatedAt": "2026-11-09"
+      "contractUpdatedAt": "2026-12-09"
     },
     {
       "slug": "1688-order-preview",
       "name": "1688 Order Preview API",
       "family": "data",
       "category": "1688 Procurement",
-      "summary": "Order Preview for the currently authenticated Nexscope user. Use your Nexscope API key. Requires an ACTIVE, unexpired 1688 authorization owned by the current user and an Alipay account bound to that same 1688 buyer account. If 1688 returns BUYER_NOT_BIND_ALIPAY, complete the binding on 1688 before retrying. Procurement responses are live; do not cache or automatically retry writes. Stop on status=false even if the envelope succeeds. Totals are cents; cargo prices are CNY yuan.",
+      "summary": "Order Preview for the currently authenticated Nexscope user. Use your Nexscope API key. Requires an ACTIVE, unexpired 1688 authorization owned by the current user and an Alipay account bound to that same 1688 buyer account. If 1688 returns BUYER_NOT_BIND_ALIPAY, complete the binding on 1688 before retrying. Procurement responses are live; do not cache or automatically retry writes. Stop on status=false even if the envelope succeeds. Totals are cents; cargo prices are CNY yuan. Inspect every previewResults entry before creating an order. Optional buyerAccountId selects one authorized buyer. Omit it for the original default buyer; never pass accountName or multiple IDs as a selector.",
       "documentation": "https://www.nexscope.ai/api-docs/1688-order-preview?view=api&co-from=github-ecommerce-api",
       "localDoc": "docs/data/1688-order-preview.md",
       "endpoint": "https://api.nexscope.ai/alibaba1688/orderPreview",
@@ -7537,14 +7537,14 @@
       ],
       "assetUploadConstraints": [],
       "sourceSlug": "data-alibaba1688-order-preview",
-      "contractUpdatedAt": "2026-11-09"
+      "contractUpdatedAt": "2026-12-09"
     },
     {
       "slug": "1688-create-order",
       "name": "1688 Create Order API",
       "family": "data",
       "category": "1688 Procurement",
-      "summary": "Create Order for the currently authenticated Nexscope user. Use your Nexscope API key. Requires an ACTIVE, unexpired 1688 authorization owned by the current user and an Alipay account bound to that same 1688 buyer account. Procurement responses are live; do not cache or automatically retry writes.",
+      "summary": "Create Order for the currently authenticated Nexscope user. Use your Nexscope API key. Requires an ACTIVE, unexpired 1688 authorization owned by the current user and an Alipay account bound to that same 1688 buyer account. Procurement responses are live; do not cache or automatically retry writes. Inspect orderList and failedOfferList even when success=false; never retry a partially created order automatically. Optional buyerAccountId selects one authorized buyer. Omit it for the original default buyer; never pass accountName or multiple IDs as a selector.",
       "documentation": "https://www.nexscope.ai/api-docs/1688-create-order?view=api&co-from=github-ecommerce-api",
       "localDoc": "docs/data/1688-create-order.md",
       "endpoint": "https://api.nexscope.ai/alibaba1688/createOrder",
@@ -7569,14 +7569,14 @@
       ],
       "assetUploadConstraints": [],
       "sourceSlug": "data-alibaba1688-create-order",
-      "contractUpdatedAt": "2026-11-09"
+      "contractUpdatedAt": "2026-12-09"
     },
     {
       "slug": "1688-payment-url",
       "name": "1688 Payment URL API",
       "family": "data",
       "category": "1688 Procurement",
-      "summary": "Payment URL for the currently authenticated Nexscope user. Use your Nexscope API key. Requires an ACTIVE, unexpired 1688 authorization owned by the current user. Procurement responses are live; do not cache or automatically retry writes. Returns a payment link only; never opens it or pays automatically.",
+      "summary": "Payment URL for the currently authenticated Nexscope user. Use your Nexscope API key. Requires an ACTIVE, unexpired 1688 authorization owned by the current user. Procurement responses are live; do not cache or automatically retry writes. Returns a payment link only; never opens it or pays automatically. Optional buyerAccountId selects one authorized buyer. Omit it for the original default buyer; never pass accountName or multiple IDs as a selector.",
       "documentation": "https://www.nexscope.ai/api-docs/1688-payment-url?view=api&co-from=github-ecommerce-api",
       "localDoc": "docs/data/1688-payment-url.md",
       "endpoint": "https://api.nexscope.ai/alibaba1688/paymentUrl",
@@ -7593,14 +7593,14 @@
       "requiredAnyGroups": [],
       "assetUploadConstraints": [],
       "sourceSlug": "data-alibaba1688-payment-url",
-      "contractUpdatedAt": "2026-11-09"
+      "contractUpdatedAt": "2026-12-09"
     },
     {
       "slug": "1688-order-status",
       "name": "1688 Order Status API",
       "family": "data",
       "category": "1688 Procurement",
-      "summary": "Order Status for the currently authenticated Nexscope user. Use your Nexscope API key. Requires an ACTIVE, unexpired 1688 authorization owned by the current user. Procurement responses are live; do not cache or automatically retry writes.",
+      "summary": "Order Status for the currently authenticated Nexscope user. Use your Nexscope API key. Requires an ACTIVE, unexpired 1688 authorization owned by the current user. Procurement responses are live; do not cache or automatically retry writes. Optional buyerAccountId selects one authorized buyer. Omit it for the original default buyer; never pass accountName or multiple IDs as a selector.",
       "documentation": "https://www.nexscope.ai/api-docs/1688-order-status?view=api&co-from=github-ecommerce-api",
       "localDoc": "docs/data/1688-order-status.md",
       "endpoint": "https://api.nexscope.ai/alibaba1688/orderStatus",
@@ -7617,14 +7617,14 @@
       "requiredAnyGroups": [],
       "assetUploadConstraints": [],
       "sourceSlug": "data-alibaba1688-order-status",
-      "contractUpdatedAt": "2026-11-09"
+      "contractUpdatedAt": "2026-12-09"
     },
     {
       "slug": "1688-logistics",
       "name": "1688 Logistics API",
       "family": "data",
       "category": "1688 Procurement",
-      "summary": "Logistics for the currently authenticated Nexscope user. Use your Nexscope API key. Requires an ACTIVE, unexpired 1688 authorization owned by the current user. Procurement responses are live; do not cache or automatically retry writes.",
+      "summary": "Logistics for the currently authenticated Nexscope user. Use your Nexscope API key. Requires an ACTIVE, unexpired 1688 authorization owned by the current user. Procurement responses are live; do not cache or automatically retry writes. Optional buyerAccountId selects one authorized buyer. Omit it for the original default buyer; never pass accountName or multiple IDs as a selector.",
       "documentation": "https://www.nexscope.ai/api-docs/1688-logistics?view=api&co-from=github-ecommerce-api",
       "localDoc": "docs/data/1688-logistics.md",
       "endpoint": "https://api.nexscope.ai/alibaba1688/logistics",
@@ -7641,14 +7641,14 @@
       "requiredAnyGroups": [],
       "assetUploadConstraints": [],
       "sourceSlug": "data-alibaba1688-logistics",
-      "contractUpdatedAt": "2026-11-09"
+      "contractUpdatedAt": "2026-12-09"
     },
     {
       "slug": "1688-logistics-trace",
       "name": "1688 Logistics Trace API",
       "family": "data",
       "category": "1688 Procurement",
-      "summary": "Logistics Trace for the currently authenticated Nexscope user. Use your Nexscope API key. Requires an ACTIVE, unexpired 1688 authorization owned by the current user. Procurement responses are live; do not cache or automatically retry writes.",
+      "summary": "Logistics Trace for the currently authenticated Nexscope user. Use your Nexscope API key. Requires an ACTIVE, unexpired 1688 authorization owned by the current user. Procurement responses are live; do not cache or automatically retry writes. Optional buyerAccountId selects one authorized buyer. Omit it for the original default buyer; never pass accountName or multiple IDs as a selector.",
       "documentation": "https://www.nexscope.ai/api-docs/1688-logistics-trace?view=api&co-from=github-ecommerce-api",
       "localDoc": "docs/data/1688-logistics-trace.md",
       "endpoint": "https://api.nexscope.ai/alibaba1688/logisticsTrace",
@@ -7665,14 +7665,14 @@
       "requiredAnyGroups": [],
       "assetUploadConstraints": [],
       "sourceSlug": "data-alibaba1688-logistics-trace",
-      "contractUpdatedAt": "2026-11-09"
+      "contractUpdatedAt": "2026-12-09"
     },
     {
       "slug": "1688-confirm-receive",
       "name": "1688 Confirm Receive API",
       "family": "data",
       "category": "1688 Procurement",
-      "summary": "Confirm Receive for the currently authenticated Nexscope user. Use your Nexscope API key. Requires an ACTIVE, unexpired 1688 authorization owned by the current user. Procurement responses are live; do not cache or automatically retry writes.",
+      "summary": "Confirm Receive for the currently authenticated Nexscope user. Use your Nexscope API key. Requires an ACTIVE, unexpired 1688 authorization owned by the current user. Procurement responses are live; do not cache or automatically retry writes. Optional buyerAccountId selects one authorized buyer. Omit it for the original default buyer; never pass accountName or multiple IDs as a selector.",
       "documentation": "https://www.nexscope.ai/api-docs/1688-confirm-receive?view=api&co-from=github-ecommerce-api",
       "localDoc": "docs/data/1688-confirm-receive.md",
       "endpoint": "https://api.nexscope.ai/alibaba1688/confirmReceive",
@@ -7689,14 +7689,14 @@
       "requiredAnyGroups": [],
       "assetUploadConstraints": [],
       "sourceSlug": "data-alibaba1688-confirm-receive",
-      "contractUpdatedAt": "2026-11-09"
+      "contractUpdatedAt": "2026-12-09"
     },
     {
       "slug": "1688-cancel-order",
       "name": "1688 Cancel Order API",
       "family": "data",
       "category": "1688 Procurement",
-      "summary": "Cancel Order for the currently authenticated Nexscope user. Use your Nexscope API key. Requires an ACTIVE, unexpired 1688 authorization owned by the current user. Procurement responses are live; do not cache or automatically retry writes. Cancellation is not a refund. Eligibility depends on the current 1688 order state.",
+      "summary": "Cancel Order for the currently authenticated Nexscope user. Use your Nexscope API key. Requires an ACTIVE, unexpired 1688 authorization owned by the current user. Procurement responses are live; do not cache or automatically retry writes. Cancellation is not a refund. Eligibility depends on the current 1688 order state. Optional buyerAccountId selects one authorized buyer. Omit it for the original default buyer; never pass accountName or multiple IDs as a selector.",
       "documentation": "https://www.nexscope.ai/api-docs/1688-cancel-order?view=api&co-from=github-ecommerce-api",
       "localDoc": "docs/data/1688-cancel-order.md",
       "endpoint": "https://api.nexscope.ai/alibaba1688/cancelOrder",
@@ -7713,14 +7713,14 @@
       "requiredAnyGroups": [],
       "assetUploadConstraints": [],
       "sourceSlug": "data-alibaba1688-cancel-order",
-      "contractUpdatedAt": "2026-11-09"
+      "contractUpdatedAt": "2026-12-09"
     },
     {
       "slug": "1688-invoice-amount",
       "name": "1688 Invoice Amount API",
       "family": "data",
       "category": "1688 Procurement",
-      "summary": "Invoice Amount for the currently authenticated Nexscope user. Use your Nexscope API key. Requires an ACTIVE, unexpired 1688 authorization owned by the current user. Procurement responses are live; do not cache or automatically retry writes.",
+      "summary": "Invoice Amount for the currently authenticated Nexscope user. Use your Nexscope API key. Requires an ACTIVE, unexpired 1688 authorization owned by the current user. Procurement responses are live; do not cache or automatically retry writes. Optional buyerAccountId selects one authorized buyer. Omit it for the original default buyer; never pass accountName or multiple IDs as a selector.",
       "documentation": "https://www.nexscope.ai/api-docs/1688-invoice-amount?view=api&co-from=github-ecommerce-api",
       "localDoc": "docs/data/1688-invoice-amount.md",
       "endpoint": "https://api.nexscope.ai/alibaba1688/invoiceAmount",
@@ -7737,14 +7737,14 @@
       "requiredAnyGroups": [],
       "assetUploadConstraints": [],
       "sourceSlug": "data-alibaba1688-invoice-amount",
-      "contractUpdatedAt": "2026-11-09"
+      "contractUpdatedAt": "2026-12-09"
     },
     {
       "slug": "1688-invoice-apply",
       "name": "1688 Invoice Apply API",
       "family": "data",
       "category": "1688 Procurement",
-      "summary": "Invoice Apply for the currently authenticated Nexscope user. Use your Nexscope API key. Requires an ACTIVE, unexpired 1688 authorization owned by the current user. Procurement responses are live; do not cache or automatically retry writes. Inspect every successList and failedList item. INVOICE_ALREADY_APPLIED means already invoiced. Issued invoices cannot be rolled back here.",
+      "summary": "Invoice Apply for the currently authenticated Nexscope user. Use your Nexscope API key. Requires an ACTIVE, unexpired 1688 authorization owned by the current user. Procurement responses are live; do not cache or automatically retry writes. Inspect every successList and failedList item. INVOICE_ALREADY_APPLIED means already invoiced. Issued invoices cannot be rolled back here. Keep invoice amount exactly as returned by invoiceAmount in cents; inspect successList and failedList per order. Optional buyerAccountId selects one authorized buyer. Omit it for the original default buyer; never pass accountName or multiple IDs as a selector.",
       "documentation": "https://www.nexscope.ai/api-docs/1688-invoice-apply?view=api&co-from=github-ecommerce-api",
       "localDoc": "docs/data/1688-invoice-apply.md",
       "endpoint": "https://api.nexscope.ai/alibaba1688/invoiceApply",
@@ -7761,7 +7761,7 @@
       "requiredAnyGroups": [],
       "assetUploadConstraints": [],
       "sourceSlug": "data-alibaba1688-invoice-apply",
-      "contractUpdatedAt": "2026-11-09"
+      "contractUpdatedAt": "2026-12-09"
     },
     {
       "slug": "amazon-sp-api-aplus-create-media",
@@ -12353,6 +12353,54 @@
         "platform": "youtube",
         "category": "data-public-social-research"
       }
+    },
+    {
+      "slug": "1688-order-list",
+      "name": "1688 Order List API",
+      "family": "data",
+      "category": "1688 Procurement",
+      "summary": "List one page of the current buyer's 1688 orders. Current and historical tables are paged separately. Uses the currently authenticated Nexscope user's 1688 buyer authorization. Orders are read live through the existing 1688 connection. The buyer identity comes from the server, and results are not cached. Optional buyerAccountId selects one authorized buyer. Omit it for the original default buyer; never pass accountName or multiple IDs as a selector. sellerLoginId and sellerMemberId filter sellers within the selected buyer only.",
+      "documentation": "https://www.nexscope.ai/api-docs/1688-order-list?view=api&co-from=github-ecommerce-api",
+      "localDoc": "docs/data/1688-order-list.md",
+      "endpoint": "https://api.nexscope.ai/alibaba1688/orderList",
+      "method": "POST",
+      "asyncTask": false,
+      "taskResultEndpoint": null,
+      "mcpToolName": "nexscope_data_alibaba1688_order_list",
+      "requestSchema": "schemas/1688-order-list.request.json",
+      "responseSchema": "schemas/1688-order-list.response.json",
+      "requestSchemaFormat": "json-schema",
+      "responseSchemaFormat": "json-schema",
+      "payload": "payloads/1688-order-list.json",
+      "responseExample": "examples/responses/1688-order-list.json",
+      "requiredAnyGroups": [],
+      "assetUploadConstraints": [],
+      "sourceSlug": "data-alibaba1688-order-list",
+      "contractUpdatedAt": "2026-12-09"
+    },
+    {
+      "slug": "1688-order-detail",
+      "name": "1688 Order Detail API",
+      "family": "data",
+      "category": "1688 Procurement",
+      "summary": "Read an order belonging to the current 1688 buyer, including orders placed directly on 1688. Uses the currently authenticated Nexscope user's 1688 buyer authorization. Orders are read live through the existing 1688 connection. The buyer identity comes from the server, and results are not cached. Optional buyerAccountId selects one authorized buyer. Omit it for the original default buyer; never pass accountName or multiple IDs as a selector.",
+      "documentation": "https://www.nexscope.ai/api-docs/1688-order-detail?view=api&co-from=github-ecommerce-api",
+      "localDoc": "docs/data/1688-order-detail.md",
+      "endpoint": "https://api.nexscope.ai/alibaba1688/orderDetail",
+      "method": "POST",
+      "asyncTask": false,
+      "taskResultEndpoint": null,
+      "mcpToolName": "nexscope_data_alibaba1688_order_detail",
+      "requestSchema": "schemas/1688-order-detail.request.json",
+      "responseSchema": "schemas/1688-order-detail.response.json",
+      "requestSchemaFormat": "json-schema",
+      "responseSchemaFormat": "json-schema",
+      "payload": "payloads/1688-order-detail.json",
+      "responseExample": "examples/responses/1688-order-detail.json",
+      "requiredAnyGroups": [],
+      "assetUploadConstraints": [],
+      "sourceSlug": "data-alibaba1688-order-detail",
+      "contractUpdatedAt": "2026-12-09"
     }
   ],
   "incrementalUpdates": [

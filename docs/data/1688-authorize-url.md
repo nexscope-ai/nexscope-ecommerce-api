@@ -1,10 +1,10 @@
 # 1688 Authorize URL API
 
-Authorize URL for the currently authenticated Nexscope user. Use your Nexscope API key. Complete authorization manually, then verify ACTIVE and expired=false. Before previewing or placing an order, bind Alipay to that same 1688 buyer account on 1688. OAuth authorization alone does not complete this step. Procurement responses are live; do not cache or automatically retry writes.
+Authorize URL for the currently authenticated Nexscope user. Use your Nexscope API key. Complete authorization manually, then verify ACTIVE and expired=false. Before previewing or placing an order, bind Alipay to that same 1688 buyer account on 1688. OAuth authorization alone does not complete this step. Procurement responses are live; do not cache or automatically retry writes. With createNew=true, add another buyer. With buyerAccountId, reauthorize that buyer. Omit both to reauthorize the default buyer. The two selectors cannot be combined.
 
 [All APIs](../../README.md#complete-api-catalog) · [Official documentation](https://www.nexscope.ai/api-docs/1688-authorize-url?view=api&co-from=github-ecommerce-api)
 
-Category: 1688 Procurement · Data API · Contract refreshed: 2026-11-09
+Category: 1688 Procurement · Data API · Contract refreshed: 2026-12-09
 
 ## Endpoint
 
@@ -20,6 +20,8 @@ Read the [1688 authorization and procurement guide](../1688-procurement-guide.md
 
 | Name | Type | Required | Description | Constraints |
 |---|---|---|---|---|
+| `createNew` | boolean | No | Add a new buyer; cannot be combined with buyerAccountId. | {} |
+| `buyerAccountId` | string | No | Reauthorize one buyer from authorizedStores; omit for default. | UUID |
 | `accountName` | string | Yes | Display name for this authorization. | {} |
 
 The [complete request definition](../../schemas/1688-authorize-url.request.json) contains nested fields and conditional requirements. Required alternatives: `[]`. Preserve the documented names and types; examples are illustrative.
@@ -50,6 +52,7 @@ Check Nexscope outer `code == 0` before reading `data`; HTTP 200 alone is not bu
 ```json
 {
   "data": {
+    "buyerAccountId": "11111111-1111-1111-1111-111111111111",
     "authorizeUrl": "https://auth.1688.com/example"
   },
   "code": 0,

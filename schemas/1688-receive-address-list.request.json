@@ -1,6 +1,13 @@
 {
   "type": "object",
-  "properties": {},
+  "properties": {
+    "buyerAccountId": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$",
+      "description": "Stable ID from authorizedStores. Omit for the default buyer.",
+      "example": "11111111-1111-1111-1111-111111111111"
+    }
+  },
   "required": [],
   "additionalProperties": true
 }

@@ -1,13 +1,4 @@
 {
-  "required": [
-    "code",
-    "msg",
-    "data",
-    "ts",
-    "time",
-    "cost",
-    "traceId"
-  ],
   "properties": {
     "data": {
       "anyOf": [
@@ -18,7 +9,7 @@
               "anyOf": [
                 {
                   "type": "boolean",
-                  "description": "Inspect this business outcome even when HTTP status is 200."
+                  "description": "True only when every child order was created; false can include successful child orders."
                 },
                 {
                   "type": "null"
@@ -29,7 +20,8 @@
               "anyOf": [
                 {
                   "type": "string",
-                  "description": "Upstream business code."
+                  "nullable": true,
+                  "description": "Overall business code, separate from gateway errcode."
                 },
                 {
                   "type": "null"
@@ -73,8 +65,85 @@
               "anyOf": [
                 {
                   "type": "string",
-                  "description": "Exact positive integer identifier. Send as a JSON string.",
-                  "pattern": "^[1-9][0-9]*$"
+                  "nullable": true,
+                  "description": "Legacy single order ID; may be null for multiple or partially created orders."
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "orderList": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Every child order, including successful children on partial failure.",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "orderId": {
+                        "type": "string",
+                        "nullable": true,
+                        "description": "Child order ID as a string."
+                      },
+                      "success": {
+                        "type": "boolean",
+                        "description": "Whether this child order was created."
+                      },
+                      "orderAmmount": {
+                        "type": "number",
+                        "nullable": true,
+                        "description": "Original source spelling; amount in cents."
+                      },
+                      "postFee": {
+                        "type": "number",
+                        "nullable": true,
+                        "description": "Shipping amount in cents."
+                      },
+                      "message": {
+                        "type": "string",
+                        "nullable": true
+                      },
+                      "resultCode": {
+                        "type": "string",
+                        "nullable": true
+                      }
+                    },
+                    "additionalProperties": true
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "failedOfferList": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Offers that failed to create.",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "offerId": {
+                        "type": "string",
+                        "nullable": true
+                      },
+                      "specId": {
+                        "type": "string",
+                        "nullable": true
+                      },
+                      "errorCode": {
+                        "type": "string",
+                        "nullable": true
+                      },
+                      "errorMessage": {
+                        "type": "string",
+                        "nullable": true
+                      }
+                    },
+                    "additionalProperties": true
+                  }
                 },
                 {
                   "type": "null"
@@ -119,5 +188,14 @@
       ]
     }
   },
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ],
   "type": "object"
 }

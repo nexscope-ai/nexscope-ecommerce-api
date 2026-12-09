@@ -1,13 +1,4 @@
 {
-  "required": [
-    "code",
-    "msg",
-    "data",
-    "ts",
-    "time",
-    "cost",
-    "traceId"
-  ],
   "properties": {
     "data": {
       "anyOf": [
@@ -86,8 +77,7 @@
                         "description": ""
                       },
                       "result": {
-                        "type": "string",
-                        "description": ""
+                        "description": "Preserve the actual returned value and type for this order."
                       },
                       "tradeOrderCompleted": {
                         "type": "boolean",
@@ -128,8 +118,7 @@
                         "description": ""
                       },
                       "result": {
-                        "type": "string",
-                        "description": ""
+                        "description": "Preserve the actual returned value and type for this order."
                       },
                       "tradeOrderCompleted": {
                         "type": "boolean",
@@ -191,5 +180,14 @@
       ]
     }
   },
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ],
   "type": "object"
 }

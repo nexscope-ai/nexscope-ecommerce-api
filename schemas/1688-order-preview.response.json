@@ -1,13 +1,4 @@
 {
-  "required": [
-    "code",
-    "msg",
-    "data",
-    "ts",
-    "time",
-    "cost",
-    "traceId"
-  ],
   "properties": {
     "data": {
       "anyOf": [
@@ -18,7 +9,7 @@
               "anyOf": [
                 {
                   "type": "boolean",
-                  "description": "false means do not create an order."
+                  "description": "False if any group fails; null when group status is unknown. Check previewResults."
                 },
                 {
                   "type": "null"
@@ -40,7 +31,7 @@
               "anyOf": [
                 {
                   "type": "number",
-                  "description": "Cents."
+                  "description": "Sum of all groups in cents; null if a group omits the amount."
                 },
                 {
                   "type": "null"
@@ -154,6 +145,137 @@
                   "type": "null"
                 }
               ]
+            },
+            "previewResults": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "status": {
+                        "type": "boolean",
+                        "description": "Group preview status; inspect each group."
+                      },
+                      "message": {
+                        "type": "string",
+                        "description": "Original group message."
+                      },
+                      "sumPayment": {
+                        "type": "number",
+                        "description": "Group payable amount in cents."
+                      },
+                      "sumCarriage": {
+                        "type": "number",
+                        "description": "Group shipping in cents."
+                      },
+                      "discountFee": {
+                        "type": "number",
+                        "description": "Group discount in cents."
+                      },
+                      "sumPaymentNoCarriage": {
+                        "type": "number",
+                        "description": "Group payable amount excluding shipping, in cents."
+                      },
+                      "cargoList": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "offerId": {
+                              "type": "string",
+                              "description": "Exact positive integer identifier. Send as a JSON string.",
+                              "pattern": "^[1-9][0-9]*$"
+                            },
+                            "specId": {
+                              "type": "string",
+                              "description": ""
+                            },
+                            "quantity": {
+                              "type": "integer",
+                              "description": ""
+                            },
+                            "finalUnitPrice": {
+                              "type": "number",
+                              "description": "CNY yuan."
+                            },
+                            "amount": {
+                              "type": "number",
+                              "description": "CNY yuan."
+                            }
+                          },
+                          "required": [],
+                          "additionalProperties": true
+                        }
+                      },
+                      "tradeModelList": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {},
+                          "required": [],
+                          "additionalProperties": true
+                        }
+                      },
+                      "payChannelInfos": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {},
+                          "required": [],
+                          "additionalProperties": true
+                        }
+                      },
+                      "shopPromotionList": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {},
+                          "required": [],
+                          "additionalProperties": true
+                        }
+                      },
+                      "tradeModeNameList": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "additionalProperties": true
+                  },
+                  "description": "All preview groups. A failed group prevents creating the whole order."
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sumPaymentNoCarriage": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "nullable": true,
+                  "description": "Payable amount excluding shipping, in cents; null if a group omits it."
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "tradeModeNameList": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "description": "Trade mode names merged from every preview group."
+                },
+                {
+                  "type": "null"
+                }
+              ]
             }
           },
           "required": [],
@@ -193,5 +315,14 @@
       ]
     }
   },
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ],
   "type": "object"
 }

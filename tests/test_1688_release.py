@@ -14,10 +14,10 @@ spec.loader.exec_module(client)
 
 
 class ProcurementDistribution(unittest.TestCase):
-    def test_all_fourteen_clients_prepare_actual_short_routes_without_network(self):
+    def test_all_sixteen_clients_prepare_actual_short_routes_without_network(self):
         apis = json.loads((ROOT / 'catalog/apis.json').read_text(encoding='utf-8'))['apis']
         selected = [a for a in apis if a['category'] == '1688 Procurement']
-        self.assertEqual(len(selected), 14)
+        self.assertEqual(len(selected), 16)
         with patch.object(client, 'urlopen') as network:
             for api in selected:
                 with self.subTest(slug=api['slug']):

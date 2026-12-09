@@ -1,10 +1,10 @@
 # 1688 Logistics Trace API
 
-Logistics Trace for the currently authenticated Nexscope user. Use your Nexscope API key. Requires an ACTIVE, unexpired 1688 authorization owned by the current user. Procurement responses are live; do not cache or automatically retry writes.
+Logistics Trace for the currently authenticated Nexscope user. Use your Nexscope API key. Requires an ACTIVE, unexpired 1688 authorization owned by the current user. Procurement responses are live; do not cache or automatically retry writes. Optional buyerAccountId selects one authorized buyer. Omit it for the original default buyer; never pass accountName or multiple IDs as a selector.
 
 [All APIs](../../README.md#complete-api-catalog) · [Official documentation](https://www.nexscope.ai/api-docs/1688-logistics-trace?view=api&co-from=github-ecommerce-api)
 
-Category: 1688 Procurement · Data API · Contract refreshed: 2026-11-09
+Category: 1688 Procurement · Data API · Contract refreshed: 2026-12-09
 
 ## Endpoint
 
@@ -20,6 +20,7 @@ Read the [1688 authorization and procurement guide](../1688-procurement-guide.md
 
 | Name | Type | Required | Description | Constraints |
 |---|---|---|---|---|
+| `buyerAccountId` | string | No | Select one buyer from authorizedStores; omit for default. | UUID |
 | `aliOrderId` | string | Yes | Exact positive integer identifier. Send as a JSON string. | {} |
 | `logisticsId` | string | No | Select a logistics order when multiple shipments exist. | {} |
 

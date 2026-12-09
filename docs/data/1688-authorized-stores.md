@@ -1,10 +1,10 @@
 # 1688 Authorized Stores API
 
-Authorized Stores for the currently authenticated Nexscope user. Use your Nexscope API key. Complete authorization manually, then verify ACTIVE and expired=false. Before previewing or placing an order, bind Alipay to that same 1688 buyer account on 1688. An ACTIVE store does not confirm Alipay binding. Procurement responses are live; do not cache or automatically retry writes.
+Authorized Stores for the currently authenticated Nexscope user. Use your Nexscope API key. Complete authorization manually, then verify ACTIVE and expired=false. Before previewing or placing an order, bind Alipay to that same 1688 buyer account on 1688. An ACTIVE store does not confirm Alipay binding. Procurement responses are live; do not cache or automatically retry writes. Returns all active buyer accounts with stable buyerAccountId and isDefault; accountName is a label, not a selector.
 
 [All APIs](../../README.md#complete-api-catalog) · [Official documentation](https://www.nexscope.ai/api-docs/1688-authorized-stores?view=api&co-from=github-ecommerce-api)
 
-Category: 1688 Procurement · Data API · Contract refreshed: 2026-11-09
+Category: 1688 Procurement · Data API · Contract refreshed: 2026-12-09
 
 ## Endpoint
 
@@ -50,6 +50,8 @@ Check Nexscope outer `code == 0` before reading `data`; HTTP 200 alone is not bu
   "data": {
     "stores": [
       {
+        "isDefault": true,
+        "buyerAccountId": "11111111-1111-1111-1111-111111111111",
         "accountName": "My 1688 account",
         "status": "ACTIVE",
         "expired": false

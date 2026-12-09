@@ -1,13 +1,4 @@
 {
-  "required": [
-    "code",
-    "msg",
-    "data",
-    "ts",
-    "time",
-    "cost",
-    "traceId"
-  ],
   "properties": {
     "data": {
       "anyOf": [
@@ -21,6 +12,16 @@
                   "items": {
                     "type": "object",
                     "properties": {
+                      "isDefault": {
+                        "type": "boolean",
+                        "description": "True for the original default buyer."
+                      },
+                      "buyerAccountId": {
+                        "type": "string",
+                        "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$",
+                        "description": "Stable ID from authorizedStores. Omit for the default buyer.",
+                        "example": "11111111-1111-1111-1111-111111111111"
+                      },
                       "accountName": {
                         "type": "string",
                         "description": ""
@@ -81,5 +82,14 @@
       ]
     }
   },
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ],
   "type": "object"
 }

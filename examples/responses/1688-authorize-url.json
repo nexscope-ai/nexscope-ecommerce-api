@@ -1,5 +1,6 @@
 {
   "data": {
+    "buyerAccountId": "11111111-1111-1111-1111-111111111111",
     "authorizeUrl": "https://auth.1688.com/example"
   },
   "code": 0,

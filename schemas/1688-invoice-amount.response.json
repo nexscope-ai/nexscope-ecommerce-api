@@ -1,13 +1,4 @@
 {
-  "required": [
-    "code",
-    "msg",
-    "data",
-    "ts",
-    "time",
-    "cost",
-    "traceId"
-  ],
   "properties": {
     "data": {
       "anyOf": [
@@ -144,5 +135,14 @@
       ]
     }
   },
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ],
   "type": "object"
 }

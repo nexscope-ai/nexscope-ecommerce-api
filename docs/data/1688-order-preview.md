@@ -1,10 +1,10 @@
 # 1688 Order Preview API
 
-Order Preview for the currently authenticated Nexscope user. Use your Nexscope API key. Requires an ACTIVE, unexpired 1688 authorization owned by the current user and an Alipay account bound to that same 1688 buyer account. If 1688 returns BUYER_NOT_BIND_ALIPAY, complete the binding on 1688 before retrying. Procurement responses are live; do not cache or automatically retry writes. Stop on status=false even if the envelope succeeds. Totals are cents; cargo prices are CNY yuan.
+Order Preview for the currently authenticated Nexscope user. Use your Nexscope API key. Requires an ACTIVE, unexpired 1688 authorization owned by the current user and an Alipay account bound to that same 1688 buyer account. If 1688 returns BUYER_NOT_BIND_ALIPAY, complete the binding on 1688 before retrying. Procurement responses are live; do not cache or automatically retry writes. Stop on status=false even if the envelope succeeds. Totals are cents; cargo prices are CNY yuan. Inspect every previewResults entry before creating an order. Optional buyerAccountId selects one authorized buyer. Omit it for the original default buyer; never pass accountName or multiple IDs as a selector.
 
 [All APIs](../../README.md#complete-api-catalog) · [Official documentation](https://www.nexscope.ai/api-docs/1688-order-preview?view=api&co-from=github-ecommerce-api)
 
-Category: 1688 Procurement · Data API · Contract refreshed: 2026-11-09
+Category: 1688 Procurement · Data API · Contract refreshed: 2026-12-09
 
 ## Endpoint
 
@@ -20,6 +20,7 @@ Read the [1688 authorization and procurement guide](../1688-procurement-guide.md
 
 | Name | Type | Required | Description | Constraints |
 |---|---|---|---|---|
+| `buyerAccountId` | string | No | Select one buyer from authorizedStores; omit for default. | UUID |
 | `addressId` | string | No | Select from receiveAddressList. | {} |
 | `addressParam` | object | No | addressParam | {} |
 | `cargoParamList` | array | Yes | cargoParamList | {"minItems": 1} |
