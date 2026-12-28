@@ -397,7 +397,7 @@ This catalog retains the original 225 entries and adds 11 WooCommerce production
 | API | Purpose |
 |---|---|
 | [Shopee Product Detail API](docs/data/shopee-product-detail.md) | Shopee Product Detail public data API. |
-| [Shopee Product Search API](docs/data/shopee-product-search.md) | YouYing Shopee product selection tool supporting product query and filtering across all Shopee marketplaces, covering Malaysia, Taiwan (China), Indonesia, Thailand, Philippines, Singapore, Vietnam, Brazil, Mexico, Chile, and Colombia. |
+| [Shopee Product Search API](docs/data/shopee-product-search.md) | Search and filter Shopee products with Nexscope across 11 marketplaces, including Malaysia, Taiwan (China), Indonesia, Thailand, Philippines, Singapore, Vietnam, Brazil, Mexico, Chile, and Colombia. |
 
 #### Search & Trend Intelligence (3)
 

@@ -3348,7 +3348,7 @@
       "name": "Shopee Product Search API",
       "family": "data",
       "category": "Shopee Marketplace",
-      "summary": "YouYing Shopee product selection tool supporting product query and filtering across all Shopee marketplaces, covering Malaysia, Taiwan (China), Indonesia, Thailand, Philippines, Singapore, Vietnam, Brazil, Mexico, Chile, and Colombia.",
+      "summary": "Search and filter Shopee products with Nexscope across 11 marketplaces, including Malaysia, Taiwan (China), Indonesia, Thailand, Philippines, Singapore, Vietnam, Brazil, Mexico, Chile, and Colombia.",
       "documentation": "https://www.nexscope.ai/api-docs/shopee-product-search?view=api&co-from=github-ecommerce-api",
       "localDoc": "docs/data/shopee-product-search.md",
       "endpoint": "https://api.nexscope.ai/api/skill-api/v1/skills/shopee-product-search/run",
