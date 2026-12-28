@@ -1,0 +1,12 @@
+{
+  "slug": "tiktok-video-rank-v2",
+  "name": "TikTok Video Rank API",
+  "platform": "tiktok",
+  "category": "data-et-tiktok",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/tiktok/videoRankV2",
+  "payload": "payloads/tiktok-video-rank-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/tiktok-video-rank-v2?co-from=github-ecommerce-api"
+}

@@ -1,15 +1,15 @@
 {
   "data": {
+    "status": "AVAILABLE",
+    "level": "URL",
+    "firstDate": "2026-11-04",
     "p75": {
-      "cls": 0.03,
       "inpMs": 229,
+      "cls": 0.03,
       "lcpMs": 895
     },
-    "firstDate": "2026-11-04",
-    "level": "URL",
-    "status": "AVAILABLE",
-    "target": "https://www.allbirds.com/products/mens-wool-runner-nz-natural-black-blizzard",
-    "lastDate": "2026-12-01"
+    "lastDate": "2026-12-01",
+    "target": "https://www.allbirds.com/products/mens-wool-runner-nz-natural-black-blizzard"
   },
   "code": 0,
   "msg": null,

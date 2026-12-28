@@ -37,9 +37,9 @@ RESEARCH_ENDPOINTS = {
 def validate():
     catalog = json.loads((ROOT / 'catalog/apis.json').read_text(encoding='utf-8'))
     apis = catalog['apis']
-    assert len(apis) == catalog['count'] == 454
-    assert len({a['slug'] for a in apis}) == 454
-    assert Counter(a['family'] for a in apis) == catalog['counts'] == {'data': 401, 'creative': 53}
+    assert len(apis) == catalog['count'] == 451
+    assert len({a['slug'] for a in apis}) == 451
+    assert Counter(a['family'] for a in apis) == catalog['counts'] == {'data': 398, 'creative': 53}
     assert Counter(a['category'] for a in apis) == {c['name']: c['count'] for c in catalog['categories']}
     assert len(catalog['categories']) == 28
     scoped = [api for api in apis if 'demo' in api]
@@ -55,21 +55,25 @@ def validate():
     for api in apis:
         slug = api['slug']
         assert re.fullmatch(r'[a-z0-9-]+', slug)
-        expected = PROCUREMENT_ENDPOINTS.get(slug, SIF_ENDPOINTS.get(slug, WOO_ENDPOINTS.get(slug, f'https://api.nexscope.ai/api/skill-api/v1/skills/{slug}/run')))
-        expected = RESEARCH_ENDPOINTS.get(slug, expected)
-        if slug == 'zhihuiya-utility-patent-image-search':
-            assert api['endpoint'] == 'https://api.nexscope.ai/api/skill-api/v1/skills/zhihuiya-patent-image-search/run'
-            assert api['mcpToolName'] == 'nexscope_zhihuiya_patent_image_search'
-        elif slug == 'social-github-repository-search':
-            assert api['endpoint'] == 'https://api.nexscope.ai/social/github/search/repositories'
-        elif not slug.startswith('amazon-sp-api-'):
+        expected = (PROCUREMENT_ENDPOINTS.get(slug) or SIF_ENDPOINTS.get(slug)
+                    or WOO_ENDPOINTS.get(slug) or RESEARCH_ENDPOINTS.get(slug))
+        if expected:
             assert api['endpoint'] == expected
+        assert re.fullmatch(r'https://api\.nexscope\.ai/[a-zA-Z0-9._/-]+', api['endpoint']), slug
+        assert '/skill-api/v1/skills/' not in api['endpoint']
+        if slug == 'social-github-repository-search':
+            assert api['endpoint'] == 'https://api.nexscope.ai/social/github/search/repositories'
+            assert api['mcpToolName'] == 'social_github_repository_search'
+        else:
+            assert api['mcpToolName'].startswith('nexscope_')
+        doc = (ROOT / api['localDoc']).read_text(encoding='utf-8')
+        assert api['endpoint'] in doc, slug
         assert api['method'] == 'POST'
         assert f'[{api["name"]}]({api["localDoc"]})' in readme
         if 'demo' not in api:
             assert api['asyncTask'] == (api['family'] == 'creative')
         if api['asyncTask']:
-            assert api['taskResultEndpoint'] == f'https://api.nexscope.ai/api/skill-api/v1/skills/{slug}/tasks/{{taskId}}'
+            assert api['taskResultEndpoint'] == api['endpoint'] + '/tasks/{taskId}'
         for field in ('localDoc', 'requestSchema', 'responseSchema', 'payload', 'responseExample'):
             path = ROOT / api[field]
             assert path.is_file(), path
@@ -93,7 +97,7 @@ def validate():
             for url in re.findall(r'https://www\.nexscope\.ai/[^\s)]+', text):
                 attribution = 'co-from=cline' if path == ROOT / 'llms-install.md' else 'co-from=github-ecommerce-api'
                 assert attribution in url, (path, url)
-    print('PASS: 454 APIs, 28 categories, 454 docs, 908 definitions, 454 payloads, 454 response fixtures; links and attribution checked.')
+    print('PASS: 451 APIs, 28 categories, 451 docs, 902 definitions, 451 payloads, 451 response fixtures; links and attribution checked.')
 
 if __name__ == '__main__':
     validate()

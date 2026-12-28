@@ -1,0 +1,12 @@
+{
+  "slug": "amazon-keyword-search-history-v2",
+  "name": "Amazon Keyword Search History API",
+  "platform": "amazon",
+  "category": "data-js",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/amazon/keywordSearchHistoryV2",
+  "payload": "payloads/amazon-keyword-search-history-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/amazon-keyword-search-history-v2?co-from=github-ecommerce-api"
+}

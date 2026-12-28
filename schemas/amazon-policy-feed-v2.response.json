@@ -1,0 +1,294 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "total": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Number of news items returned by the list endpoint.",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Upstream render style: tableListWorkbenches for the list or stdoutWorkbenches for detail.",
+                  "example": "tableListWorkbenches"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "data": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "News items in descending publication/change time from the list endpoint.",
+                  "example": [],
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string",
+                        "description": "News record ID used to fetch the full body.",
+                        "example": "a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4"
+                      },
+                      "title": {
+                        "type": "string",
+                        "description": "News title in the list response.",
+                        "example": "Amazon policy update"
+                      },
+                      "summaryZh": {
+                        "type": "string",
+                        "description": "AI-generated Chinese summary for the news item.",
+                        "example": "Policy summary"
+                      },
+                      "originalUrl": {
+                        "type": "string",
+                        "description": "Original article URL.",
+                        "example": "https://example.com/news"
+                      },
+                      "publishedAt": {
+                        "type": "string",
+                        "description": "Publication or change time, format yyyy-MM-dd HH:mm:ss.",
+                        "example": "2026-01-01 00:00:00"
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "stdout": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Full news body in Markdown format returned by the detail endpoint.",
+                  "example": "# Amazon policy update"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "title": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "News title returned by the detail endpoint.",
+                  "example": "Amazon policy update"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "summaryZh": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "AI-generated Chinese summary returned by the detail endpoint.",
+                  "example": "Policy summary"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costTime": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total processing time in milliseconds.",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costToken": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Token consumption.",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "columns": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Frontend column definitions returned by the list endpoint.",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sourceType": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific source platform type.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "page": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageSize": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Page size returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageItemCount": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Item count on the current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "totalPage": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total page count returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "dataSnapshotMonth": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Data snapshot month returned by the upstream provider.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [],
+          "additionalProperties": true
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

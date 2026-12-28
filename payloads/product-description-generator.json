@@ -1,7 +1,7 @@
 {
+  "imageUrls": [],
+  "prompt": "Write a product description for a wireless speaker.",
   "model": "GEM_3_FLASH",
   "thinkingLevel": "minimal",
-  "operation": "create",
-  "imageUrls": [],
-  "prompt": "Write a product description for a wireless speaker."
+  "operation": "create"
 }

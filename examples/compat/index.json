@@ -1,0 +1,739 @@
+{
+  "ff989b9b2cc815ccaeda4f8001f4c740bdd234d59c60b75e35454a934e668553": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/ff989b9b2cc815ccaeda4f8001f4c740bdd234d59c60b75e35454a934e668553.json"
+  },
+  "5905e8431b6c884f2046a74012eab715003acd14b053af53fd9ce4b13b363521": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/5905e8431b6c884f2046a74012eab715003acd14b053af53fd9ce4b13b363521.json"
+  },
+  "e69cee7cdce3f0ca883be1646bb5b2a954e5252727ec97d2b82eeb3eace5de46": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/e69cee7cdce3f0ca883be1646bb5b2a954e5252727ec97d2b82eeb3eace5de46.json"
+  },
+  "56fda9b76b6e06668f61ae9aa7f89b755076559461ff0e6402d3d165819550bd": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/56fda9b76b6e06668f61ae9aa7f89b755076559461ff0e6402d3d165819550bd.json"
+  },
+  "001ded80116abbe334d0a605203cfee7216e2454fa9bd738ea6a7e49fbdf758b": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/001ded80116abbe334d0a605203cfee7216e2454fa9bd738ea6a7e49fbdf758b.json"
+  },
+  "7164d5ad50d7b534a3b5395f0ee345ad36e0eb6c0eab3471354efd689a456200": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/7164d5ad50d7b534a3b5395f0ee345ad36e0eb6c0eab3471354efd689a456200.json"
+  },
+  "87e367ccbde854f5ecaa4e68fcd955dedc9beb7ef0c52c15fd031541965d04cb": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/87e367ccbde854f5ecaa4e68fcd955dedc9beb7ef0c52c15fd031541965d04cb.json"
+  },
+  "39641a0b1d942c8865c218b11beaeb25c41f270cda342c96311d18e93d59f562": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/39641a0b1d942c8865c218b11beaeb25c41f270cda342c96311d18e93d59f562.json"
+  },
+  "f66c7f177db9e7c6d6f3349e35b01e57dabafc8e251992b71830a2b8e46dfa7f": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/f66c7f177db9e7c6d6f3349e35b01e57dabafc8e251992b71830a2b8e46dfa7f.json"
+  },
+  "958b64573df5e549a35a0da685e8cbac4cb9a9923fb2ee480fc19f38aaa2da0e": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/958b64573df5e549a35a0da685e8cbac4cb9a9923fb2ee480fc19f38aaa2da0e.json"
+  },
+  "e722d86c41ed785657315e2216bbd998ab3167fba4dcda1a53171919f199fc32": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/e722d86c41ed785657315e2216bbd998ab3167fba4dcda1a53171919f199fc32.json"
+  },
+  "483c5c932bfa19fa0a33389266e5c5eb79101806df669eb06dafe83d62ccab2a": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/483c5c932bfa19fa0a33389266e5c5eb79101806df669eb06dafe83d62ccab2a.json"
+  },
+  "291b9fb22d4cb4ad0b24fa463cba3219305529624f88c315dae7cb4267a27d8f": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/291b9fb22d4cb4ad0b24fa463cba3219305529624f88c315dae7cb4267a27d8f.json"
+  },
+  "90c8f122555a004be5850d3410f37950ba865ddf4525650683f4c2b6cc88bced": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/90c8f122555a004be5850d3410f37950ba865ddf4525650683f4c2b6cc88bced.json"
+  },
+  "ec61d18718dfe51b3aead7bae39b9f714be9b8c30b8dd818b1abc2de834b6163": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/ec61d18718dfe51b3aead7bae39b9f714be9b8c30b8dd818b1abc2de834b6163.json"
+  },
+  "ea0a24944f60ca786cf5ddc255f2c973e195b0576c9d8fbdadb17c99340db80c": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/ea0a24944f60ca786cf5ddc255f2c973e195b0576c9d8fbdadb17c99340db80c.json"
+  },
+  "c9af641aecedd8ecf16a21cf03c6c621ff5a0a0f476ccaf944bdec56c71dc57b": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/c9af641aecedd8ecf16a21cf03c6c621ff5a0a0f476ccaf944bdec56c71dc57b.json"
+  },
+  "31809cf8ce07eaac266bea5584c798351b772cf797e20f2503d90de41e719fbf": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/31809cf8ce07eaac266bea5584c798351b772cf797e20f2503d90de41e719fbf.json"
+  },
+  "3274e9d846ea4be766b75e0c3672daf8220b173dde793bb01db78779e44f9cea": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/3274e9d846ea4be766b75e0c3672daf8220b173dde793bb01db78779e44f9cea.json"
+  },
+  "b482e409b308bc49b2f9ea9119f7afb6d17cb54a526283457fccd0f99a6fdf56": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/b482e409b308bc49b2f9ea9119f7afb6d17cb54a526283457fccd0f99a6fdf56.json"
+  },
+  "064735a8bd48648eb50dec01048add2e36dcbefa72c4b014611b50a855b9a9ae": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/064735a8bd48648eb50dec01048add2e36dcbefa72c4b014611b50a855b9a9ae.json"
+  },
+  "001bc2159cc2826473412637ef0a74012bbde777d7616c0ea6acd9265e724cea": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/001bc2159cc2826473412637ef0a74012bbde777d7616c0ea6acd9265e724cea.json"
+  },
+  "bcbfa98ff7d889348e4704cb2c75e5d10c2a2d3df7dbd1b795e57e56eb1fa45f": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/bcbfa98ff7d889348e4704cb2c75e5d10c2a2d3df7dbd1b795e57e56eb1fa45f.json"
+  },
+  "009ae7cabfb15728532344cb8da2aa3e91dc3b1ccec19a95aa988a69dda51f40": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/009ae7cabfb15728532344cb8da2aa3e91dc3b1ccec19a95aa988a69dda51f40.json"
+  },
+  "211148bf102a5f4da398d22da764a3e97995e2fac91b7d07d27a863460ae967a": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/211148bf102a5f4da398d22da764a3e97995e2fac91b7d07d27a863460ae967a.json"
+  },
+  "587e4c34ccdf3332b27f64cf5a53e8eb87c7b3034e6e284ecca35144cfa9e6de": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/587e4c34ccdf3332b27f64cf5a53e8eb87c7b3034e6e284ecca35144cfa9e6de.json"
+  },
+  "4ae8e0915c7f45c1843ffdc9fcd4a249b3f9a064513ec7243ed689e67440f1cb": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/4ae8e0915c7f45c1843ffdc9fcd4a249b3f9a064513ec7243ed689e67440f1cb.json"
+  },
+  "bea120bfa0546008fe2c6d883d1911fc58f1ace22125ef38db505e89ed8e65c8": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/bea120bfa0546008fe2c6d883d1911fc58f1ace22125ef38db505e89ed8e65c8.json"
+  },
+  "1363e0c6543e630792c57a2bff71326f41d396d6ba0975decff3a445c3cc6246": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/1363e0c6543e630792c57a2bff71326f41d396d6ba0975decff3a445c3cc6246.json"
+  },
+  "5355263ae40961b979df0df797b4ab6d6092cbaf007f98078715e160f92f1dc1": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/5355263ae40961b979df0df797b4ab6d6092cbaf007f98078715e160f92f1dc1.json"
+  },
+  "9ad5af3a17e81b592601dbb663491ddde0caed39f1bf3a752ad0959362b00545": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/9ad5af3a17e81b592601dbb663491ddde0caed39f1bf3a752ad0959362b00545.json"
+  },
+  "16650ee18550e9e91dee506850369413d1b479a82e43d827a6cb3e53e70aaaa4": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/16650ee18550e9e91dee506850369413d1b479a82e43d827a6cb3e53e70aaaa4.json"
+  },
+  "e3e6e03b4217fe0928c88da181ba6c8dc48903d6aee00d11a51a9b6c8f29ced4": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/e3e6e03b4217fe0928c88da181ba6c8dc48903d6aee00d11a51a9b6c8f29ced4.json"
+  },
+  "d373bbb79aa3cc40b8e4538958f1adba008a5cfce461961c146d7d4bc153f1ea": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/d373bbb79aa3cc40b8e4538958f1adba008a5cfce461961c146d7d4bc153f1ea.json"
+  },
+  "e0f5fc1b21468e426bb7094967776cd653e5592062b2ed57dcc90d766ef9cb23": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/e0f5fc1b21468e426bb7094967776cd653e5592062b2ed57dcc90d766ef9cb23.json"
+  },
+  "da557b21544c43557c7cc4e10146ec5eb3af5481b278336ee5a51be2d9e9f951": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/da557b21544c43557c7cc4e10146ec5eb3af5481b278336ee5a51be2d9e9f951.json"
+  },
+  "2a75b565f2c4130e7d4b8f9e190f808c09a1cdf2d94106667e393856bf2d3c23": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/2a75b565f2c4130e7d4b8f9e190f808c09a1cdf2d94106667e393856bf2d3c23.json"
+  },
+  "4b9cbde8bcd0241bd992e520c033358fe7e63afaec9964fe66b30d7232829669": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/4b9cbde8bcd0241bd992e520c033358fe7e63afaec9964fe66b30d7232829669.json"
+  },
+  "909c8418e8d5822772d5eb6c698f083093411f815ee7985e8c1abf7122854039": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/909c8418e8d5822772d5eb6c698f083093411f815ee7985e8c1abf7122854039.json"
+  },
+  "11773dad77ca647fa4be82552ea2dbc8522f6363ae0c4a3740e0cb9e601b8d16": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/11773dad77ca647fa4be82552ea2dbc8522f6363ae0c4a3740e0cb9e601b8d16.json"
+  },
+  "6304b324dad9b4878f3ff53b5c819bb528c0cc3980a48bff5667f4fe91a149eb": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/6304b324dad9b4878f3ff53b5c819bb528c0cc3980a48bff5667f4fe91a149eb.json"
+  },
+  "3ad7a4e8164ff326a93943b5986cd486411fbdcbf739275e70093e3873069221": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/3ad7a4e8164ff326a93943b5986cd486411fbdcbf739275e70093e3873069221.json"
+  },
+  "7ce9087a392b06ffcbae2656e94c91daa5ad75052c38070aa87e1bb1a60aa3d5": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/7ce9087a392b06ffcbae2656e94c91daa5ad75052c38070aa87e1bb1a60aa3d5.json"
+  },
+  "974a54f4572899e422bb9fe5f7e26f3121b073bce9eb38ea647b9dc83bb82982": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/974a54f4572899e422bb9fe5f7e26f3121b073bce9eb38ea647b9dc83bb82982.json"
+  },
+  "8d86e3b276536c09529bea8ad1228be65cfee262da961162a80f7c936ffa815b": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/8d86e3b276536c09529bea8ad1228be65cfee262da961162a80f7c936ffa815b.json"
+  },
+  "ad37a5c08da0ea71fc7c898a4df735c95b346c7b4d231c8313ab07f47891dd06": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/ad37a5c08da0ea71fc7c898a4df735c95b346c7b4d231c8313ab07f47891dd06.json"
+  },
+  "9b9830755908ec04088e47cecd87f02743c6a8febf37b2ac370b04148ea7f478": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/9b9830755908ec04088e47cecd87f02743c6a8febf37b2ac370b04148ea7f478.json"
+  },
+  "41f6490553ec6e2c3f787d442ef6e8c090fefdf68d68622fc85a30388b59eb93": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/41f6490553ec6e2c3f787d442ef6e8c090fefdf68d68622fc85a30388b59eb93.json"
+  },
+  "ce714a418824c0eb0baa0761620f24eb6b32a85c125d36c3845c3a7d5f027c83": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/ce714a418824c0eb0baa0761620f24eb6b32a85c125d36c3845c3a7d5f027c83.json"
+  },
+  "95264caaad7015ca5f4bd32d850be55f4c561aa453be17042b48e2d362ce8867": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/95264caaad7015ca5f4bd32d850be55f4c561aa453be17042b48e2d362ce8867.json"
+  },
+  "a6f0452cc4d4c73d57fe02848ce5d1c97cbb097f35e5f9a9f5f48f91a6fee44e": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/a6f0452cc4d4c73d57fe02848ce5d1c97cbb097f35e5f9a9f5f48f91a6fee44e.json"
+  },
+  "5bbb8316e22d5f6137ca3f7c173aad474758f2c06bfa5b9114dd6be4b7b1be58": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/5bbb8316e22d5f6137ca3f7c173aad474758f2c06bfa5b9114dd6be4b7b1be58.json"
+  },
+  "4285e19c818eff2810a67996b06a66654f52f15445a63a042440e797cc9cc6e4": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/4285e19c818eff2810a67996b06a66654f52f15445a63a042440e797cc9cc6e4.json"
+  },
+  "ef2bd14355d6ff17e2f90159f7451b600c7e8e443964850531d7a1e337f7f8c7": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/ef2bd14355d6ff17e2f90159f7451b600c7e8e443964850531d7a1e337f7f8c7.json"
+  },
+  "64df816879207e6612b06a142d3b6985028b2dab6380e75df7542b8d4b37aa63": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/64df816879207e6612b06a142d3b6985028b2dab6380e75df7542b8d4b37aa63.json"
+  },
+  "9a5f8e013a8bc8762cc193ace6a49c76810941a40e1f4332717afc4d7cc57716": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/9a5f8e013a8bc8762cc193ace6a49c76810941a40e1f4332717afc4d7cc57716.json"
+  },
+  "866336be1b7a660d06f78cb910afe30d15bdf5b39e14880cdaf754047c0a82e1": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/866336be1b7a660d06f78cb910afe30d15bdf5b39e14880cdaf754047c0a82e1.json"
+  },
+  "27bfc98c740cc898539b4a464e7d470af659ac69d5a06f1e5520b072ea7605c4": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/27bfc98c740cc898539b4a464e7d470af659ac69d5a06f1e5520b072ea7605c4.json"
+  },
+  "7d941da9be6376cc7e01dbe4d21f3149f1d6f3c6d80ddab87dfe082dad2a0220": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/7d941da9be6376cc7e01dbe4d21f3149f1d6f3c6d80ddab87dfe082dad2a0220.json"
+  },
+  "c399b4bf8c257f23a9856c93ed2acbea6bd162645b17ea2854dc115dbac53c15": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/c399b4bf8c257f23a9856c93ed2acbea6bd162645b17ea2854dc115dbac53c15.json"
+  },
+  "ae68f65e281f2041e8b36a4c8a53bb7692acfe63c25295990de3e0ca5ffec2f3": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/ae68f65e281f2041e8b36a4c8a53bb7692acfe63c25295990de3e0ca5ffec2f3.json"
+  },
+  "eeb6b1dc6c2f8ec7bb739cf5eb4248cc0d56a0228ebe1bab3ee0e18e96db440e": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/eeb6b1dc6c2f8ec7bb739cf5eb4248cc0d56a0228ebe1bab3ee0e18e96db440e.json"
+  },
+  "aff92009564e9460ed2051530fd74b8c1289f7ad1b6ef43858e65a32fe85deb9": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/aff92009564e9460ed2051530fd74b8c1289f7ad1b6ef43858e65a32fe85deb9.json"
+  },
+  "e3210f47124a2c34a848c9a894957d4e569f482ff83ee3d16cc1c34fc4c2c58b": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/e3210f47124a2c34a848c9a894957d4e569f482ff83ee3d16cc1c34fc4c2c58b.json"
+  },
+  "c0c703a0bbde82b2d5bd59d73abd001b9bffa71f58f0914051091bf8962a23ad": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/c0c703a0bbde82b2d5bd59d73abd001b9bffa71f58f0914051091bf8962a23ad.json"
+  },
+  "1189803c07dec3d9117d367c4cb33e3b41f354f97720eb2a51e21812fe21f3b0": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/1189803c07dec3d9117d367c4cb33e3b41f354f97720eb2a51e21812fe21f3b0.json"
+  },
+  "3dc6c7d264b50ef673fbaea14e0a24e937694a817473ad4223e685b44be7e0b4": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/3dc6c7d264b50ef673fbaea14e0a24e937694a817473ad4223e685b44be7e0b4.json"
+  },
+  "2fa6e35d6853eab95427603d2289a8efa6f586420211af295dc11fbf043e7465": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/2fa6e35d6853eab95427603d2289a8efa6f586420211af295dc11fbf043e7465.json"
+  },
+  "2ce64b181e3d5041988413438a6a585fdaa9abd75f12aa948098ec33f4cc8412": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/2ce64b181e3d5041988413438a6a585fdaa9abd75f12aa948098ec33f4cc8412.json"
+  },
+  "d34874b96f24bb1bd99092ab5277b8db1dfe9a5a86bdba427fa542e0308d054d": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/d34874b96f24bb1bd99092ab5277b8db1dfe9a5a86bdba427fa542e0308d054d.json"
+  },
+  "84fd56eb0a48d1f5a15e391ebb806b61b8d375076dec282d1c7faaa7f940755b": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/84fd56eb0a48d1f5a15e391ebb806b61b8d375076dec282d1c7faaa7f940755b.json"
+  },
+  "bf99e7195ab8c60053b59f3bc301e5b5a52f9f8e8227d14465909fd40c6f4914": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/bf99e7195ab8c60053b59f3bc301e5b5a52f9f8e8227d14465909fd40c6f4914.json"
+  },
+  "f1cc0cecc6a6f3def09d252568cdeccaac3ae22a060b49bea536a5e54977f54f": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/f1cc0cecc6a6f3def09d252568cdeccaac3ae22a060b49bea536a5e54977f54f.json"
+  },
+  "1723936d1012ff00a19c796e610bdd79fc7c215b937b265e6026e9e6bbc5c7ea": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/1723936d1012ff00a19c796e610bdd79fc7c215b937b265e6026e9e6bbc5c7ea.json"
+  },
+  "10342719f3674afcc636e61073bf49f440badc8e20570ca436768ca9873da783": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/10342719f3674afcc636e61073bf49f440badc8e20570ca436768ca9873da783.json"
+  },
+  "61e6310340180ef2b8f98a6371092c8a7c9e657d2fca55ecd2a7a05c2320cf40": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/61e6310340180ef2b8f98a6371092c8a7c9e657d2fca55ecd2a7a05c2320cf40.json"
+  },
+  "2c3961216d9458a9b0d16791cfa9a531b69bc9a79038e8a3884bcb78f039cbc5": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/2c3961216d9458a9b0d16791cfa9a531b69bc9a79038e8a3884bcb78f039cbc5.json"
+  },
+  "59a3b6e360ee77116ec32de3f4719979b8cb02ab3ed8db82f374a9b72350c23e": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/59a3b6e360ee77116ec32de3f4719979b8cb02ab3ed8db82f374a9b72350c23e.json"
+  },
+  "95967611bc648a4ba27a411c8ebaae2aeca82a29fd54dd8bc52e634c4073a771": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/95967611bc648a4ba27a411c8ebaae2aeca82a29fd54dd8bc52e634c4073a771.json"
+  },
+  "09098a522274cc68dc87e5f40259ca0ff42780a28b8ca2c560f1a2f13302ed51": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/09098a522274cc68dc87e5f40259ca0ff42780a28b8ca2c560f1a2f13302ed51.json"
+  },
+  "dd3972d092d69ea694f47375ac3a9694945c683afdf17493eae74cdc1ecc16bb": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/dd3972d092d69ea694f47375ac3a9694945c683afdf17493eae74cdc1ecc16bb.json"
+  },
+  "999f65a46443ba82f887e9f0fe0e73d558a2bbafef0abb4ae2d2acdf13c7dc9d": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/999f65a46443ba82f887e9f0fe0e73d558a2bbafef0abb4ae2d2acdf13c7dc9d.json"
+  },
+  "6db6ac60ebea2354690975449e85ad874bbbd241389db1ec2ba370eb1487e778": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/6db6ac60ebea2354690975449e85ad874bbbd241389db1ec2ba370eb1487e778.json"
+  },
+  "4fb7e62e16d7843016318c7614f1b1f113475867cc21b0dc07a4ce2081e45129": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/4fb7e62e16d7843016318c7614f1b1f113475867cc21b0dc07a4ce2081e45129.json"
+  },
+  "1cbfaa38cd1ec3e677179f5432e3e0d1f3dbb607fd2f105aa712465fb7f5e9c6": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/1cbfaa38cd1ec3e677179f5432e3e0d1f3dbb607fd2f105aa712465fb7f5e9c6.json"
+  },
+  "aea3ec589a255fd295530b1debf1894952fdbbe5f353b551d180eab87ddc2142": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/aea3ec589a255fd295530b1debf1894952fdbbe5f353b551d180eab87ddc2142.json"
+  },
+  "ef7ea857936dd97c3de5a742cda8a5a9a189c450b3d38b392ea0e7251994cd0c": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/ef7ea857936dd97c3de5a742cda8a5a9a189c450b3d38b392ea0e7251994cd0c.json"
+  },
+  "047e83a92c58f27d2cb51842c2bc665eb85b915f0442633d9ff0c4e75ae9603a": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/047e83a92c58f27d2cb51842c2bc665eb85b915f0442633d9ff0c4e75ae9603a.json"
+  },
+  "d9b859f6ef2e847ee23789c1bf6e860133a4c448680d42d81d468ba8bcea8114": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/d9b859f6ef2e847ee23789c1bf6e860133a4c448680d42d81d468ba8bcea8114.json"
+  },
+  "7c89c73c4d681ce223fde3f193827cc951b3c8068d9aae6e2f6d7ed6c9e1e56e": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/7c89c73c4d681ce223fde3f193827cc951b3c8068d9aae6e2f6d7ed6c9e1e56e.json"
+  },
+  "a4c49d93d1e0fb5f3b216770e6ce4f06bff114ec8ee684198f79154407a18651": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/a4c49d93d1e0fb5f3b216770e6ce4f06bff114ec8ee684198f79154407a18651.json"
+  },
+  "0ef7aa149124fc2900add4d5fc990198d45056d98ac803d9b340931cff3e264e": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/0ef7aa149124fc2900add4d5fc990198d45056d98ac803d9b340931cff3e264e.json"
+  },
+  "799cae7696372f6cefba46eed54246377689db7080c82cf7d2ce4964abb926ef": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/799cae7696372f6cefba46eed54246377689db7080c82cf7d2ce4964abb926ef.json"
+  },
+  "e391fcb85bf00aca6ee1d63436fd763d39c8cc735752fdc467694030ea5bf582": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/e391fcb85bf00aca6ee1d63436fd763d39c8cc735752fdc467694030ea5bf582.json"
+  },
+  "3d344e2a73a81b145f35e8790c6d87778d958e06815ebd212ef13cd10717feb5": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/3d344e2a73a81b145f35e8790c6d87778d958e06815ebd212ef13cd10717feb5.json"
+  },
+  "fe298b6e332c38bac16b358fd6fc24e2c85ba47b847a47bdff0e115f128080a5": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/fe298b6e332c38bac16b358fd6fc24e2c85ba47b847a47bdff0e115f128080a5.json"
+  },
+  "a114a0f97ad1bc3f278f65be05f0cba10c7d12e29b5fb3fabd4f481425b39d6a": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/a114a0f97ad1bc3f278f65be05f0cba10c7d12e29b5fb3fabd4f481425b39d6a.json"
+  },
+  "037f463859f601e0de1105bebea1e3d2eaa3247f6b1f0591eb1cd576a4de1416": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/037f463859f601e0de1105bebea1e3d2eaa3247f6b1f0591eb1cd576a4de1416.json"
+  },
+  "fda2acc5aa1e1fba26fe3e338b0bc64255b117dda6bd206565e1c07bbb23dae6": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/fda2acc5aa1e1fba26fe3e338b0bc64255b117dda6bd206565e1c07bbb23dae6.json"
+  },
+  "b3ad6d1a12da9362a196ffb26be710e2299854bee86e11c57c141a09f0f9adf1": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/b3ad6d1a12da9362a196ffb26be710e2299854bee86e11c57c141a09f0f9adf1.json"
+  },
+  "8faabfa8f5b1750323fbfc43004a72e1ef76c313c8393b6aea68861e48769e30": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/8faabfa8f5b1750323fbfc43004a72e1ef76c313c8393b6aea68861e48769e30.json"
+  },
+  "597b618060dc2d59891dd909c9c8081c8113ba8236695c09781e4dc7c32d1f53": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/597b618060dc2d59891dd909c9c8081c8113ba8236695c09781e4dc7c32d1f53.json"
+  },
+  "92347ed5c9f22c38acf9b9511a1b6570e8e81570e476c4673b3c6509e7142055": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/92347ed5c9f22c38acf9b9511a1b6570e8e81570e476c4673b3c6509e7142055.json"
+  },
+  "3f0ac1f8c2c7cef2a21e6e2d28a4d0568bdfc23c20e91849d6aae0e514992fbb": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/3f0ac1f8c2c7cef2a21e6e2d28a4d0568bdfc23c20e91849d6aae0e514992fbb.json"
+  },
+  "2dee72c26fe6997be6aaf564f6bd4d1d85d79bc883ec241741674f073c6421be": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/2dee72c26fe6997be6aaf564f6bd4d1d85d79bc883ec241741674f073c6421be.json"
+  },
+  "3cb51cd6bc8bd74d0c8eb9fb3ae71cb540e75a4753a87d9a3a1ff7efe652239a": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/3cb51cd6bc8bd74d0c8eb9fb3ae71cb540e75a4753a87d9a3a1ff7efe652239a.json"
+  },
+  "1acb445a94d3591de6f48c64ad2e5b40e5143891bab11f6fe4390a420d751af2": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/1acb445a94d3591de6f48c64ad2e5b40e5143891bab11f6fe4390a420d751af2.json"
+  },
+  "f1e08cd0b6922d0dce68c0d0c51d6b9c0236c7912ec689c46d16971cbe8a2879": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/f1e08cd0b6922d0dce68c0d0c51d6b9c0236c7912ec689c46d16971cbe8a2879.json"
+  },
+  "f292e9daa96a279ea6bc8e54d846999258275be4fc46485c1a44d7fe437d86db": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/f292e9daa96a279ea6bc8e54d846999258275be4fc46485c1a44d7fe437d86db.json"
+  },
+  "b617eb883ca9e65734b080509f1ab10bcd49d826a933312635963b70f9f18090": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/b617eb883ca9e65734b080509f1ab10bcd49d826a933312635963b70f9f18090.json"
+  },
+  "e0ffca1d03b3713a3134b7e04e7e9e7e9c533c490b66eefc9314a3cdedbe095c": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/e0ffca1d03b3713a3134b7e04e7e9e7e9c533c490b66eefc9314a3cdedbe095c.json"
+  },
+  "8a96fdef0c5543fb758086f70856a363c3eacd1d0e5ff4058ca29c95c1be712f": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/8a96fdef0c5543fb758086f70856a363c3eacd1d0e5ff4058ca29c95c1be712f.json"
+  },
+  "a08b53fbbad9aabcc76d0c83351467bd03a48aef3dd36a800e6ef9e9bb9dc312": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/a08b53fbbad9aabcc76d0c83351467bd03a48aef3dd36a800e6ef9e9bb9dc312.json"
+  },
+  "6e95d7edcb3b0b47fb563929918312e2b22b4e27d4b0487c3474e0736db0d9d6": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/6e95d7edcb3b0b47fb563929918312e2b22b4e27d4b0487c3474e0736db0d9d6.json"
+  },
+  "87db2ac07bb2c7759545649ff6ecf1c02e8de32c6fbce5e47511793a7db8b0a0": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/87db2ac07bb2c7759545649ff6ecf1c02e8de32c6fbce5e47511793a7db8b0a0.json"
+  },
+  "98add2f16676f796a0bb1b0b80d4f69d8030fa032422c35a55009e28c6691548": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/98add2f16676f796a0bb1b0b80d4f69d8030fa032422c35a55009e28c6691548.json"
+  },
+  "e7f78777104dd8105a9c1b8fb2a422ec50b1c3c05068e7ea86f8a64c0b9752ee": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/e7f78777104dd8105a9c1b8fb2a422ec50b1c3c05068e7ea86f8a64c0b9752ee.json"
+  },
+  "3a6bf4f6e3394e064b143efa2c4151439fee297e7517d3f353237c8e16ee9b74": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/3a6bf4f6e3394e064b143efa2c4151439fee297e7517d3f353237c8e16ee9b74.json"
+  },
+  "8d848bef79ca287249a06dc4b583da6d7994a858d64f7a474577a4e3076a9f95": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/8d848bef79ca287249a06dc4b583da6d7994a858d64f7a474577a4e3076a9f95.json"
+  },
+  "a7c4ac337fa4593b20901b9d31d31ce03673287d46a49ddd688da29124a5746a": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/a7c4ac337fa4593b20901b9d31d31ce03673287d46a49ddd688da29124a5746a.json"
+  },
+  "01a70fd37e9fb935b5e050fc53ba8373c29127d6de3e5aca659428f7c4110f5d": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/01a70fd37e9fb935b5e050fc53ba8373c29127d6de3e5aca659428f7c4110f5d.json"
+  },
+  "73a5366683fff7cd443400424e446c8645538f2b15ba0dfc0b28e140b0110394": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/73a5366683fff7cd443400424e446c8645538f2b15ba0dfc0b28e140b0110394.json"
+  },
+  "940acc4ace148a604ec8d5540f137112d0aa15a268f4ee399a33fded5199832b": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/940acc4ace148a604ec8d5540f137112d0aa15a268f4ee399a33fded5199832b.json"
+  },
+  "38e959e5b762947d53e6d685108da98d9f4bf68935ee500f647ffe071548c7d4": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/38e959e5b762947d53e6d685108da98d9f4bf68935ee500f647ffe071548c7d4.json"
+  },
+  "8d633fde44cebf77295e30eacb62c2f9ae9940dbe299764009060793965a0285": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/8d633fde44cebf77295e30eacb62c2f9ae9940dbe299764009060793965a0285.json"
+  },
+  "7b5e2f429936085b2402d791e7ec36ebced1fca1a74dae7d1e1d87620dbbdbbd": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/7b5e2f429936085b2402d791e7ec36ebced1fca1a74dae7d1e1d87620dbbdbbd.json"
+  },
+  "123bcfe3aa92e4acc09846b4c2cf2b37fa1bcb36aaba13c94f3b6fe1d95b5062": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/123bcfe3aa92e4acc09846b4c2cf2b37fa1bcb36aaba13c94f3b6fe1d95b5062.json"
+  },
+  "6904af516222d4ddfab45f9d6550dd9bd356af89af448d85f7be7c7d6c944622": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/6904af516222d4ddfab45f9d6550dd9bd356af89af448d85f7be7c7d6c944622.json"
+  },
+  "0a094b589e88a38c5dac68d2aed85789aa62b3b8bc5eb63a59c4aef1b4c492bb": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/0a094b589e88a38c5dac68d2aed85789aa62b3b8bc5eb63a59c4aef1b4c492bb.json"
+  },
+  "048ce1fba99d08c05f061b58d50ad99b58852f48fec7b1ae8d5811e44770ccb8": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/048ce1fba99d08c05f061b58d50ad99b58852f48fec7b1ae8d5811e44770ccb8.json"
+  },
+  "2f6eba083fc79428d922e5d69905891460cf2a6b3d7256895e6a818adb8741b0": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/2f6eba083fc79428d922e5d69905891460cf2a6b3d7256895e6a818adb8741b0.json"
+  },
+  "7fc4616bf8c3c98538e9902ad04a4c58a95aaddbc4c67286dc551d0ac039ac13": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/7fc4616bf8c3c98538e9902ad04a4c58a95aaddbc4c67286dc551d0ac039ac13.json"
+  },
+  "c53cac970f9a349faec963eeadf2b6acf74d56970caa7a54efd4218fcf565b63": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/c53cac970f9a349faec963eeadf2b6acf74d56970caa7a54efd4218fcf565b63.json"
+  },
+  "de12e7f1230391e83333dd407bf2e476c00128fd800febfbe6e0baeed9b6b423": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/de12e7f1230391e83333dd407bf2e476c00128fd800febfbe6e0baeed9b6b423.json"
+  },
+  "5f3ca9d9c8960df6dfd5c129ffa320644d7ff3c654e59baf9b985c291057d443": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/5f3ca9d9c8960df6dfd5c129ffa320644d7ff3c654e59baf9b985c291057d443.json"
+  },
+  "c324229582e9a1160cd7a0364c47465cfce9e0f8c3661e944bdeccb21d5b7592": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/c324229582e9a1160cd7a0364c47465cfce9e0f8c3661e944bdeccb21d5b7592.json"
+  },
+  "0448fb5a8aa982e9332821cb4734acb8d5a90767abdff5d188a3de2e98879444": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/0448fb5a8aa982e9332821cb4734acb8d5a90767abdff5d188a3de2e98879444.json"
+  },
+  "03708771b24ace839642f332cd5d766f93aec2c6d58557a3dea15f0d67b30291": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/03708771b24ace839642f332cd5d766f93aec2c6d58557a3dea15f0d67b30291.json"
+  },
+  "5e01749e2d0fd6dce570d822d4eb8f75569adcbd54746ab3f5312e2dbf08c654": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/5e01749e2d0fd6dce570d822d4eb8f75569adcbd54746ab3f5312e2dbf08c654.json"
+  },
+  "47ef08b8a94bdbd85e293b76aa6ef3fad568b4b15082abc90ab1b1ca9f61ca01": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/47ef08b8a94bdbd85e293b76aa6ef3fad568b4b15082abc90ab1b1ca9f61ca01.json"
+  },
+  "ac90cd34413512dfb52c8b5058be90a668ba7505ff5abeee62f6977f1ea18381": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/ac90cd34413512dfb52c8b5058be90a668ba7505ff5abeee62f6977f1ea18381.json"
+  },
+  "a3488a614643b7b5a8e78724a3b6bad3f69ec733ef4a16c2336b3d391e426136": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/a3488a614643b7b5a8e78724a3b6bad3f69ec733ef4a16c2336b3d391e426136.json"
+  },
+  "dbe45f90aa6287a5537e4b2f800a14d7a3a9c61c77a9450298d62e9221750197": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/dbe45f90aa6287a5537e4b2f800a14d7a3a9c61c77a9450298d62e9221750197.json"
+  },
+  "920f9b855ada9209e53e28f63a57298db6ad584e4f9ae1a3d34a316564fc920f": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/920f9b855ada9209e53e28f63a57298db6ad584e4f9ae1a3d34a316564fc920f.json"
+  },
+  "05a1a214c155005cde4b2c071fc02b050145857fadf34a0e7a813ae35186b32c": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/05a1a214c155005cde4b2c071fc02b050145857fadf34a0e7a813ae35186b32c.json"
+  },
+  "3bce2ef401bf596b0c7c9544908a12b4a3a8c928e60fd5277eacad2ccbd257ea": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/3bce2ef401bf596b0c7c9544908a12b4a3a8c928e60fd5277eacad2ccbd257ea.json"
+  },
+  "37d8023f1f395f149054e46fc578ecd7268533240cd916b65aed91e84d0e13ea": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/37d8023f1f395f149054e46fc578ecd7268533240cd916b65aed91e84d0e13ea.json"
+  },
+  "a804e95cbb49f57547ba9e5ae11a448907a0cde4450c2151ba51a9b1829a7927": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/a804e95cbb49f57547ba9e5ae11a448907a0cde4450c2151ba51a9b1829a7927.json"
+  },
+  "07be122e05f40bd71ddd79827998746e359a55da19f49c4eaccdb7d24e301db2": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/07be122e05f40bd71ddd79827998746e359a55da19f49c4eaccdb7d24e301db2.json"
+  },
+  "b1b6c5c42e66092e143125cf04ce5ea37a0b22e63e9a0beb51bc4febdbb692d6": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/b1b6c5c42e66092e143125cf04ce5ea37a0b22e63e9a0beb51bc4febdbb692d6.json"
+  },
+  "bb70be48b3c90cf2372b5a527e200499d4cf91445ccabeddf67e8ba35635c2a9": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/bb70be48b3c90cf2372b5a527e200499d4cf91445ccabeddf67e8ba35635c2a9.json"
+  },
+  "b5ceee150f27c027d8ec85ee7e0cb4a86dcef0e0976beb41e614a33d50525918": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/b5ceee150f27c027d8ec85ee7e0cb4a86dcef0e0976beb41e614a33d50525918.json"
+  },
+  "287a3a13f7764664cccc949f74345b8feb0ab0712d54215603491fca97ce33f3": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/287a3a13f7764664cccc949f74345b8feb0ab0712d54215603491fca97ce33f3.json"
+  },
+  "ee4371ab0c30f5859e535317ace9aabc28a6c774039760a79c79356813e318cb": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/ee4371ab0c30f5859e535317ace9aabc28a6c774039760a79c79356813e318cb.json"
+  },
+  "c9873e0b3ef4e0b6c6ca264f696ef60448df199672867e97ca764485bb2d3151": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/c9873e0b3ef4e0b6c6ca264f696ef60448df199672867e97ca764485bb2d3151.json"
+  },
+  "1aa728e78ea8c261f3a06be9b0f02f28364c23d0feda67938d39ed4c280e41da": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/1aa728e78ea8c261f3a06be9b0f02f28364c23d0feda67938d39ed4c280e41da.json"
+  },
+  "399e03bb536ba7d78bcd90f704a6f943e0132e5443f3f3580394eed586d5fb53": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/399e03bb536ba7d78bcd90f704a6f943e0132e5443f3f3580394eed586d5fb53.json"
+  },
+  "a6eeccae83f55f9513a84363504359a5eaa422eca975dff92995be8795e61b6b": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/a6eeccae83f55f9513a84363504359a5eaa422eca975dff92995be8795e61b6b.json"
+  },
+  "2722e87d3efac9d58596018a8a888c6ab38e75565e2d7bc14d4ec283a955dd32": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/2722e87d3efac9d58596018a8a888c6ab38e75565e2d7bc14d4ec283a955dd32.json",
+    "sharedPatentSearch": true
+  },
+  "87af29450ebdc0577e01975d26357b4414ecc34270cb28a7e0acb0ab107f449e": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/87af29450ebdc0577e01975d26357b4414ecc34270cb28a7e0acb0ab107f449e.json"
+  },
+  "c54abe9bd14bbae27df48da1e051ad1bdaa714e2e1885fe41bd293b35e02dddf": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/c54abe9bd14bbae27df48da1e051ad1bdaa714e2e1885fe41bd293b35e02dddf.json"
+  },
+  "7425616ac8ad71de60dce7ecfd8ec808d9114b5ace98c4386dda81f64228ed2c": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/7425616ac8ad71de60dce7ecfd8ec808d9114b5ace98c4386dda81f64228ed2c.json"
+  },
+  "03e49bf87f9a867ee9d6e78f7b814e3075a29a3ed2261e2fc6a128cc461365db": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/03e49bf87f9a867ee9d6e78f7b814e3075a29a3ed2261e2fc6a128cc461365db.json"
+  },
+  "dcc0870dcdf8a4dd2c6c6bb1cde9f799a3f0e307ff6c0285b88034b931fdf9e9": {
+    "asyncTask": true,
+    "payload": "examples/compat/requests/dcc0870dcdf8a4dd2c6c6bb1cde9f799a3f0e307ff6c0285b88034b931fdf9e9.json"
+  },
+  "8a5e108ee8075a0a78a7f254d54412450dcc8afff5f33fc3874d95f1ef9236f4": {
+    "asyncTask": true,
+    "payload": "examples/compat/requests/8a5e108ee8075a0a78a7f254d54412450dcc8afff5f33fc3874d95f1ef9236f4.json"
+  },
+  "70462685fc5cd9aab127fc79e45f2579d6b13d27cf67b90749bbc5da3fedd428": {
+    "asyncTask": true,
+    "payload": "examples/compat/requests/70462685fc5cd9aab127fc79e45f2579d6b13d27cf67b90749bbc5da3fedd428.json"
+  },
+  "92ec791e0bf6c5312e7dd53e131dac81ee69a7c6eb71eafcfa17821a0cea37e6": {
+    "asyncTask": true,
+    "payload": "examples/compat/requests/92ec791e0bf6c5312e7dd53e131dac81ee69a7c6eb71eafcfa17821a0cea37e6.json"
+  },
+  "7377ad7b1d13e9218e6106737c112668b9180cb1e13a749df4e8675b8246b25d": {
+    "asyncTask": true,
+    "payload": "examples/compat/requests/7377ad7b1d13e9218e6106737c112668b9180cb1e13a749df4e8675b8246b25d.json"
+  },
+  "c92e815eb847a2edce1b9d15aa0d801179939350998e65fb75b07f06b9109832": {
+    "asyncTask": true,
+    "payload": "examples/compat/requests/c92e815eb847a2edce1b9d15aa0d801179939350998e65fb75b07f06b9109832.json"
+  },
+  "0341424f02fe540191bc4affbad26d12d8372a8c0350db3ef6bc6aaa567637c5": {
+    "asyncTask": true,
+    "payload": "examples/compat/requests/0341424f02fe540191bc4affbad26d12d8372a8c0350db3ef6bc6aaa567637c5.json"
+  },
+  "2837061eb54d13bc29f39d778f3adcb2eb19cbca2d8b7aaf1a1a6b3fade75a9e": {
+    "asyncTask": true,
+    "payload": "examples/compat/requests/2837061eb54d13bc29f39d778f3adcb2eb19cbca2d8b7aaf1a1a6b3fade75a9e.json"
+  },
+  "f2ee68d52e669ed93dff3ddfcb04c378ff1130b399158f6d995226594b00810f": {
+    "asyncTask": true,
+    "payload": "examples/compat/requests/f2ee68d52e669ed93dff3ddfcb04c378ff1130b399158f6d995226594b00810f.json"
+  },
+  "39e8d3a7fa1b71e4e79457a19bc52463cde81001315370827c7aa088ff2b7190": {
+    "asyncTask": true,
+    "payload": "examples/compat/requests/39e8d3a7fa1b71e4e79457a19bc52463cde81001315370827c7aa088ff2b7190.json"
+  },
+  "e59468f92abeb3bea72f76e24b464df9a764e1f36e8d4874617d149e3e44c9b1": {
+    "asyncTask": true,
+    "payload": "examples/compat/requests/e59468f92abeb3bea72f76e24b464df9a764e1f36e8d4874617d149e3e44c9b1.json"
+  },
+  "9629ff75d4e19ad2f1e639d3ba9e6fd13591141f7dea5926a6bb29fb8bbb37fb": {
+    "asyncTask": true,
+    "payload": "examples/compat/requests/9629ff75d4e19ad2f1e639d3ba9e6fd13591141f7dea5926a6bb29fb8bbb37fb.json"
+  },
+  "e993593580cf13ccca298e9f0800ee41272a97493c966a5db5e46c1443e5581a": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/e993593580cf13ccca298e9f0800ee41272a97493c966a5db5e46c1443e5581a.json"
+  },
+  "a7015f41e6305a3005e6b063f6b8a703e178b63b0e1955dab50994eb42564afc": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/a7015f41e6305a3005e6b063f6b8a703e178b63b0e1955dab50994eb42564afc.json"
+  },
+  "23c16fd8c9e9cc5c51b0327c61171d32516093ba37385efe60ffe175bb2e088b": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/23c16fd8c9e9cc5c51b0327c61171d32516093ba37385efe60ffe175bb2e088b.json"
+  },
+  "477f0d0d62ffa3181efb58bb3d324e8a23309510da859e4060da3e6bae8f2195": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/477f0d0d62ffa3181efb58bb3d324e8a23309510da859e4060da3e6bae8f2195.json"
+  },
+  "b66ce64b9b0915c47fee7a0b0f1c83cbc85a840940947f0e6fe340ee0417dd31": {
+    "asyncTask": true,
+    "payload": "examples/compat/requests/b66ce64b9b0915c47fee7a0b0f1c83cbc85a840940947f0e6fe340ee0417dd31.json"
+  },
+  "37eaf7963ef7a2204103053e01f3c29121337341d84af15f765b95c9ddff751b": {
+    "asyncTask": true,
+    "payload": "examples/compat/requests/37eaf7963ef7a2204103053e01f3c29121337341d84af15f765b95c9ddff751b.json"
+  },
+  "43baacbadea210e811097fca09b2264d099419b8cc19b6d7a1d5f2e3c88c5d90": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/43baacbadea210e811097fca09b2264d099419b8cc19b6d7a1d5f2e3c88c5d90.json"
+  },
+  "46302052ca142a28e17dc29edd1d8e57a5e36a29931f0bfeeb8a04bbfd34fbb2": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/46302052ca142a28e17dc29edd1d8e57a5e36a29931f0bfeeb8a04bbfd34fbb2.json"
+  },
+  "6d7f767304524104f9d61a7039d3458eaacfe6185fc0c59b4a70188a3735beb1": {
+    "asyncTask": false,
+    "payload": "examples/compat/requests/6d7f767304524104f9d61a7039d3458eaacfe6185fc0c59b4a70188a3735beb1.json"
+  }
+}

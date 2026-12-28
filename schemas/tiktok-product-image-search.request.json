@@ -1,0 +1,21 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "osKey": {
+      "type": "string",
+      "description": "osKey returned after uploading the image through the Nexscope provider upload flow; obtain this value before calling.",
+      "minLength": 1
+    },
+    "country": {
+      "type": "string",
+      "description": "Uppercase two-letter market code.",
+      "default": "US",
+      "pattern": "^[A-Z]{2}$",
+      "example": "US"
+    }
+  },
+  "required": [
+    "osKey"
+  ]
+}

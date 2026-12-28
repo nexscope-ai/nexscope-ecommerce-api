@@ -1,0 +1,12 @@
+{
+  "slug": "ozon-market-keyword-search-v2",
+  "name": "Ozon Market Keyword Search API",
+  "platform": "ozon",
+  "category": "data-sr-ozon",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/ozon/marketKeywordSearchV2",
+  "payload": "payloads/ozon-market-keyword-search-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/ozon-market-keyword-search-v2?co-from=github-ecommerce-api"
+}

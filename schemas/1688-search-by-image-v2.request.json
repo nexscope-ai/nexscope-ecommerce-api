@@ -1,0 +1,100 @@
+{
+  "type": "object",
+  "description": "Request parameters documented by ecommerce.1688-search-by-image.",
+  "fields": [
+    {
+      "name": "imageUrl",
+      "type": "string",
+      "required": false,
+      "description": "Public HTTP/80 or HTTPS/443 URL, maximum 1,000 characters, without redirects. A sole direct source is checked for PNG/JPEG headers, at most 14.3 MiB, each dimension at most 20,000 and at most 40,000,000 pixels. This is not full pixel-integrity validation. Provide exactly one of imageUrl, imageBase64, or imageId.",
+      "example": "https://m.media-amazon.com/images/I/719mRAn2VrL._AC_SL1500_.jpg",
+      "constraints": {}
+    },
+    {
+      "name": "imageBase64",
+      "type": "string",
+      "required": false,
+      "description": "Raw standard Base64 for PNG/JPEG; optional padding and outer whitespace allowed, embedded whitespace and data URI prefixes rejected for a sole direct source. Byte/header limits match imageUrl; at most 19,992,848 Base64 characters after outer whitespace trimming. Provide this as the only image source.",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "imageId",
+      "type": "string",
+      "required": false,
+      "description": "1688 image ID. Image-search results also return this value; include it when page is greater than 1 to improve response time",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "page",
+      "type": "integer",
+      "required": false,
+      "description": "Page number starting from 1",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "pageSize",
+      "type": "integer",
+      "required": false,
+      "description": "Number of products per page; default 20, maximum 50",
+      "example": 20,
+      "constraints": {}
+    },
+    {
+      "name": "priceStart",
+      "type": "string",
+      "required": false,
+      "description": "Minimum price in CNY, for example 10",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "priceEnd",
+      "type": "string",
+      "required": false,
+      "description": "Maximum price in CNY, for example 100",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "filter",
+      "type": "string",
+      "required": false,
+      "description": "Comma-separated filter conditions. Use the supported filter values documented for this endpoint",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "sort",
+      "type": "string",
+      "required": false,
+      "description": "Sort condition as JSON in the form {field: direction}. Fields: price, rePurchaseRate, or monthSold. Directions: asc or desc",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "keyword",
+      "type": "string",
+      "required": false,
+      "description": "Keyword used to search within the results",
+      "example": "phone case",
+      "constraints": {}
+    },
+    {
+      "name": "productCollectionId",
+      "type": "string",
+      "required": false,
+      "description": "Single product-collection ID. Use a supported collection ID documented for this endpoint",
+      "example": "example-id",
+      "constraints": {}
+    }
+  ],
+  "example": {
+    "page": 1,
+    "imageUrl": "https://m.media-amazon.com/images/I/719mRAn2VrL._AC_SL1500_.jpg",
+    "pageSize": 20
+  },
+  "jsonSchema": null
+}

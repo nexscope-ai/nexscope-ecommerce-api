@@ -1,0 +1,161 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "additionalProperties": true,
+          "properties": {
+            "request_id": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "data": {
+              "additionalProperties": true,
+              "properties": {
+                "items": {
+                  "anyOf": [
+                    {
+                      "nullable": true,
+                      "type": "array",
+                      "items": {
+                        "additionalProperties": true,
+                        "properties": {
+                          "tiktok_video_detail_comment_id": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Comment identity and text: tiktok video detail comment id."
+                          },
+                          "tiktok_video_detail_comment_text": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Comment identity and text: tiktok video detail comment text."
+                          },
+                          "tiktok_video_detail_comment_unique_id": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Comment identity and text: tiktok video detail comment unique id."
+                          },
+                          "tiktok_video_detail_comment_nickname": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Comment identity and text: tiktok video detail comment nickname."
+                          },
+                          "tiktok_video_detail_video_id": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Comment identity and text: tiktok video detail video id."
+                          },
+                          "tiktok_video_detail_comment_create_time": {
+                            "nullable": true,
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Provider comment timestamp or count; preserve original units: tiktok video detail comment create time.",
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "tiktok_video_detail_comment_like_count": {
+                            "nullable": true,
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Provider comment timestamp or count; preserve original units: tiktok video detail comment like count.",
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "tiktok_video_detail_comment_reply_count": {
+                            "nullable": true,
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Provider comment timestamp or count; preserve original units: tiktok video detail comment reply count.",
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "tiktok_video_detail_comment_user_avatar": {
+                            "nullable": true,
+                            "type": "object",
+                            "description": "Avatar object with thumb_url and url: tiktok video detail comment user avatar."
+                          }
+                        },
+                        "type": "object"
+                      }
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "total_count": {
+                  "anyOf": [
+                    {
+                      "type": [
+                        "integer",
+                        "string"
+                      ],
+                      "nullable": true,
+                      "pattern": "^-?[0-9]+$"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              },
+              "type": "object"
+            }
+          },
+          "type": "object",
+          "required": []
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

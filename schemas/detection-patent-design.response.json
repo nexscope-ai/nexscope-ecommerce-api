@@ -1,0 +1,252 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "total": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total number of patent records returned",
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "data": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Patent list (see patent objects below for details)",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "applicationNumber": {
+                        "type": "string",
+                        "description": "Patent application number"
+                      },
+                      "publicationNumber": {
+                        "type": "string",
+                        "description": "Patent publication number"
+                      },
+                      "patentProd": {
+                        "type": "string",
+                        "description": "Patent title (English)"
+                      },
+                      "patentProdCn": {
+                        "type": "string",
+                        "description": "Patent title (Chinese)"
+                      },
+                      "similarity": {
+                        "type": "string",
+                        "description": "Similarity between patent and product pictures (0-1)"
+                      },
+                      "patentImageUrl": {
+                        "type": "string",
+                        "description": "The URL of the patent drawing that is most similar to the product image"
+                      },
+                      "images": {
+                        "type": "array",
+                        "description": "Patent picture list",
+                        "items": {}
+                      },
+                      "abstracts": {
+                        "type": "string",
+                        "description": "Patent abstract"
+                      },
+                      "specification": {
+                        "type": "string",
+                        "description": "patent specification"
+                      },
+                      "inventors": {
+                        "type": "array",
+                        "description": "List of inventors",
+                        "items": {}
+                      },
+                      "applicants": {
+                        "type": "array",
+                        "description": "Applicant list",
+                        "items": {}
+                      },
+                      "applicantAddresses": {
+                        "type": "array",
+                        "description": "Applicant address",
+                        "items": {}
+                      },
+                      "troCase": {
+                        "type": "boolean",
+                        "description": "Do you have a history of TRO rights protection?"
+                      },
+                      "troHolder": {
+                        "type": "boolean",
+                        "description": "Is it the patent of the TRO right holder?"
+                      },
+                      "radarResult": {
+                        "type": "object",
+                        "description": "AI radar analysis results",
+                        "properties": {
+                          "same": {
+                            "type": "boolean",
+                            "description": "Is it suspected of infringement?"
+                          },
+                          "exp": {
+                            "type": "string",
+                            "description": "Expected Description (Radar Determination Instructions)"
+                          }
+                        }
+                      },
+                      "patentLoc": {
+                        "type": "string",
+                        "description": "LOC classification of the patent, multiple separated by commas"
+                      },
+                      "locOneInfo": {
+                        "type": "string",
+                        "description": "LOC Level 1 Details"
+                      },
+                      "locTwoInfo": {
+                        "type": "string",
+                        "description": "LOC Level 2 Details"
+                      },
+                      "patentValidity": {
+                        "type": "string",
+                        "description": "patent validity"
+                      },
+                      "applicationDate": {
+                        "type": "string",
+                        "description": "Patent application date"
+                      },
+                      "publicationDate": {
+                        "type": "string",
+                        "description": "Patent disclosure date"
+                      },
+                      "grantDate": {
+                        "type": "string",
+                        "description": "Patent grant date"
+                      },
+                      "estimatedDueDate": {
+                        "type": "string",
+                        "description": "Estimated maturity date"
+                      },
+                      "registrationOfficeCode": {
+                        "type": "string",
+                        "description": "Patent Registration and Reception Office"
+                      },
+                      "patentFamily": {
+                        "type": "array",
+                        "description": "List of patent families",
+                        "items": {}
+                      },
+                      "globalPatentId": {
+                        "type": "string",
+                        "description": "Global Patent ID"
+                      },
+                      "globalImageId": {
+                        "type": "string",
+                        "description": "ID of the patent image"
+                      },
+                      "isSketchText": {
+                        "type": "string",
+                        "description": "Is it a line drawing?"
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "columns": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Rendered column definitions",
+                  "items": {}
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costToken": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Consume token",
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Rendering style"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "additionalProperties": true,
+          "required": []
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

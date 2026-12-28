@@ -1,0 +1,12 @@
+{
+  "slug": "ebay-search-v2",
+  "name": "Ebay Search API",
+  "platform": "ebay",
+  "category": "data-ebay-product-selection",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/ebay/searchV3",
+  "payload": "payloads/ebay-search-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/ebay-search-v2?co-from=github-ecommerce-api"
+}

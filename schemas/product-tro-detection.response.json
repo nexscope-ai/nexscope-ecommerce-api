@@ -1,0 +1,457 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "checkId": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider check identifier.",
+                  "example": "check-id"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "status": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Detection status.",
+                  "example": "success"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "total": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Number of high-risk findings in results[].",
+                  "example": 2,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider render style.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "results": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "High-risk potential infringement findings.",
+                  "example": [],
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "riskLevel": {
+                        "anyOf": [
+                          {
+                            "type": "string",
+                            "description": "Risk grade when scored.",
+                            "example": null
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      },
+                      "columns": {
+                        "anyOf": [
+                          {
+                            "type": "array",
+                            "description": "Provider render columns, which may differ in length from finding lists.",
+                            "example": null
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      },
+                      "ipType": {
+                        "type": "string",
+                        "description": "IP type: Trademark, Copyright, or Patent.",
+                        "example": null
+                      },
+                      "text": {
+                        "type": "string",
+                        "description": "IP text, such as a trademark or patent title.",
+                        "example": null
+                      },
+                      "ipOwner": {
+                        "type": "string",
+                        "description": "IP owner.",
+                        "example": null
+                      },
+                      "regNo": {
+                        "type": "string",
+                        "description": "Registration number, possibly a JSON-encoded array.",
+                        "example": null
+                      },
+                      "riskScore": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Risk score from 0 to 10 when scored.",
+                        "example": null,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "riskDescription": {
+                        "type": "string",
+                        "description": "Risk explanation when scored.",
+                        "example": null
+                      },
+                      "ipAssetUrls": {
+                        "type": "array",
+                        "description": "IP evidence image URLs.",
+                        "example": null
+                      },
+                      "plaintiffId": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "TRO plaintiff ID when available.",
+                        "example": null,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "plaintiffName": {
+                        "type": "string",
+                        "description": "TRO plaintiff name when available.",
+                        "example": null
+                      },
+                      "numberOfCases": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Plaintiff case count when available.",
+                        "example": null,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "lastCaseDocket": {
+                        "type": "string",
+                        "description": "Latest case docket when available.",
+                        "example": null
+                      },
+                      "lastCaseDateFiled": {
+                        "type": "string",
+                        "description": "Latest case filing date when available.",
+                        "example": null
+                      },
+                      "report": {
+                        "type": "string",
+                        "description": "AI legal assessment report in the requested language.",
+                        "example": null
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "nonResults": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Other IP findings, including possible TRO plaintiff details.",
+                  "example": [],
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "ipType": {
+                        "type": "string",
+                        "description": "IP type: Trademark, Copyright, or Patent.",
+                        "example": null
+                      },
+                      "text": {
+                        "type": "string",
+                        "description": "IP text, such as a trademark or patent title.",
+                        "example": null
+                      },
+                      "ipOwner": {
+                        "type": "string",
+                        "description": "IP owner.",
+                        "example": null
+                      },
+                      "regNo": {
+                        "type": "string",
+                        "description": "Registration number, possibly a JSON-encoded array.",
+                        "example": null
+                      },
+                      "riskLevel": {
+                        "type": "string",
+                        "description": "Risk grade when scored.",
+                        "example": null
+                      },
+                      "riskScore": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Risk score from 0 to 10 when scored.",
+                        "example": null,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "riskDescription": {
+                        "type": "string",
+                        "description": "Risk explanation when scored.",
+                        "example": null
+                      },
+                      "ipAssetUrls": {
+                        "type": "array",
+                        "description": "IP evidence image URLs.",
+                        "example": null
+                      },
+                      "plaintiffId": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "TRO plaintiff ID when available.",
+                        "example": null,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "plaintiffName": {
+                        "type": "string",
+                        "description": "TRO plaintiff name when available.",
+                        "example": null
+                      },
+                      "numberOfCases": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Plaintiff case count when available.",
+                        "example": null,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "lastCaseDocket": {
+                        "type": "string",
+                        "description": "Latest case docket when available.",
+                        "example": null
+                      },
+                      "lastCaseDateFiled": {
+                        "type": "string",
+                        "description": "Latest case filing date when available.",
+                        "example": null
+                      },
+                      "report": {
+                        "type": "string",
+                        "description": "AI legal assessment report in the requested language.",
+                        "example": null
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costToken": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Provider-reported token cost.",
+                  "example": 225000,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "title": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific response title.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sourceType": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific source platform type.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costTime": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Execution time reported by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "page": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageSize": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Page size returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageItemCount": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Item count on the current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "totalPage": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total page count returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "dataSnapshotMonth": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Data snapshot month returned by the upstream provider.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [],
+          "additionalProperties": true
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

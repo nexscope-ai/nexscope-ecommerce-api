@@ -1,0 +1,12 @@
+{
+  "slug": "patent-image-search",
+  "name": "Nexscope Patent Image Search API",
+  "platform": "cross-platform",
+  "category": "data-zy-patent",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/patent/imageSearch",
+  "payload": "payloads/patent-image-search.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/patent-image-search?co-from=github-ecommerce-api"
+}

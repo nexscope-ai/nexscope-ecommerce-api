@@ -1,0 +1,12 @@
+{
+  "slug": "ozon-keyword-mining-v2",
+  "name": "Ozon Keyword Mining API",
+  "platform": "ozon",
+  "category": "data-sr-ozon",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/ozon/keywordMiningV2",
+  "payload": "payloads/ozon-keyword-mining-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/ozon-keyword-mining-v2?co-from=github-ecommerce-api"
+}

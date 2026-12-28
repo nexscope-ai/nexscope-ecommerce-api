@@ -1,0 +1,279 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "additionalProperties": true,
+          "properties": {
+            "request_id": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "data": {
+              "additionalProperties": true,
+              "properties": {
+                "items": {
+                  "anyOf": [
+                    {
+                      "nullable": true,
+                      "type": "array",
+                      "items": {
+                        "additionalProperties": true,
+                        "properties": {
+                          "id": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Video detail identity: id."
+                          },
+                          "unique_id": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Video detail identity: unique id."
+                          },
+                          "nickname": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Video detail identity: nickname."
+                          },
+                          "share_url": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Video detail identity: share url."
+                          },
+                          "video_cover": {
+                            "nullable": true,
+                            "type": "object",
+                            "description": "Provider image object: video cover."
+                          },
+                          "user_avatar": {
+                            "nullable": true,
+                            "type": "object",
+                            "description": "Provider image object: user avatar."
+                          },
+                          "video_duration": {
+                            "nullable": true,
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Provider duration or author count; preserve original units: video duration.",
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "follower_count": {
+                            "nullable": true,
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Provider duration or author count; preserve original units: follower count.",
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "video_count": {
+                            "nullable": true,
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Provider duration or author count; preserve original units: video count.",
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "video_avg_play_count": {
+                            "nullable": true,
+                            "type": [
+                              "number",
+                              "string"
+                            ],
+                            "description": "Author historical average metric: video avg play count.",
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "video_avg_like_count": {
+                            "nullable": true,
+                            "type": [
+                              "number",
+                              "string"
+                            ],
+                            "description": "Author historical average metric: video avg like count.",
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "author_avg_engagement_rate": {
+                            "nullable": true,
+                            "type": [
+                              "number",
+                              "string"
+                            ],
+                            "description": "Author historical average metric: author avg engagement rate.",
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "had_product": {
+                            "nullable": true,
+                            "type": "boolean",
+                            "description": "Provider content flag: had product."
+                          },
+                          "has_comment": {
+                            "nullable": true,
+                            "type": "boolean",
+                            "description": "Provider content flag: has comment."
+                          }
+                        },
+                        "type": "object"
+                      }
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "core": {
+                  "properties": {
+                    "items": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "items": {
+                            "additionalProperties": true,
+                            "properties": {
+                              "core_country_code": {
+                                "type": "string",
+                                "nullable": true,
+                                "description": "Country of the returned video: core country code."
+                              },
+                              "core_video_play_count": {
+                                "type": [
+                                  "integer",
+                                  "string"
+                                ],
+                                "nullable": true,
+                                "description": "Core video engagement count: core video play count.",
+                                "pattern": "^-?[0-9]+$"
+                              },
+                              "core_video_like_count": {
+                                "type": [
+                                  "integer",
+                                  "string"
+                                ],
+                                "nullable": true,
+                                "description": "Core video engagement count: core video like count.",
+                                "pattern": "^-?[0-9]+$"
+                              },
+                              "core_video_comment_count": {
+                                "type": [
+                                  "integer",
+                                  "string"
+                                ],
+                                "nullable": true,
+                                "description": "Core video engagement count: core video comment count.",
+                                "pattern": "^-?[0-9]+$"
+                              },
+                              "core_video_share_count": {
+                                "type": [
+                                  "integer",
+                                  "string"
+                                ],
+                                "nullable": true,
+                                "description": "Core video engagement count: core video share count.",
+                                "pattern": "^-?[0-9]+$"
+                              },
+                              "core_video_collect_count": {
+                                "type": [
+                                  "integer",
+                                  "string"
+                                ],
+                                "nullable": true,
+                                "description": "Core video engagement count: core video collect count.",
+                                "pattern": "^-?[0-9]+$"
+                              },
+                              "core_video_engagement_rate": {
+                                "type": [
+                                  "number",
+                                  "string"
+                                ],
+                                "nullable": true,
+                                "description": "Core video decimal ratio: core video engagement rate.",
+                                "pattern": "^-?[0-9]+$"
+                              },
+                              "core_video_like_play_ratio": {
+                                "type": [
+                                  "number",
+                                  "string"
+                                ],
+                                "nullable": true,
+                                "description": "Core video decimal ratio: core video like play ratio.",
+                                "pattern": "^-?[0-9]+$"
+                              },
+                              "core_video_30d_gpm": {
+                                "type": "object",
+                                "nullable": true,
+                                "description": "Thirty-day GPM with original unit and value: core video 30d gpm."
+                              }
+                            },
+                            "type": "object"
+                          }
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    }
+                  },
+                  "additionalProperties": true,
+                  "nullable": true,
+                  "type": "object"
+                }
+              },
+              "type": "object"
+            }
+          },
+          "type": "object",
+          "required": []
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

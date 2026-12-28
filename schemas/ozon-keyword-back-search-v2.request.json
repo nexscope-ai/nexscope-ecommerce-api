@@ -1,0 +1,293 @@
+{
+  "type": "object",
+  "description": "Request parameters documented by ecommerce.ozon-keyword-back-search.",
+  "fields": [
+    {
+      "name": "skuIds",
+      "type": "array",
+      "required": true,
+      "description": "Array of integer SKUs to back-search, max 20",
+      "example": [
+        175924376
+      ],
+      "constraints": {}
+    },
+    {
+      "name": "hasVariant",
+      "type": "integer",
+      "required": true,
+      "description": "Whether to exclude variants: 0 do not exclude variants, 1 exclude variants",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "page",
+      "type": "object",
+      "required": true,
+      "description": "Pagination & sorting: {page, pageSize, orders[]}",
+      "example": {
+        "page": 1,
+        "pageSize": 20
+      },
+      "constraints": {}
+    },
+    {
+      "name": "page.page",
+      "type": "integer",
+      "required": false,
+      "description": "Page number, starting from 1, default 1",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "page.pageSize",
+      "type": "integer",
+      "required": false,
+      "description": "Items per page, default 20",
+      "example": 20,
+      "constraints": {}
+    },
+    {
+      "name": "page.orders",
+      "type": "array",
+      "required": false,
+      "description": "Sort rules, elements {field, direction}; direction takes DESC (descending) / ASC (ascending)",
+      "example": [],
+      "constraints": {}
+    },
+    {
+      "name": "matchType",
+      "type": "integer",
+      "required": false,
+      "description": "Keyword match mode: 0 exact, 1 fuzzy",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "type",
+      "type": "array",
+      "required": false,
+      "description": "Array of strings: \"0\" organic search terms, \"1\" ad search terms; no filtering if omitted",
+      "example": [
+        "0"
+      ],
+      "constraints": {}
+    },
+    {
+      "name": "historyDate",
+      "type": "string",
+      "required": false,
+      "description": "Historical month yyyy-MM (e.g., 2026-02); omitted for current period",
+      "example": "2026-02",
+      "constraints": {}
+    },
+    {
+      "name": "includeKeywords",
+      "type": "array",
+      "required": false,
+      "description": "Include keyword array (max 1000), only returns search terms containing the specified words",
+      "example": [],
+      "constraints": {}
+    },
+    {
+      "name": "excludeKeywords",
+      "type": "array",
+      "required": false,
+      "description": "Exclude keyword array (max 1000), removes irrelevant terms",
+      "example": [],
+      "constraints": {}
+    },
+    {
+      "name": "searchVolume",
+      "type": "object",
+      "required": false,
+      "description": "Monthly search volume range {min,max}; either bound may be omitted",
+      "example": {
+        "min": 1000
+      },
+      "constraints": {}
+    },
+    {
+      "name": "searchChange30",
+      "type": "object",
+      "required": false,
+      "description": "30-day search change range {min,max}; either bound may be omitted",
+      "example": {
+        "min": 0
+      },
+      "constraints": {}
+    },
+    {
+      "name": "wordCount",
+      "type": "object",
+      "required": false,
+      "description": "Keyword word count range {min,max}; either bound may be omitted",
+      "example": {
+        "min": 2
+      },
+      "constraints": {}
+    },
+    {
+      "name": "productViews",
+      "type": "object",
+      "required": false,
+      "description": "Product views range {min,max}; either bound may be omitted",
+      "example": {
+        "min": 100
+      },
+      "constraints": {}
+    },
+    {
+      "name": "products",
+      "type": "object",
+      "required": false,
+      "description": "Product count range {min,max}; either bound may be omitted",
+      "example": {
+        "min": 10
+      },
+      "constraints": {}
+    },
+    {
+      "name": "sellers",
+      "type": "object",
+      "required": false,
+      "description": "Seller count range {min,max}; either bound may be omitted",
+      "example": {
+        "min": 10
+      },
+      "constraints": {}
+    },
+    {
+      "name": "marketSpace",
+      "type": "object",
+      "required": false,
+      "description": "Market space range {min,max}; either bound may be omitted",
+      "example": {
+        "min": 100
+      },
+      "constraints": {}
+    },
+    {
+      "name": "conversionSharing",
+      "type": "object",
+      "required": false,
+      "description": "Conversion concentration range {min,max}; either bound may be omitted",
+      "example": {
+        "min": 0
+      },
+      "constraints": {}
+    },
+    {
+      "name": "uniqQueriesWCa",
+      "type": "object",
+      "required": false,
+      "description": "Add-to-cart count range {min,max}; either bound may be omitted",
+      "example": {
+        "min": 10
+      },
+      "constraints": {}
+    },
+    {
+      "name": "ca",
+      "type": "object",
+      "required": false,
+      "description": "Add-to-cart conversion rate range {min,max}; either bound may be omitted",
+      "example": {
+        "min": 0
+      },
+      "constraints": {}
+    },
+    {
+      "name": "conversion",
+      "type": "object",
+      "required": false,
+      "description": "Conversion rate range {min,max}; either bound may be omitted",
+      "example": {
+        "min": 0
+      },
+      "constraints": {}
+    },
+    {
+      "name": "titleDensity",
+      "type": "object",
+      "required": false,
+      "description": "Title density range {min,max}; either bound may be omitted",
+      "example": {
+        "min": 0
+      },
+      "constraints": {}
+    },
+    {
+      "name": "adRivalCount",
+      "type": "object",
+      "required": false,
+      "description": "Ad competitor count range {min,max}; either bound may be omitted",
+      "example": {
+        "min": 0
+      },
+      "constraints": {}
+    },
+    {
+      "name": "adRank",
+      "type": "object",
+      "required": false,
+      "description": "Ad ranking range {min,max}; either bound may be omitted",
+      "example": {
+        "min": 1
+      },
+      "constraints": {}
+    },
+    {
+      "name": "naturalRank",
+      "type": "object",
+      "required": false,
+      "description": "Organic ranking range {min,max}; either bound may be omitted",
+      "example": {
+        "min": 1
+      },
+      "constraints": {}
+    },
+    {
+      "name": "exposure",
+      "type": "object",
+      "required": false,
+      "description": "Exposure range {min,max}; either bound may be omitted",
+      "example": {
+        "min": 0
+      },
+      "constraints": {}
+    },
+    {
+      "name": "uId",
+      "type": "string",
+      "required": false,
+      "description": "User ID",
+      "example": "example-id",
+      "constraints": {}
+    },
+    {
+      "name": "memberId",
+      "type": "string",
+      "required": false,
+      "description": "Member ID (a unique member identifier; data is attributed to memberId)",
+      "example": "example-id",
+      "constraints": {}
+    }
+  ],
+  "example": {
+    "type": [
+      "0"
+    ],
+    "historyDate": "2026-02",
+    "skuIds": [
+      175924376
+    ],
+    "page": {
+      "page": 1,
+      "pageSize": 20
+    },
+    "hasVariant": 1,
+    "matchType": 1
+  },
+  "jsonSchema": null
+}

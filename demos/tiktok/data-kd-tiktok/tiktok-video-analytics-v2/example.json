@@ -1,0 +1,12 @@
+{
+  "slug": "tiktok-video-analytics-v2",
+  "name": "Tiktok Video Analytics API",
+  "platform": "tiktok",
+  "category": "data-kd-tiktok",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/tiktok/videoAnalyticsV2",
+  "payload": "payloads/tiktok-video-analytics-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/tiktok-video-analytics-v2?co-from=github-ecommerce-api"
+}

@@ -1,5 +1,13 @@
 {
-  "taskId": "6b3f1c61-1b7d-4a59-8a7d-3b23e4b0c9e2",
-  "status": "PENDING",
-  "message": "The task has been created. Use taskId to query the result."
+  "data": {
+    "taskId": "example-task",
+    "status": "PENDING",
+    "result": null
+  },
+  "code": 0,
+  "msg": null,
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
 }

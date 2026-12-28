@@ -1,0 +1,35 @@
+{
+  "data": {
+    "total": 1,
+    "products": [
+      {
+        "productId": "example-id",
+        "usItemId": "example-id",
+        "price": 1,
+        "wasPrice": 1,
+        "minPrice": 1,
+        "rating": 1,
+        "reviews": 1,
+        "sellerId": "example-id",
+        "imageUrl": "https://example.com/image.jpg",
+        "productPageUrl": "https://example.com/image.jpg",
+        "sponsored": false,
+        "outOfStock": false,
+        "freeShipping": false,
+        "twoDayShipping": false,
+        "freeShippingWithWalmartPlus": false,
+        "shippingPrice": 1,
+        "multipleOptionsAvailable": false,
+        "variantSwatches": []
+      }
+    ],
+    "columns": [],
+    "costToken": 1
+  },
+  "code": 0,
+  "msg": null,
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "patent-claims-v2",
+  "name": "Patent Claims API",
+  "platform": "cross-platform",
+  "category": "data-zy-patent",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/patent/claimsV2",
+  "payload": "payloads/patent-claims-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/patent-claims-v2?co-from=github-ecommerce-api"
+}

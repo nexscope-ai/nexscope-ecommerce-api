@@ -1,0 +1,12 @@
+{
+  "slug": "amazon-keyword-overview-v2",
+  "name": "Amazon Keyword Overview API",
+  "platform": "amazon",
+  "category": "data-sf-search-intelligence",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/amazon/keywordOverviewV2",
+  "payload": "payloads/amazon-keyword-overview-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/amazon-keyword-overview-v2?co-from=github-ecommerce-api"
+}

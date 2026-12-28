@@ -4,7 +4,7 @@
   "platform": "amazon",
   "category": "data-amazon-ads",
   "mode": "rest",
-  "endpoint": "https://api.nexscope.ai/api/skill-api/v1/skills/amazon-ads-api-access/run",
+  "endpoint": "https://api.nexscope.ai/amazon/adsApiAccess",
   "payload": "payloads/amazon-ads-api-access.json",
   "mcpToolName": null,
   "source": "repository catalog",

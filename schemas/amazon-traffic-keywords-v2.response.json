@@ -1,0 +1,791 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "total": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total count",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "marketplace": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Marketplace code",
+                  "example": "US"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "asin": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Queried ASIN",
+                  "example": "B072MQ5BRX"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "data": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Traffic keyword list (corresponds to third-party data.items)",
+                  "example": [],
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "keyword": {
+                        "type": "string",
+                        "description": "Keyword",
+                        "example": "phone case"
+                      },
+                      "keywordCn": {
+                        "type": "string",
+                        "description": "Keyword Chinese translation",
+                        "example": "phone case"
+                      },
+                      "trafficKeywordType": {
+                        "type": "string",
+                        "description": "Traffic share type",
+                        "example": "phone case"
+                      },
+                      "conversionKeywordType": {
+                        "type": "string",
+                        "description": "Traffic conversion type",
+                        "example": "phone case"
+                      },
+                      "badges": {
+                        "type": "array",
+                        "description": "Impression position (traffic keyword type)",
+                        "example": []
+                      },
+                      "rankPosition": {
+                        "type": "object",
+                        "description": "Organic ranking position info, see [Ranking Object](#ranking-object-rankposition--adposition)",
+                        "example": {},
+                        "properties": {
+                          "updatedTime": {
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Ranking time",
+                            "example": 1,
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "pageSize": {
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Items per page",
+                            "example": 1,
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "index": {
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Position on current page",
+                            "example": 1,
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "page": {
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Page number",
+                            "example": 1,
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "position": {
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Position in total results",
+                            "example": 1,
+                            "pattern": "^-?[0-9]+$"
+                          }
+                        }
+                      },
+                      "adPosition": {
+                        "type": "object",
+                        "description": "Ad ranking position info, same structure as [Ranking Object](#ranking-object-rankposition--adposition)",
+                        "example": {},
+                        "properties": {
+                          "updatedTime": {
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Ranking time",
+                            "example": 1,
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "pageSize": {
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Items per page",
+                            "example": 1,
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "index": {
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Position on current page",
+                            "example": 1,
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "page": {
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Page number",
+                            "example": 1,
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "position": {
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Position in total results",
+                            "example": 1,
+                            "pattern": "^-?[0-9]+$"
+                          }
+                        }
+                      },
+                      "searches": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Monthly search volume",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "searchesRank": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Weekly search volume ranking",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "searchesRankTimeFrom": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Weekly search volume ranking time range start",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "searchesRankTimeTo": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Weekly search volume ranking time range end",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "purchases": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Monthly purchase volume",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "purchaseRate": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Purchase rate",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "products": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Product count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "supplyDemandRatio": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Supply-demand ratio",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "trafficPercentage": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Traffic share",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "naturalRatio": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Traffic distribution - organic share",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "adRatio": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Traffic distribution - ad share",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "calculatedWeeklySearches": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Estimated weekly impressions",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "impressions": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Impressions",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "clicks": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Clicks",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "bid": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "PPC bid",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "bidMin": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "PPC bid lower limit",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "bidMax": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "PPC bid upper limit",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "latest1daysAds": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Ad competitors in the last 1 day",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "latest7daysAds": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Ad competitors in the last 7 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "latest30daysAds": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Ad competitors in the last 30 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "sprt": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "SP-related ratio",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "monopolyClickRate": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Monopoly click rate",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "top3ClickingRate": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Top 3 click rate",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "top3ConversionRate": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Top 3 conversion rate",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "titleDensity": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Title density",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "stats": {
+                        "type": "array",
+                        "description": "High-frequency words, elements see table below",
+                        "example": [],
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "keywords": {
+                              "type": "string",
+                              "description": "Word",
+                              "example": "phone case"
+                            },
+                            "total": {
+                              "type": [
+                                "integer",
+                                "string"
+                              ],
+                              "description": "Total count",
+                              "example": 1,
+                              "pattern": "^-?[0-9]+$"
+                            },
+                            "rankPosition": {
+                              "type": "object",
+                              "description": "Organic ranking position",
+                              "example": {},
+                              "properties": {
+                                "updatedTime": {
+                                  "type": [
+                                    "integer",
+                                    "string"
+                                  ],
+                                  "description": "Ranking time",
+                                  "example": 1,
+                                  "pattern": "^-?[0-9]+$"
+                                },
+                                "pageSize": {
+                                  "type": [
+                                    "integer",
+                                    "string"
+                                  ],
+                                  "description": "Items per page",
+                                  "example": 1,
+                                  "pattern": "^-?[0-9]+$"
+                                },
+                                "index": {
+                                  "type": [
+                                    "integer",
+                                    "string"
+                                  ],
+                                  "description": "Position on current page",
+                                  "example": 1,
+                                  "pattern": "^-?[0-9]+$"
+                                },
+                                "page": {
+                                  "type": [
+                                    "integer",
+                                    "string"
+                                  ],
+                                  "description": "Page number",
+                                  "example": 1,
+                                  "pattern": "^-?[0-9]+$"
+                                },
+                                "position": {
+                                  "type": [
+                                    "integer",
+                                    "string"
+                                  ],
+                                  "description": "Position in total results",
+                                  "example": 1,
+                                  "pattern": "^-?[0-9]+$"
+                                }
+                              }
+                            },
+                            "adPosition": {
+                              "type": "object",
+                              "description": "Ad ranking position",
+                              "example": {},
+                              "properties": {
+                                "updatedTime": {
+                                  "type": [
+                                    "integer",
+                                    "string"
+                                  ],
+                                  "description": "Ranking time",
+                                  "example": 1,
+                                  "pattern": "^-?[0-9]+$"
+                                },
+                                "pageSize": {
+                                  "type": [
+                                    "integer",
+                                    "string"
+                                  ],
+                                  "description": "Items per page",
+                                  "example": 1,
+                                  "pattern": "^-?[0-9]+$"
+                                },
+                                "index": {
+                                  "type": [
+                                    "integer",
+                                    "string"
+                                  ],
+                                  "description": "Position on current page",
+                                  "example": 1,
+                                  "pattern": "^-?[0-9]+$"
+                                },
+                                "page": {
+                                  "type": [
+                                    "integer",
+                                    "string"
+                                  ],
+                                  "description": "Page number",
+                                  "example": 1,
+                                  "pattern": "^-?[0-9]+$"
+                                },
+                                "position": {
+                                  "type": [
+                                    "integer",
+                                    "string"
+                                  ],
+                                  "description": "Position in total results",
+                                  "example": 1,
+                                  "pattern": "^-?[0-9]+$"
+                                }
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "updatedTime": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Update time",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "summaryList": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "High-frequency keyword summary list",
+                  "example": [],
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "total": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Total count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "keywords": {
+                        "type": "string",
+                        "description": "Keywords",
+                        "example": "phone case"
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "columns": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Column definitions",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costToken": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Token consumption",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Render style",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "title": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific response title.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sourceType": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific source platform type.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costTime": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Execution time reported by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "page": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageSize": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Page size returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageItemCount": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Item count on the current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "totalPage": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total page count returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "dataSnapshotMonth": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Data snapshot month returned by the upstream provider.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [],
+          "additionalProperties": true
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

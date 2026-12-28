@@ -1,0 +1,12 @@
+{
+  "slug": "temu-category-list",
+  "name": "Nexscope Temu Category List API",
+  "platform": "temu",
+  "category": "data-gb-temu",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/temu/categoryListV2",
+  "payload": "payloads/temu-category-list.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/temu-category-list?co-from=github-ecommerce-api"
+}

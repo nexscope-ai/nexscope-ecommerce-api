@@ -1,0 +1,12 @@
+{
+  "slug": "patent-cited-by-v2",
+  "name": "Patent Cited By API",
+  "platform": "cross-platform",
+  "category": "data-zy-patent",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/patent/citedByV2",
+  "payload": "payloads/patent-cited-by-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/patent-cited-by-v2?co-from=github-ecommerce-api"
+}

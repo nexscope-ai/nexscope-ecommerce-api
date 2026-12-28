@@ -1,0 +1,42 @@
+{
+  "data": {
+    "data": [
+      {
+        "keyword": "phone case",
+        "nicheRevenue360dMinUsdAtLeast": 1,
+        "nicheRevenue360dMaxUsdAtLeast": 1,
+        "nichePeakSearchVolumeAtLeast": 1,
+        "nichePeakMonth": 1,
+        "nicheSearchVolumeYoyChangePctAtLeast": 1,
+        "nicheBrandCount": 1,
+        "nicheBrandCountYoyChangePctAtLeast": 1,
+        "nicheTop5ProductClickSharePctAtLeast": 1,
+        "featureTop5BrandSharePctAtLeast": 1,
+        "featureTopBrands": [],
+        "priceMinUsd": 1,
+        "priceMaxUsd": 1,
+        "priceSweetSpotMinUsd": 1,
+        "priceSweetSpotMaxUsd": 1,
+        "priceEntryClickSharePctAtLeast": 1,
+        "priceMidClickSharePctAtLeast": 1,
+        "priceHighClickSharePctAtLeast": 1,
+        "demoPrimaryAgeMin": 1,
+        "demoPrimaryAgeMax": 1,
+        "demoLifeStageTags": [],
+        "featureNewAvgReviewCountAtLeast": 1,
+        "featureEstablishedAvgReviewCountAtLeast": 1,
+        "featureEmergingTrendTags": [],
+        "featureUncommonFeatureTags": [],
+        "reviewPositiveTop1PctAtLeast": 1,
+        "reviewNegativeTop1PctAtLeast": 1,
+        "reviewStrategicInsightTags": []
+      }
+    ]
+  },
+  "code": 0,
+  "msg": null,
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
+}

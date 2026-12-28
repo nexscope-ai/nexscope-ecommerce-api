@@ -1,0 +1,168 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "additionalProperties": true,
+          "properties": {
+            "request_id": {
+              "anyOf": [
+                {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "data": {
+              "additionalProperties": true,
+              "properties": {
+                "items": {
+                  "anyOf": [
+                    {
+                      "type": [
+                        "array",
+                        "null"
+                      ],
+                      "description": "Provider business records for TikTok Creator Agencies. Known row fields: avg_commission_rate, follower_count, has_email_address, has_phone, has_whats_app, id, partner_icon, partner_id, partner_name, partner_top3_category, partner_top3_category_list, total_30d_video_live_gmv, total_30d_video_live_sold_count, total_related_creator_count, total_related_product_count, total_related_seller_count, video_count. Missing and null fields remain unchanged; monetary values retain their original unit and runtime type.",
+                      "items": {
+                        "additionalProperties": true,
+                        "properties": {
+                          "avg_commission_rate": {
+                            "description": "Source-documented avg_commission_rate; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "follower_count": {
+                            "description": "Source-documented follower_count; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "has_email_address": {
+                            "description": "Source-documented has_email_address; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "has_phone": {
+                            "description": "Source-documented has_phone; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "has_whats_app": {
+                            "description": "Source-documented has_whats_app; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "id": {
+                            "description": "Source-documented id; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "partner_icon": {
+                            "description": "Source-documented partner_icon; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "partner_id": {
+                            "description": "Source-documented partner_id; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "partner_name": {
+                            "description": "Source-documented partner_name; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "partner_top3_category": {
+                            "description": "Source-documented partner_top3_category; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "partner_top3_category_list": {
+                            "description": "Source-documented partner_top3_category_list; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "total_30d_video_live_gmv": {
+                            "description": "Source-documented total_30d_video_live_gmv; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "total_30d_video_live_sold_count": {
+                            "description": "Source-documented total_30d_video_live_sold_count; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "total_related_creator_count": {
+                            "description": "Source-documented total_related_creator_count; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "total_related_product_count": {
+                            "description": "Source-documented total_related_product_count; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "total_related_seller_count": {
+                            "description": "Source-documented total_related_seller_count; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "video_count": {
+                            "description": "Source-documented video_count; may be absent or null. Preserve the provider value and original monetary units."
+                          }
+                        },
+                        "type": [
+                          "object",
+                          "null"
+                        ]
+                      }
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "total_count": {
+                  "anyOf": [
+                    {
+                      "type": [
+                        "integer",
+                        "null",
+                        "string"
+                      ],
+                      "description": "Total matching records.",
+                      "pattern": "^-?[0-9]+$"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              },
+              "type": [
+                "object",
+                "null"
+              ]
+            }
+          },
+          "type": "object",
+          "required": []
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

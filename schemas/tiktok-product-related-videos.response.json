@@ -1,0 +1,180 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "additionalProperties": true,
+          "properties": {
+            "request_id": {
+              "anyOf": [
+                {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "data": {
+              "additionalProperties": true,
+              "properties": {
+                "items": {
+                  "anyOf": [
+                    {
+                      "type": [
+                        "array",
+                        "null"
+                      ],
+                      "description": "Provider business records for TikTok Product Related Videos. Known row fields: video_id. Missing and null fields remain unchanged; monetary values retain their original unit and runtime type.",
+                      "items": {
+                        "additionalProperties": true,
+                        "properties": {
+                          "id": {
+                            "description": "Source-documented id; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "video_id": {
+                            "description": "Source-documented video_id; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "video_desc": {
+                            "description": "Source-documented video_desc; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "share_url": {
+                            "description": "Source-documented share_url; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "video_cover": {
+                            "description": "Source-documented video_cover; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "author_id": {
+                            "description": "Source-documented author_id; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "author_unique_id": {
+                            "description": "Source-documented author_unique_id; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "author_nickname": {
+                            "description": "Source-documented author_nickname; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "user_avatar": {
+                            "description": "Source-documented user_avatar; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "video_launch_time": {
+                            "description": "Source-documented video_launch_time; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "video_duration": {
+                            "description": "Source-documented video_duration; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "video_play_count": {
+                            "description": "Source-documented video_play_count; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "video_like_count": {
+                            "description": "Source-documented video_like_count; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "video_comment_count": {
+                            "description": "Source-documented video_comment_count; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "video_share_count": {
+                            "description": "Source-documented video_share_count; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "video_collect_count": {
+                            "description": "Source-documented video_collect_count; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "video_engagement_rate": {
+                            "description": "Source-documented video_engagement_rate; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "video_30d_gmv": {
+                            "description": "Source-documented video_30d_gmv; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "video_30d_sold_count": {
+                            "description": "Source-documented video_30d_sold_count; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "is_ad": {
+                            "description": "Source-documented is_ad; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "is_aigc_video": {
+                            "description": "Source-documented is_aigc_video; may be absent or null. Preserve the provider value and original monetary units."
+                          }
+                        },
+                        "type": [
+                          "object",
+                          "null"
+                        ]
+                      }
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "total_count": {
+                  "anyOf": [
+                    {
+                      "type": [
+                        "integer",
+                        "null",
+                        "string"
+                      ],
+                      "description": "Total matching records.",
+                      "pattern": "^-?[0-9]+$"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              },
+              "type": [
+                "object",
+                "null"
+              ]
+            }
+          },
+          "type": "object",
+          "required": []
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

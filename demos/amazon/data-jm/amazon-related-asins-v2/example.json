@@ -1,0 +1,12 @@
+{
+  "slug": "amazon-related-asins-v2",
+  "name": "Amazon Related Asins API",
+  "platform": "amazon",
+  "category": "data-jm",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/amazon/relatedAsinsV2",
+  "payload": "payloads/amazon-related-asins-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/amazon-related-asins-v2?co-from=github-ecommerce-api"
+}

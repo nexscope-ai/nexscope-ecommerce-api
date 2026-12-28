@@ -1,0 +1,222 @@
+{
+  "type": "object",
+  "description": "Image search parameters for design and utility model patents.",
+  "fields": [
+    {
+      "name": "url",
+      "type": "string",
+      "required": true,
+      "description": "Image URL (maximum 1,000 characters)",
+      "example": "https://m.media-amazon.com/images/I/719mRAn2VrL._AC_SL1500_.jpg",
+      "constraints": {}
+    },
+    {
+      "name": "patentType",
+      "type": "string",
+      "required": true,
+      "description": "Use D for design patents or U for utility model patents.",
+      "example": "D",
+      "constraints": {
+        "allowedValues": [
+          "D",
+          "U"
+        ]
+      }
+    },
+    {
+      "name": "model",
+      "type": "integer",
+      "required": false,
+      "description": "Required for D: 1 (smart association) or 2 (search this image). For U: 3 (match shape) or 4 (match shape, pattern, and color), default 4.",
+      "example": 1,
+      "constraints": {
+        "allowedValues": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "name": "country",
+      "type": "string",
+      "required": false,
+      "description": "Patent authority codes for countries, organizations, or regions, separated by commas, for example CN,US,JP. Omit to search all patent authorities",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "loc",
+      "type": "string",
+      "required": false,
+      "description": "LOC classifications (Locarno classification numbers). Join multiple classifications with AND, OR, or NOT",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "legalStatus",
+      "type": "string",
+      "required": false,
+      "description": "Comma-separated patent legal-status codes. Values: 1 (published), 2 (substantive examination), 3 (granted), 8 (duplicate-grant avoidance), 11 (withdrawn), 12 (withdrawn-unspecified), 17 (deemed withdrawn), 18 (voluntarily withdrawn), 13 (rejected), 14 (fully revoked), 15 (expired), 16 (annual fee unpaid), 21 (rights restored), 22 (rights terminated), 23 (partially invalid), 24 (application terminated), 30 (abandoned), 19 (deemed abandoned), 20 (voluntarily abandoned), 25 (abandoned-unspecified), 222 (PCT did not enter designated state within designation period), 223 (PCT entered designated state within designation period), 224 (PCT entered designated state after designation period), and 225 (PCT did not enter designated state after designation period)",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "simpleLegalStatus",
+      "type": "string",
+      "required": false,
+      "description": "Comma-separated simplified patent legal-status codes. Values: 0 (inactive), 1 (active), 2 (pending), 220 (PCT designation period expired), 221 (within PCT designation period), and 999 (unconfirmed)",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "assignees",
+      "type": "string",
+      "required": false,
+      "description": "Applicant or patent owner (maximum 1,000 characters)",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "applyStartTime",
+      "type": "string",
+      "required": false,
+      "description": "Patent application start date in yyyyMMdd format",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "applyEndTime",
+      "type": "string",
+      "required": false,
+      "description": "Patent application end date in yyyyMMdd format",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "publicStartTime",
+      "type": "string",
+      "required": false,
+      "description": "Patent publication start date in yyyyMMdd format",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "publicEndTime",
+      "type": "string",
+      "required": false,
+      "description": "Patent publication end date in yyyyMMdd format",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "limit",
+      "type": "integer",
+      "required": false,
+      "description": "Number of patents to return, from 1 to 100. Default: 10",
+      "example": 10,
+      "constraints": {}
+    },
+    {
+      "name": "offset",
+      "type": "integer",
+      "required": false,
+      "description": "Result offset, from 0 to 1,000. Default: 0",
+      "example": 0,
+      "constraints": {}
+    },
+    {
+      "name": "field",
+      "type": "string",
+      "required": false,
+      "description": "Result sort field: SCORE (relevance), APD (application date), PBD (publication date), or ISD (grant date). Default: SCORE",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "order",
+      "type": "string",
+      "required": false,
+      "description": "Available when field is APD, PBD, or ISD: desc (descending) or asc (ascending). Default: desc",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "lang",
+      "type": "string",
+      "required": false,
+      "description": "Preferred title language: original (original patent title), cn (Chinese-translated title), or en (English-translated title). Default: original",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "preFilter",
+      "type": "integer",
+      "required": false,
+      "description": "Whether to enable country/LOC pre-filtering: 1 for enabled and 0 for disabled. Default: 1",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "stemming",
+      "type": "integer",
+      "required": false,
+      "description": "Whether to enable stemming: 1 for enabled and 0 for disabled. Default: 0",
+      "example": 0,
+      "constraints": {}
+    },
+    {
+      "name": "mainField",
+      "type": "string",
+      "required": false,
+      "description": "Primary patent fields, including title, abstract, claims, specification, publication number, application number, applicant, inventor, and IPC/UPC/LOC classifications (maximum 1,000 characters)",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "includeMachineTranslation",
+      "type": "boolean",
+      "required": false,
+      "description": "Include machine-translated data in the search",
+      "example": false,
+      "constraints": {}
+    },
+    {
+      "name": "scoreExpansion",
+      "type": "boolean",
+      "required": false,
+      "description": "Score expansion",
+      "example": false,
+      "constraints": {}
+    },
+    {
+      "name": "isHttps",
+      "type": "integer",
+      "required": false,
+      "description": "Whether to return images over HTTPS: 1 for HTTPS and 0 for HTTP. Default: 0",
+      "example": 0,
+      "constraints": {}
+    },
+    {
+      "name": "returnImgId",
+      "type": "boolean",
+      "required": false,
+      "description": "Whether to return img_id. Default: false",
+      "example": false,
+      "constraints": {}
+    }
+  ],
+  "example": {
+    "offset": 0,
+    "stemming": 0,
+    "limit": 10,
+    "isHttps": 0,
+    "preFilter": 1,
+    "model": 1,
+    "patentType": "D",
+    "url": "https://m.media-amazon.com/images/I/719mRAn2VrL._AC_SL1500_.jpg",
+    "country": "US"
+  },
+  "jsonSchema": null
+}

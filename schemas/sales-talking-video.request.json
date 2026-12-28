@@ -14,29 +14,30 @@
       "name": "imageList",
       "type": "array",
       "required": true,
-      "description": "Public product image URLs. Provide up to 30 images for Seedance 2.5 or up to 9 images for the other supported models.",
+      "description": "Public product image URLs. Provide up to 50 images for HappyWan, up to 30 images for Seedance 2.5, or up to 9 images for the other supported models.",
       "example": [
         "https://example.com/product.jpg"
       ],
       "constraints": {
+        "maxItems": 50,
         "maxItemsBy": {
           "videoType": {
-            "seedance-2-0": 9,
+            "seedance-2-5": 30,
             "seedance-2-0-mini": 9,
             "seedance-2-0-fast": 9,
             "happyhorse-v2": 9,
-            "seedance-2-5": 30
+            "happywan": 50,
+            "seedance-2-0": 9
           }
         },
-        "minItems": 1,
-        "maxItems": 30
+        "minItems": 1
       }
     },
     {
       "name": "videoType",
       "type": "string",
       "required": true,
-      "description": "Video model. Supported values: seedance-2-0, seedance-2-0-fast, seedance-2-0-mini, seedance-2-5, or happyhorse-v2.",
+      "description": "Video model. Supported values: seedance-2-0, seedance-2-0-fast, seedance-2-0-mini, seedance-2-5, happyhorse-v2, or happywan.",
       "example": "seedance-2-0-fast",
       "constraints": {
         "allowedValues": [
@@ -44,7 +45,8 @@
           "seedance-2-0-fast",
           "seedance-2-0-mini",
           "seedance-2-5",
-          "happyhorse-v2"
+          "happyhorse-v2",
+          "happywan"
         ]
       }
     },
@@ -52,15 +54,27 @@
       "name": "videoTime",
       "type": "integer",
       "required": false,
-      "description": "Target duration in seconds. Seedance 2.0, Fast, Mini, and HappyHorse V2 support 5, 10, or 15; Seedance 2.5 also supports 30.",
+      "description": "Target duration in seconds. Seedance 2.0, Fast, Mini, and HappyHorse V2 support 5, 10, or 15; Seedance 2.5 also supports 30; HappyWan supports 5, 10, 15, 20, 25, 30, 35, 40, or 45.",
       "example": 10,
       "constraints": {
+        "allowedValues": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35,
+          40,
+          45
+        ],
         "allowedValuesBy": {
           "videoType": {
-            "seedance-2-0": [
+            "seedance-2-5": [
               5,
               10,
-              15
+              15,
+              30
             ],
             "seedance-2-0-mini": [
               5,
@@ -77,20 +91,24 @@
               10,
               15
             ],
-            "seedance-2-5": [
+            "happywan": [
               5,
               10,
               15,
-              30
+              20,
+              25,
+              30,
+              35,
+              40,
+              45
+            ],
+            "seedance-2-0": [
+              5,
+              10,
+              15
             ]
           }
-        },
-        "allowedValues": [
-          5,
-          10,
-          15,
-          30
-        ]
+        }
       }
     },
     {
@@ -114,12 +132,13 @@
       "name": "isPro",
       "type": "boolean",
       "required": false,
-      "description": "Enable Pro mode for any Seedance model. HappyHorse V2 does not support Pro mode. When enabled without resolution, the default is 720p.",
+      "description": "Enable Pro mode for any Seedance model. HappyHorse V2 and HappyWan do not support Pro mode. When enabled without resolution, the default is 720p.",
       "example": false,
       "constraints": {
         "forbiddenWhen": {
           "videoType": [
-            "happyhorse-v2"
+            "happyhorse-v2",
+            "happywan"
           ]
         }
       }
@@ -128,12 +147,17 @@
       "name": "resolution",
       "type": "string",
       "required": false,
-      "description": "Target resolution. Seedance 2.0 and 2.5 support 480p, 720p, or 1080p; Seedance Fast and Mini support 480p or 720p; HappyHorse V2 supports 720p or 1080p.",
+      "description": "Target resolution. Seedance 2.0, Seedance 2.5, and HappyWan support 480p, 720p, or 1080p; Seedance Fast and Mini support 480p or 720p; HappyHorse V2 supports 720p or 1080p.",
       "example": "720p",
       "constraints": {
+        "allowedValues": [
+          "480p",
+          "720p",
+          "1080p"
+        ],
         "allowedValuesBy": {
           "videoType": {
-            "seedance-2-0": [
+            "seedance-2-5": [
               "480p",
               "720p",
               "1080p"
@@ -150,18 +174,18 @@
               "720p",
               "1080p"
             ],
-            "seedance-2-5": [
+            "happywan": [
+              "480p",
+              "720p",
+              "1080p"
+            ],
+            "seedance-2-0": [
               "480p",
               "720p",
               "1080p"
             ]
           }
-        },
-        "allowedValues": [
-          "480p",
-          "720p",
-          "1080p"
-        ]
+        }
       }
     }
   ],

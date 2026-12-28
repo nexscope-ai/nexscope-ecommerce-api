@@ -1,7 +1,5 @@
 {
-  "imageUrls": [
-    "https://example.com/product.jpg"
-  ],
+  "imageUrls": [],
   "prompt": "Keep the product consistent and generate a clean white-background ecommerce hero image.",
   "outputNum": 1,
   "resolution": "1K",

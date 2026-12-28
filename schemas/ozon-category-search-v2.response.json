@@ -1,0 +1,774 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Echoed category ID",
+                  "example": "example-id"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "total": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Number of records returned on this page (equals the current page data count, not total category product count)",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "totalSales": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total category sales volume (within the statistics interval)",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "totalRevenue": {
+              "anyOf": [
+                {
+                  "type": [
+                    "number",
+                    "string"
+                  ],
+                  "description": "Total category sales revenue (RUB)",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "avgPrice": {
+              "anyOf": [
+                {
+                  "type": [
+                    "number",
+                    "string"
+                  ],
+                  "description": "Average category product price (RUB)",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "rating": {
+              "anyOf": [
+                {
+                  "type": [
+                    "number",
+                    "string"
+                  ],
+                  "description": "Average category product rating",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "startDate": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Statistics start date",
+                  "example": "2026-01-01"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "endDate": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Statistics end date",
+                  "example": "2026-01-01"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sellerType": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "description": "Fulfillment method distribution (not seller domestic/cross-border type), keys are fulfillment methods and values are product counts for that method, e.g., {\"FBO\":218,\"RFBS\":528,\"FBP\":5,\"FBS\":240,\"OZON\":1}",
+                  "example": {}
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "categoryInfo": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "description": "Category metadata, structure see \"categoryInfo Structure\" below",
+                  "example": {},
+                  "properties": {
+                    "cnTitlePath": {
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "description": "Chinese category path, for example Footwear > Athletic and Work Shoes > Weightlifting Shoes",
+                          "example": null
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "enTitlePath": {
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "description": "English category path, e.g., Footwear > Sports and Work Footwear > Weightlifting Shoes",
+                          "example": null
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "titlePath": {
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "description": "Russian (front-end) category path, e.g., Обувь > Спортивная и рабочая обувь > Штангетки",
+                          "example": null
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "fullCategoryId": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "description": "Array of category IDs at each level, e.g., [\"15621032\",\"15621032_15621049\",\"15621032_15621049_115951147\"]",
+                          "example": []
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "category": {
+                      "anyOf": [
+                        {
+                          "type": "object",
+                          "description": "Terminal category object, containing cnTitle/enTitle/title(Russian)/level/crossBorderSellable(whether cross-border sales are allowed)/pid/disabled/id",
+                          "example": {}
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "data": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Category product list (see details below)",
+                  "example": [],
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "sku": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Product SKU",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "productId": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Unified product ID, mapped from sku",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "title": {
+                        "type": "string",
+                        "description": "Product title",
+                        "example": null
+                      },
+                      "price": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Product price (RUB)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "currency": {
+                        "type": "string",
+                        "description": "Currency, always ₽",
+                        "example": null
+                      },
+                      "sales": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Product sales volume",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "monthlySalesUnits": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Unified monthly sales, mapped from sales",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "revenue": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Product sales revenue",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "monthlySalesRevenue": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Unified monthly revenue, mapped from revenue",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "reviewRating": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Product rating",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "rating": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Unified rating, mapped from reviewRating",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "reviewCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Number of reviews",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "brandName": {
+                        "type": "string",
+                        "description": "Brand name",
+                        "example": null
+                      },
+                      "brand": {
+                        "type": "string",
+                        "description": "Unified brand, mapped from brandName",
+                        "example": null
+                      },
+                      "sellerName": {
+                        "type": "string",
+                        "description": "Seller name",
+                        "example": null
+                      },
+                      "fulfillment": {
+                        "type": "array",
+                        "description": "Product fulfillment methods, e.g., [\"FBO\"], may contain multiple values",
+                        "example": []
+                      },
+                      "imageUrl": {
+                        "type": "string",
+                        "description": "Product image URL",
+                        "example": "https://example.com/image.jpg"
+                      },
+                      "productUrl": {
+                        "type": "string",
+                        "description": "Product URL",
+                        "example": "https://example.com/image.jpg"
+                      },
+                      "productPageUrl": {
+                        "type": "string",
+                        "description": "Unified product page URL, mapped from productUrl",
+                        "example": "https://example.com/image.jpg"
+                      },
+                      "categoryInfo": {
+                        "type": "object",
+                        "description": "Product category attribution information, structure see \"categoryInfo Structure\" below",
+                        "example": {}
+                      },
+                      "sourceType": {
+                        "type": "string",
+                        "description": "Data source, always ozon",
+                        "example": null
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "products": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Category product list, content identical to data",
+                  "example": [],
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "seasonalityAmplitude": {
+                        "anyOf": [
+                          {
+                            "type": "string",
+                            "description": "Seasonality intensity, e.g., STRONG_SEASONALITY",
+                            "example": null
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      },
+                      "seasonalityCoef": {
+                        "anyOf": [
+                          {
+                            "type": "string",
+                            "description": "Seasonality phase, e.g., OFF_SEASON",
+                            "example": null
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      },
+                      "sku": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Product SKU",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "productId": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Unified product ID, mapped from sku",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "title": {
+                        "type": "string",
+                        "description": "Product title",
+                        "example": null
+                      },
+                      "price": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Product price (RUB)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "currency": {
+                        "type": "string",
+                        "description": "Currency, always ₽",
+                        "example": null
+                      },
+                      "sales": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Product sales volume",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "monthlySalesUnits": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Unified monthly sales, mapped from sales",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "revenue": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Product sales revenue",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "monthlySalesRevenue": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Unified monthly revenue, mapped from revenue",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "reviewRating": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Product rating",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "rating": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Unified rating, mapped from reviewRating",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "reviewCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Number of reviews",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "brandName": {
+                        "type": "string",
+                        "description": "Brand name",
+                        "example": null
+                      },
+                      "brand": {
+                        "type": "string",
+                        "description": "Unified brand, mapped from brandName",
+                        "example": null
+                      },
+                      "sellerName": {
+                        "type": "string",
+                        "description": "Seller name",
+                        "example": null
+                      },
+                      "fulfillment": {
+                        "type": "array",
+                        "description": "Product fulfillment methods, e.g., [\"FBO\"], may contain multiple values",
+                        "example": []
+                      },
+                      "imageUrl": {
+                        "type": "string",
+                        "description": "Product image URL",
+                        "example": "https://example.com/image.jpg"
+                      },
+                      "productUrl": {
+                        "type": "string",
+                        "description": "Product URL",
+                        "example": "https://example.com/image.jpg"
+                      },
+                      "productPageUrl": {
+                        "type": "string",
+                        "description": "Unified product page URL, mapped from productUrl",
+                        "example": "https://example.com/image.jpg"
+                      },
+                      "categoryInfo": {
+                        "type": "object",
+                        "description": "Product category attribution information, structure see \"categoryInfo Structure\" below",
+                        "example": {}
+                      },
+                      "sourceType": {
+                        "type": "string",
+                        "description": "Data source, always ozon",
+                        "example": null
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "hasNextPage": {
+              "anyOf": [
+                {
+                  "type": "boolean",
+                  "description": "Whether there is a next page",
+                  "example": false
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "columns": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Column definitions, elements contain {field, title, cellType, sortable, filterable}",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Response display type",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costTime": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "API latency (milliseconds)",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costToken": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Tokens consumed",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "title": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific response title.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sourceType": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific source platform type.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "page": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageSize": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Page size returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageItemCount": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Item count on the current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "totalPage": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total page count returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "dataSnapshotMonth": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Data snapshot month returned by the upstream provider.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [],
+          "additionalProperties": true
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

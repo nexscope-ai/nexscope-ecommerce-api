@@ -1,0 +1,908 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "total": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total rows",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "columns": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Rendered columns",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Render style",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costToken": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Token consumption",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "products": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Product list (see below)",
+                  "example": [],
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "asin": {
+                        "type": "string",
+                        "description": "ASIN code",
+                        "example": "B072MQ5BRX"
+                      },
+                      "title": {
+                        "type": "string",
+                        "description": "Product title",
+                        "example": null
+                      },
+                      "brand": {
+                        "type": "string",
+                        "description": "Brand",
+                        "example": null
+                      },
+                      "price": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Price",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "extractedPrice": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Extracted price",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "oldPrice": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Original price",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "extractedOldPrice": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Extracted original price",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "currency": {
+                        "type": "string",
+                        "description": "Currency",
+                        "example": null
+                      },
+                      "discount": {
+                        "type": "string",
+                        "description": "Discount",
+                        "example": null
+                      },
+                      "saveWithCoupon": {
+                        "type": "string",
+                        "description": "Amount saved with coupon",
+                        "example": null
+                      },
+                      "rating": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Rating",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "ratings": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Number of reviews",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "prime": {
+                        "type": "boolean",
+                        "description": "Whether it is a Prime item",
+                        "example": false
+                      },
+                      "stock": {
+                        "type": "string",
+                        "description": "Stock status",
+                        "example": null
+                      },
+                      "delivery": {
+                        "type": "string",
+                        "description": "Delivery information",
+                        "example": null
+                      },
+                      "link": {
+                        "type": "string",
+                        "description": "Product link",
+                        "example": null
+                      },
+                      "linkClean": {
+                        "type": "string",
+                        "description": "Clean link",
+                        "example": null
+                      },
+                      "asinUrl": {
+                        "type": "string",
+                        "description": "Amazon ASIN link",
+                        "example": "https://www.amazon.com/dp/B072MQ5BRX"
+                      },
+                      "imageUrl": {
+                        "type": "string",
+                        "description": "Thumbnail",
+                        "example": "https://example.com/image.jpg"
+                      },
+                      "thumbnail": {
+                        "type": "string",
+                        "description": "Thumbnail",
+                        "example": null
+                      },
+                      "productImageUrls": {
+                        "type": "array",
+                        "description": "Product image URL list",
+                        "example": []
+                      },
+                      "aboutItem": {
+                        "type": "array",
+                        "description": "Bullet points",
+                        "example": []
+                      },
+                      "productDescription": {
+                        "type": "string",
+                        "description": "Product description; when A+ content exists, this is a JSON string (see A+ structure below)",
+                        "example": null
+                      },
+                      "description": {
+                        "type": "string",
+                        "description": "Product description",
+                        "example": null
+                      },
+                      "dimension": {
+                        "type": "string",
+                        "description": "Product dimensions",
+                        "example": null
+                      },
+                      "weight": {
+                        "type": "string",
+                        "description": "Weight",
+                        "example": null
+                      },
+                      "tags": {
+                        "type": "string",
+                        "description": "Tag list",
+                        "example": null
+                      },
+                      "badges": {
+                        "type": "string",
+                        "description": "Badge list",
+                        "example": null
+                      },
+                      "climatePledgeFriendly": {
+                        "type": "boolean",
+                        "description": "Whether it is Climate Pledge Friendly",
+                        "example": false
+                      },
+                      "snapEbtEligible": {
+                        "type": "boolean",
+                        "description": "Whether SNAP EBT eligible",
+                        "example": false
+                      },
+                      "boughtLastMonth": {
+                        "type": "string",
+                        "description": "Units bought last month (string)",
+                        "example": null
+                      },
+                      "boughtLastMonthCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Units bought last month (number)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "reviewsSummary": {
+                        "type": "string",
+                        "description": "Review summary",
+                        "example": null
+                      },
+                      "reviewsImages": {
+                        "type": "array",
+                        "description": "Review image list",
+                        "example": []
+                      },
+                      "sourceType": {
+                        "type": "string",
+                        "description": "Source type: amazon",
+                        "example": null
+                      },
+                      "pageFileUrl": {
+                        "type": "string",
+                        "description": "Processed product JSON file URL; not raw HTML",
+                        "example": "https://example.com/product.json"
+                      },
+                      "rawHtmlFile": {
+                        "type": "string",
+                        "description": "Raw Amazon product-page HTML URL from the upstream provider; optional and matched to the containing product ASIN",
+                        "example": "https://example.com/product.html"
+                      },
+                      "productDetails": {
+                        "type": "object",
+                        "description": "Detailed product specifications.",
+                        "example": null,
+                        "properties": {
+                          "asin": {
+                            "type": "string",
+                            "description": "ASIN code.",
+                            "example": null
+                          },
+                          "manufacturer": {
+                            "type": "string",
+                            "description": "Manufacturer.",
+                            "example": null
+                          },
+                          "productDimensions": {
+                            "type": "string",
+                            "description": "Product dimensions.",
+                            "example": null
+                          },
+                          "upc": {
+                            "type": "string",
+                            "description": "UPC code.",
+                            "example": null
+                          },
+                          "units": {
+                            "type": "string",
+                            "description": "Units.",
+                            "example": null
+                          },
+                          "rating": {
+                            "type": [
+                              "number",
+                              "string"
+                            ],
+                            "description": "Rating.",
+                            "example": null,
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "review": {
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Number of reviews.",
+                            "example": null,
+                            "pattern": "^-?[0-9]+$"
+                          }
+                        }
+                      },
+                      "customerReviews": {
+                        "type": "object",
+                        "description": "Star rating distribution.",
+                        "example": null,
+                        "properties": {
+                          "fiveStar": {
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Five-star review count.",
+                            "example": null,
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "fourStar": {
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Four-star review count.",
+                            "example": null,
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "threeStar": {
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Three-star review count.",
+                            "example": null,
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "twoStar": {
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Two-star review count.",
+                            "example": null,
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "oneStar": {
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "One-star review count.",
+                            "example": null,
+                            "pattern": "^-?[0-9]+$"
+                          }
+                        }
+                      },
+                      "variants": {
+                        "type": "array",
+                        "description": "Product variant groups.",
+                        "example": null,
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "title": {
+                              "type": "string",
+                              "description": "Variant group title, such as color or size.",
+                              "example": null
+                            },
+                            "items": {
+                              "type": "array",
+                              "description": "Variant items.",
+                              "example": null,
+                              "items": {
+                                "type": "object",
+                                "properties": {
+                                  "name": {
+                                    "type": "string",
+                                    "description": "Variant name.",
+                                    "example": null
+                                  },
+                                  "asin": {
+                                    "type": "string",
+                                    "description": "Variant ASIN.",
+                                    "example": null
+                                  },
+                                  "position": {
+                                    "type": [
+                                      "integer",
+                                      "string"
+                                    ],
+                                    "description": "Variant position.",
+                                    "example": null,
+                                    "pattern": "^-?[0-9]+$"
+                                  },
+                                  "selected": {
+                                    "type": "boolean",
+                                    "description": "Whether this variant is selected.",
+                                    "example": null
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "itemSpecifications": {
+                        "type": "object",
+                        "description": "Dynamic product specification keys and values.",
+                        "example": null
+                      },
+                      "itemIngredients": {
+                        "type": "array",
+                        "description": "Product ingredients.",
+                        "example": null
+                      },
+                      "boughtTogether": {
+                        "type": "array",
+                        "description": "Frequently bought together items when requested.",
+                        "example": null,
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "asin": {
+                              "type": "string",
+                              "description": "Related ASIN.",
+                              "example": null
+                            },
+                            "title": {
+                              "type": "string",
+                              "description": "Related product title.",
+                              "example": null
+                            },
+                            "price": {
+                              "type": "string",
+                              "description": "Related product price.",
+                              "example": null
+                            },
+                            "extractedPrice": {
+                              "type": [
+                                "number",
+                                "string"
+                              ],
+                              "description": "Parsed related product price.",
+                              "example": null,
+                              "pattern": "^-?[0-9]+$"
+                            },
+                            "priceUnit": {
+                              "type": "string",
+                              "description": "Related product unit price.",
+                              "example": null
+                            },
+                            "extractedPriceUnit": {
+                              "type": [
+                                "number",
+                                "string"
+                              ],
+                              "description": "Parsed related product unit price.",
+                              "example": null,
+                              "pattern": "^-?[0-9]+$"
+                            },
+                            "thumbnail": {
+                              "type": "string",
+                              "description": "Related product thumbnail.",
+                              "example": null
+                            },
+                            "link": {
+                              "type": "string",
+                              "description": "Related product link.",
+                              "example": null
+                            },
+                            "linkClean": {
+                              "type": "string",
+                              "description": "Clean related product link.",
+                              "example": null
+                            },
+                            "stock": {
+                              "type": "string",
+                              "description": "Related product stock status.",
+                              "example": null
+                            },
+                            "delivery": {
+                              "type": "array",
+                              "description": "Related product delivery information.",
+                              "example": null
+                            },
+                            "position": {
+                              "type": [
+                                "integer",
+                                "string"
+                              ],
+                              "description": "Related product position.",
+                              "example": null,
+                              "pattern": "^-?[0-9]+$"
+                            }
+                          }
+                        }
+                      },
+                      "relatedProducts": {
+                        "type": "array",
+                        "description": "Related products when requested.",
+                        "example": null,
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "asin": {
+                              "type": "string",
+                              "description": "Related ASIN.",
+                              "example": null
+                            },
+                            "title": {
+                              "type": "string",
+                              "description": "Related product title.",
+                              "example": null
+                            },
+                            "price": {
+                              "type": "string",
+                              "description": "Related product price.",
+                              "example": null
+                            },
+                            "extractedPrice": {
+                              "type": [
+                                "number",
+                                "string"
+                              ],
+                              "description": "Parsed related product price.",
+                              "example": null,
+                              "pattern": "^-?[0-9]+$"
+                            },
+                            "oldPrice": {
+                              "type": "string",
+                              "description": "Related product original price.",
+                              "example": null
+                            },
+                            "extractedOldPrice": {
+                              "type": [
+                                "number",
+                                "string"
+                              ],
+                              "description": "Parsed original price.",
+                              "example": null,
+                              "pattern": "^-?[0-9]+$"
+                            },
+                            "priceUnit": {
+                              "type": "string",
+                              "description": "Related product unit price.",
+                              "example": null
+                            },
+                            "extractedPriceUnit": {
+                              "type": [
+                                "number",
+                                "string"
+                              ],
+                              "description": "Parsed related product unit price.",
+                              "example": null,
+                              "pattern": "^-?[0-9]+$"
+                            },
+                            "rating": {
+                              "type": [
+                                "number",
+                                "string"
+                              ],
+                              "description": "Related product rating.",
+                              "example": null,
+                              "pattern": "^-?[0-9]+$"
+                            },
+                            "reviews": {
+                              "type": [
+                                "integer",
+                                "string"
+                              ],
+                              "description": "Related product review count.",
+                              "example": null,
+                              "pattern": "^-?[0-9]+$"
+                            },
+                            "thumbnail": {
+                              "type": "string",
+                              "description": "Related product thumbnail.",
+                              "example": null
+                            },
+                            "link": {
+                              "type": "string",
+                              "description": "Related product link.",
+                              "example": null
+                            },
+                            "linkClean": {
+                              "type": "string",
+                              "description": "Clean related product link.",
+                              "example": null
+                            },
+                            "prime": {
+                              "type": "boolean",
+                              "description": "Whether related product is Prime.",
+                              "example": null
+                            },
+                            "sponsored": {
+                              "type": "boolean",
+                              "description": "Whether related product is sponsored.",
+                              "example": null
+                            },
+                            "climatePledgeFriendly": {
+                              "type": "boolean",
+                              "description": "Whether related product is Climate Pledge Friendly.",
+                              "example": null
+                            },
+                            "discount": {
+                              "type": "string",
+                              "description": "Related product discount.",
+                              "example": null
+                            },
+                            "badges": {
+                              "type": "array",
+                              "description": "Related product badges.",
+                              "example": null
+                            },
+                            "position": {
+                              "type": [
+                                "integer",
+                                "string"
+                              ],
+                              "description": "Related product position.",
+                              "example": null,
+                              "pattern": "^-?[0-9]+$"
+                            }
+                          }
+                        }
+                      },
+                      "authorsReviews": {
+                        "type": "array",
+                        "description": "Author reviews when requested.",
+                        "example": null,
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "title": {
+                              "type": "string",
+                              "description": "Review title.",
+                              "example": null
+                            },
+                            "text": {
+                              "type": "string",
+                              "description": "Review content.",
+                              "example": null
+                            },
+                            "author": {
+                              "type": "string",
+                              "description": "Review author.",
+                              "example": null
+                            },
+                            "authorImage": {
+                              "type": "string",
+                              "description": "Author avatar.",
+                              "example": null
+                            },
+                            "authorLink": {
+                              "type": "string",
+                              "description": "Author link.",
+                              "example": null
+                            },
+                            "rating": {
+                              "type": [
+                                "integer",
+                                "string"
+                              ],
+                              "description": "Review rating.",
+                              "example": null,
+                              "pattern": "^-?[0-9]+$"
+                            },
+                            "date": {
+                              "type": "string",
+                              "description": "Review date.",
+                              "example": null
+                            },
+                            "verifiedPurchase": {
+                              "type": "boolean",
+                              "description": "Whether purchase is verified.",
+                              "example": null
+                            },
+                            "helpfulVotes": {
+                              "type": "string",
+                              "description": "Helpful vote count.",
+                              "example": null
+                            },
+                            "productSize": {
+                              "type": "string",
+                              "description": "Reviewed product size.",
+                              "example": null
+                            },
+                            "productFlavorName": {
+                              "type": "string",
+                              "description": "Reviewed product flavor.",
+                              "example": null
+                            },
+                            "position": {
+                              "type": [
+                                "integer",
+                                "string"
+                              ],
+                              "description": "Review position.",
+                              "example": null,
+                              "pattern": "^-?[0-9]+$"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "title": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific response title.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sourceType": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific source platform type.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costTime": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Execution time reported by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "page": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageSize": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Page size returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageItemCount": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Item count on the current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "totalPage": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total page count returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "dataSnapshotMonth": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Data snapshot month returned by the upstream provider.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [],
+          "additionalProperties": true
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

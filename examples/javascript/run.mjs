@@ -1,4 +1,7 @@
 // Node.js 22+. Submit once or query an existing task; no automatic POST retries.
+import { createHash } from 'node:crypto';
+import { existsSync } from 'node:fs';
+import { resolve } from 'node:path';
 import { readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 
@@ -12,14 +15,25 @@ try {
     throw new Error('Usage: node examples/javascript/run.mjs SLUG PAYLOAD.json [--dry-run]\n       node examples/javascript/run.mjs SLUG --task TASK_ID [--dry-run]');
   }
   const catalog = JSON.parse(await readFile(fileURLToPath(new URL('../../catalog/apis.json', import.meta.url)), 'utf8'));
-  const api = catalog.apis.find(a => a.slug === slug);
-  if (!api) throw new Error('Unknown API slug. See catalog/apis.json.');
+  let api = catalog.apis.find(a => a.slug === slug);
+  if (!api) {
+    const key = createHash('sha256').update(slug).digest('hex');
+    const aliases = JSON.parse(await readFile(new URL('../compat/index.json', import.meta.url), 'utf8'));
+    if (!Object.hasOwn(aliases, key)) throw new Error('Unknown API slug. See catalog/apis.json.');
+    const legacy = aliases[key];
+    const owner = legacy.sharedPatentSearch ? slug.replace('-utility-', '-') : slug;
+    const base = 'https://api.nexscope.ai/api/skill-api/v1/skills/' + owner;
+    api = { ...legacy, endpoint: base + '/run', taskResultEndpoint: base + '/tasks/{taskId}' };
+  }
   let method = 'POST', endpoint = api.endpoint, body;
   if (isTask) {
     if (!api.asyncTask || !/^[A-Za-z0-9_-]+$/.test(taskId)) throw new Error('Use a valid task ID with an asynchronous API.');
     method = 'GET'; endpoint = api.taskResultEndpoint.replace('{taskId}', encodeURIComponent(taskId));
   } else {
-    body = JSON.parse(await readFile(value, 'utf8'));
+    const root = fileURLToPath(new URL('../../', import.meta.url));
+    const file = !existsSync(value) && resolve(value) === resolve(root, 'payloads', slug + '.json')
+      ? resolve(root, api.payload) : value;
+    body = JSON.parse(await readFile(file, 'utf8'));
     if (!body || Array.isArray(body) || typeof body !== 'object') throw new Error('The request body must be a JSON object.');
     const placeholder = value => {
       if (typeof value === 'string') {

@@ -1,0 +1,12 @@
+{
+  "slug": "amazon-market-product-detail-v2",
+  "name": "Amazon Market Product Detail API",
+  "platform": "amazon",
+  "category": "data-st",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/amazon/marketProductDetailV2",
+  "payload": "payloads/amazon-market-product-detail-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/amazon-market-product-detail-v2?co-from=github-ecommerce-api"
+}

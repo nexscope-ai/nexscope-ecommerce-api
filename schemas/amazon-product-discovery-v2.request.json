@@ -1,0 +1,293 @@
+{
+  "type": "object",
+  "description": "Request parameters documented by ecommerce.amazon-product-discovery.",
+  "fields": [
+    {
+      "name": "keyword",
+      "type": "string",
+      "required": true,
+      "description": "Keyword (required; translate the keyword to the language of the selected country)",
+      "example": "phone case",
+      "constraints": {}
+    },
+    {
+      "name": "countryCode",
+      "type": "string",
+      "required": false,
+      "description": "Country, use country abbreviation. Default US. Options: US, JP, DE",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "priceMin",
+      "type": "number",
+      "required": false,
+      "description": "Minimum product price",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "priceMax",
+      "type": "number",
+      "required": false,
+      "description": "Maximum product price",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "totalReviewsMin",
+      "type": "integer",
+      "required": false,
+      "description": "Minimum number of reviews",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "totalReviewsMax",
+      "type": "integer",
+      "required": false,
+      "description": "Maximum number of reviews",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "customerRatingMin",
+      "type": "number",
+      "required": false,
+      "description": "Minimum rating",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "customerRatingMax",
+      "type": "number",
+      "required": false,
+      "description": "Maximum rating",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "clickConversionRateMin",
+      "type": "number",
+      "required": false,
+      "description": "Minimum click-to-purchase conversion rate, value range 0-1, 0.1 means 10%",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "clickConversionRateMax",
+      "type": "number",
+      "required": false,
+      "description": "Maximum click-to-purchase conversion rate, value range 0-1, 0.1 means 10%",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "clickConversionRateCompositeMin",
+      "type": "number",
+      "required": false,
+      "description": "Minimum composite conversion rate, value range 0-1, 0.1 means 10%",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "clickConversionRateCompositeMax",
+      "type": "number",
+      "required": false,
+      "description": "Maximum composite conversion rate, value range 0-1, 0.1 means 10%",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "clickCountT7Min",
+      "type": "integer",
+      "required": false,
+      "description": "Minimum weekly click count",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "clickCountT7Max",
+      "type": "integer",
+      "required": false,
+      "description": "Maximum weekly click count",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "clickCountT30Min",
+      "type": "integer",
+      "required": false,
+      "description": "Minimum monthly click count",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "clickCountT30Max",
+      "type": "integer",
+      "required": false,
+      "description": "Maximum monthly click count",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "clickCountGrowthT7Min",
+      "type": "number",
+      "required": false,
+      "description": "Minimum weekly click growth rate, value range 0-1, 0.1 means 10%",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "clickCountGrowthT7Max",
+      "type": "number",
+      "required": false,
+      "description": "Maximum weekly click growth rate, value range 0-1, 0.1 means 10%",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "clickCountGrowthT30Min",
+      "type": "number",
+      "required": false,
+      "description": "Minimum monthly click growth rate, value range 0-1, 0.1 means 10%",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "clickCountGrowthT30Max",
+      "type": "number",
+      "required": false,
+      "description": "Maximum monthly click growth rate, value range 0-1, 0.1 means 10%",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "salesVolumeT360Min",
+      "type": "integer",
+      "required": false,
+      "description": "Minimum annual sales volume",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "salesVolumeT360Max",
+      "type": "integer",
+      "required": false,
+      "description": "Maximum annual sales volume",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "grossProfitMarginMin",
+      "type": "number",
+      "required": false,
+      "description": "Minimum gross profit margin",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "grossProfitMarginMax",
+      "type": "number",
+      "required": false,
+      "description": "Maximum gross profit margin",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "fbaFeeMin",
+      "type": "number",
+      "required": false,
+      "description": "Minimum FBA fee",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "fbaFeeMax",
+      "type": "number",
+      "required": false,
+      "description": "Maximum FBA fee",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "launchDateMin",
+      "type": "string",
+      "required": false,
+      "description": "Earliest listing time, format: yyyyMMdd000000",
+      "example": "2026-01-01",
+      "constraints": {}
+    },
+    {
+      "name": "launchDateMax",
+      "type": "string",
+      "required": false,
+      "description": "Latest listing time, format: yyyyMMdd000000",
+      "example": "2026-01-01",
+      "constraints": {}
+    },
+    {
+      "name": "nicheCountMin",
+      "type": "integer",
+      "required": false,
+      "description": "Minimum niche market count",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "nicheCountMax",
+      "type": "integer",
+      "required": false,
+      "description": "Maximum niche market count",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "sellerCountry",
+      "type": "string",
+      "required": false,
+      "description": "Seller country/region code, comma-separated for multiple selections, e.g.: CN,US",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "sortField",
+      "type": "string",
+      "required": false,
+      "description": "Sort field. Default purchasedClicksT360. Options: totalReviews (total reviews), price (price), launchDate (listing time), clickCountT7 (7-day click count), clickCountT30 (30-day click count), clickCountT90 (90-day click count), clickConversionRate (click-to-purchase conversion rate), clickConversionRateComposite (composite click-to-purchase conversion rate), customerRating (rating), purchasedClicksT360 (360-day purchase clicks), clickCountGrowthT7 (weekly click growth rate), clickCountGrowthT30 (monthly click growth rate), currentPrice (current price), fbaFee (FBA fee), shippingFee (FBA shipping), gpm (gross profit margin)",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "sortType",
+      "type": "string",
+      "required": false,
+      "description": "Sort direction. Default desc. Options: desc (descending), asc (ascending)",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "page",
+      "type": "integer",
+      "required": false,
+      "description": "Page number. Default 1",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "pageSize",
+      "type": "integer",
+      "required": false,
+      "description": "Items per page (10-100). Default 50",
+      "example": 10,
+      "constraints": {}
+    }
+  ],
+  "example": {
+    "countryCode": "US",
+    "page": 1,
+    "pageSize": 10,
+    "keyword": "phone case"
+  },
+  "jsonSchema": null
+}

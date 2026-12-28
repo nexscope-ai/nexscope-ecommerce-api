@@ -1,6 +1,6 @@
 {
-  "operation": "authorize",
-  "accountName": "US Ads account",
   "region": "NA",
-  "marketplaceId": "ATVPDKIKX0DER"
+  "marketplaceId": "ATVPDKIKX0DER",
+  "operation": "authorize",
+  "accountName": "US Ads account"
 }

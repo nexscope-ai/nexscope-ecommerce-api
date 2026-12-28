@@ -1,0 +1,60 @@
+{
+  "type": "object",
+  "description": "Request parameters documented by ecommerce.amazon-policy-feed.",
+  "fields": [
+    {
+      "name": "site",
+      "type": "string",
+      "required": false,
+      "description": "Amazon marketplace code in uppercase; defaults to US. Site filtering applies only to some news types.",
+      "example": "US",
+      "constraints": {}
+    },
+    {
+      "name": "publishedAtGte",
+      "type": "string",
+      "required": false,
+      "description": "Inclusive publication or change time lower bound, yyyy-MM-dd HH:mm:ss; defaults to seven days before the request.",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "publishedAtLte",
+      "type": "string",
+      "required": false,
+      "description": "Inclusive publication or change time upper bound, yyyy-MM-dd HH:mm:ss; defaults to the request time.",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "page",
+      "type": "integer",
+      "required": false,
+      "description": "Page number, starting from 1.",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "pageSize",
+      "type": "integer",
+      "required": false,
+      "description": "Items per page, range 1-100.",
+      "example": 20,
+      "constraints": {}
+    },
+    {
+      "name": "id",
+      "type": "string",
+      "required": false,
+      "description": "32-character news record ID from data[].id. Required for the detail endpoint; omit for the list endpoint.",
+      "example": "a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4",
+      "constraints": {}
+    }
+  ],
+  "example": {
+    "site": "US",
+    "page": 1,
+    "pageSize": 20
+  },
+  "jsonSchema": null
+}

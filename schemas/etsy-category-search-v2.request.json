@@ -1,0 +1,36 @@
+{
+  "type": "object",
+  "description": "Request parameters documented by ecommerce.etsy-category-search.",
+  "fields": [
+    {
+      "name": "keyword",
+      "type": "string",
+      "required": true,
+      "description": "Keyword, at most 200 characters; matches category name, category ID, or parentIds by substring",
+      "example": "phone case",
+      "constraints": {}
+    },
+    {
+      "name": "page",
+      "type": "integer",
+      "required": false,
+      "description": "Page number, starting from 1; defaults to 1",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "pageSize",
+      "type": "integer",
+      "required": false,
+      "description": "Items per page, from 1 to 200; defaults to 50",
+      "example": 50,
+      "constraints": {}
+    }
+  ],
+  "example": {
+    "keyword": "phone case",
+    "page": 1,
+    "pageSize": 1
+  },
+  "jsonSchema": null
+}

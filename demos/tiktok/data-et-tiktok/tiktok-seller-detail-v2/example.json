@@ -1,0 +1,12 @@
+{
+  "slug": "tiktok-seller-detail-v2",
+  "name": "Tiktok Seller Detail API",
+  "platform": "tiktok",
+  "category": "data-et-tiktok",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/tiktok/sellerDetailV2",
+  "payload": "payloads/tiktok-seller-detail-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/tiktok-seller-detail-v2?co-from=github-ecommerce-api"
+}

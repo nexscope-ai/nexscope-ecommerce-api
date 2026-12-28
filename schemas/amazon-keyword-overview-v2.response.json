@@ -1,0 +1,418 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "total": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total data count. Note: this endpoint typically returns only a single record, total is usually 1",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "data": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Return data (see data fields below)",
+                  "example": [],
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "keyword": {
+                        "type": "string",
+                        "description": "Keyword. The keyword text of the search query",
+                        "example": "phone case"
+                      },
+                      "keywordPopularityRank": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Keyword popularity rank. This keyword's monthly search volume ranking among all Amazon keywords; lower values indicate higher search volume",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "estimatedWeeklySearchVolume": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Estimated weekly search volume. Estimated weekly search count for this keyword on Amazon, reflecting its search popularity",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "supplyDemandRatio": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Supply-demand ratio. Ratio of supply to demand, formula: search result product count / monthly search volume; lower values indicate less competition and greater opportunity",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalSearchResultProductCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Total search result product count. Total number of products displayed for this keyword (including natural search, ad placements, recommendation placements, etc.)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "naturalSearchProductCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Natural search product count. Number of products displayed in natural search results for this keyword (excluding ad placements)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "sponsoredProductsCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "SP ad product count. Number of products running Sponsored Products ads for this keyword",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "brandAdProductCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Brand ad product count. Number of products running brand ads for this keyword",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "videoAdProductCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Video ad product count. Number of products running video ads for this keyword",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "paidAdvertisingProductCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Total PPC ad product count. Total number of products running any PPC paid ads for this keyword (including SP, brand ads, video ads, etc.)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "amazonChoiceProductCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Amazon's Choice product count. Number of products with the Amazon's Choice badge for this keyword",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "topRatedProductCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Top Rated recommended product count. Number of products appearing in the Top Rated (high rating) recommendation placement for this keyword",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "searchRecommendationProductCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Search recommendation product count. Number of products recommended by Amazon when searching this keyword",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "editorialRecommendationsProductCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Editorial Recommendations product count. Number of products appearing in the editorial recommendation placement for this keyword",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "recNonadProductCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Recommendation placement non-ad product count. Number of non-ad (organic) products in recommendation placements for this keyword",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "recAdProductCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Recommendation placement ad product count. Number of ad products in recommendation placements for this keyword",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "trackedAsinTotalCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Nexscope tracked ASIN deduplicated total count. Deduplicated count of ASINs that Nexscope has tracked with exposure scores across all positions (natural/ad/recommendation) for this keyword (upstream field: totalAsinNum)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalMarketplaceKeywordCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Total marketplace keyword count. Total number of keywords for this site, used to understand overall market size",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "dataPeriodStartDate": {
+                        "type": "string",
+                        "description": "Data period start date. ABA week start date corresponding to the returned data (yyyy-MM-dd)",
+                        "example": "2026-01-01"
+                      },
+                      "dataPeriodEndDate": {
+                        "type": "string",
+                        "description": "Data period end date. ABA week end date corresponding to the returned data (yyyy-MM-dd)",
+                        "example": "2026-01-01"
+                      },
+                      "keywordDataUpdateTime": {
+                        "type": "string",
+                        "description": "Keyword data update time",
+                        "example": "phone case"
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costTime": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Latency (ms)",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costToken": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Tokens consumed",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "columns": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Render columns",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Render style",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "title": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Title",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sourceType": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific source platform type.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "page": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageSize": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Page size returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageItemCount": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Item count on the current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "totalPage": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total page count returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "dataSnapshotMonth": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Data snapshot month returned by the upstream provider.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [],
+          "additionalProperties": true
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

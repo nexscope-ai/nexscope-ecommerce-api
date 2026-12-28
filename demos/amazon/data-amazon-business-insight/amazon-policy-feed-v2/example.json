@@ -1,0 +1,12 @@
+{
+  "slug": "amazon-policy-feed-v2",
+  "name": "Amazon Policy Feed API",
+  "platform": "amazon",
+  "category": "data-amazon-business-insight",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/amazon/policyFeedV2",
+  "payload": "payloads/amazon-policy-feed-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/amazon-policy-feed-v2?co-from=github-ecommerce-api"
+}

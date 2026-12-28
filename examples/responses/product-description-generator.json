@@ -1,10 +1,17 @@
 {
-  "taskId": "123456789",
-  "status": "PROCESSING",
-  "content": "Example product description.",
-  "promptTokens": 120,
-  "completionTokens": 350,
-  "totalTokens": 470,
-  "errorMsg": "Generation failed.",
-  "costToken": 1
+  "data": {
+    "taskId": "123456789",
+    "status": "PROCESSING",
+    "content": "Example product description.",
+    "promptTokens": 120,
+    "completionTokens": 350,
+    "totalTokens": 470,
+    "costToken": 1
+  },
+  "code": 0,
+  "msg": "Generation failed.",
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
 }

@@ -5,14 +5,12 @@
     {
       "name": "imageUrls",
       "type": "array",
-      "required": true,
-      "description": "Public reference image URLs required by this image generation API. When supplied, provide 1 to 10 JPG, PNG, or WEBP images; each image must not exceed 20 MB.",
-      "example": [
-        "https://example.com/product.jpg"
-      ],
+      "required": false,
+      "description": "Optional public reference image URLs. Omit this field for text-to-image generation, or provide references for image-to-image generation. When supplied, provide 1 to 10 JPG, PNG, or WEBP images; each image must not exceed 20 MB.",
+      "example": [],
       "constraints": {
-        "maxItems": 10,
-        "minItems": 1
+        "minItems": 0,
+        "maxItems": 10
       }
     },
     {
@@ -32,8 +30,8 @@
       "description": "Number of images to generate. Valid range: 1 to 10; defaults to 1.",
       "example": 1,
       "constraints": {
-        "maximum": 10,
-        "minimum": 1
+        "minimum": 1,
+        "maximum": 10
       }
     },
     {
@@ -73,9 +71,7 @@
     }
   ],
   "example": {
-    "imageUrls": [
-      "https://example.com/product.jpg"
-    ],
+    "imageUrls": [],
     "prompt": "Keep the product consistent and generate a clean white-background ecommerce hero image.",
     "outputNum": 1,
     "resolution": "1K",

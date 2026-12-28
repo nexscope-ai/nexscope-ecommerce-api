@@ -12,18 +12,24 @@
         "https://example.com/model-reference.jpg"
       ],
       "constraints": {
-        "maxItems": 6,
-        "minItems": 1
+        "minItems": 1,
+        "maxItems": 6
       }
     },
     {
       "name": "provider",
       "type": "string",
       "required": true,
-      "description": "Image model. Supported values: BANANA, BANANA_2, BANANA_PRO, WAN2_7, QWEN_IMAGE_3_PRO, SEEDREAM5, GPT_2_IMAGE, or AIDRAW_EDIT.",
+      "description": "Image model. Supported values: BANANA_3, GPT_2_6_IMAGE, GPT_2_6_F_IMAGE, SEEDREAM5_5, MINIMAX_H3_IMAGE, MINIMAX_H3_IMAGE_FAST, BANANA, BANANA_2, BANANA_PRO, WAN2_7, QWEN_IMAGE_3_PRO, SEEDREAM5, GPT_2_IMAGE, or AIDRAW_EDIT.",
       "example": "BANANA_PRO",
       "constraints": {
         "allowedValues": [
+          "BANANA_3",
+          "GPT_2_6_IMAGE",
+          "GPT_2_6_F_IMAGE",
+          "SEEDREAM5_5",
+          "MINIMAX_H3_IMAGE",
+          "MINIMAX_H3_IMAGE_FAST",
           "BANANA",
           "BANANA_2",
           "BANANA_PRO",
@@ -95,7 +101,7 @@
       "name": "quality",
       "type": "string",
       "required": false,
-      "description": "GPT Image quality only. Supported values: low, medium, or high. Defaults to medium.",
+      "description": "GPT Image quality only. Supported values: low, medium, high, xhigh, or max (GPT Image 2 supports low, medium, or high). Defaults to medium.",
       "example": "medium",
       "constraints": {}
     }

@@ -1,0 +1,41 @@
+{
+  "data": {
+    "total": 1,
+    "products": [
+      {
+        "usItemId": 1,
+        "productId": "example-id",
+        "price": 1,
+        "wasPrice": 1,
+        "minPrice": 1,
+        "rating": 1,
+        "reviews": 1,
+        "salesEstimate": 1,
+        "revenue": 1,
+        "productPageUrl": "https://example.com/image.jpg",
+        "imageUrl": "https://example.com/image.jpg",
+        "departmentId": 1,
+        "listingScore": 1,
+        "contentScore": 1,
+        "outOfStock": 1,
+        "sponsored": 1,
+        "isBranded": 1,
+        "multipleOptionsAvailable": 1,
+        "updatedAt": "2026-01-01T00:00:00.000000Z",
+        "stats": {
+          "price": [],
+          "sales": []
+        }
+      }
+    ],
+    "columns": [],
+    "costTime": 1,
+    "costToken": 1
+  },
+  "code": 0,
+  "msg": null,
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
+}

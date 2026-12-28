@@ -1,6 +1,6 @@
 {
   "type": "object",
-  "description": "Use operation=query with the provider taskId returned by create. Query is sent to the API's /aigc/textTaskQuery endpoint; the system task-result endpoint is not used.",
+  "description": "Use operation=query with the provider taskId returned by create. Query is sent to the skill's /aigc/textTaskQuery endpoint; the system task-result endpoint is not used.",
   "fields": [
     {
       "name": "operation",
@@ -22,12 +22,12 @@
       "description": "Product-copy generation instruction; required by create.",
       "example": "Write a product description for a wireless speaker.",
       "constraints": {
+        "maxLength": 100000,
         "requiredWhen": {
           "operation": [
             "create"
           ]
-        },
-        "maxLength": 100000
+        }
       }
     },
     {
@@ -47,20 +47,15 @@
       "description": "Reasoning level required by create. GEM_3_1_PRO does not support minimal.",
       "example": "minimal",
       "constraints": {
-        "requiredWhen": {
-          "operation": [
-            "create"
-          ]
-        },
         "allowedValuesBy": {
           "model": {
-            "GEM_3_FLASH": [
-              "minimal",
+            "GEM_3_1_PRO": [
               "low",
               "medium",
               "high"
             ],
-            "GEM_3_1_PRO": [
+            "GEM_3_FLASH": [
+              "minimal",
               "low",
               "medium",
               "high"
@@ -72,7 +67,12 @@
           "low",
           "medium",
           "high"
-        ]
+        ],
+        "requiredWhen": {
+          "operation": [
+            "create"
+          ]
+        }
       }
     },
     {
@@ -112,11 +112,11 @@
     }
   ],
   "example": {
+    "imageUrls": [],
+    "prompt": "Write a product description for a wireless speaker.",
     "model": "GEM_3_FLASH",
     "thinkingLevel": "minimal",
-    "operation": "create",
-    "imageUrls": [],
-    "prompt": "Write a product description for a wireless speaker."
+    "operation": "create"
   },
   "jsonSchema": null
 }

@@ -12,8 +12,9 @@ if [[ "${2:-}" == '--task' ]]; then
   curl --silent --show-error --fail-with-body --max-time 120 "$endpoint" \
     -H "Authorization: Bearer $NEXSCOPE_API_KEY" -H 'Content-Type: application/json'
 else
+  payload="$(python3 "$client_dir/run.py" "$@" --payload-path)"
   curl --silent --show-error --fail-with-body --max-time 120 -X POST "$endpoint" \
     -H "Authorization: Bearer $NEXSCOPE_API_KEY" -H 'Content-Type: application/json' \
-    --data-binary "@$2"
+    --data-binary "@$payload"
 fi
 printf '\n'

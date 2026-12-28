@@ -1,5 +1,6 @@
-import { readFileSync } from 'node:fs';
-import { resolve, sep } from 'node:path';
+import { createHash } from 'node:crypto';
+import { existsSync, readFileSync } from 'node:fs';
+import { resolve, relative, basename, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = resolve(fileURLToPath(new URL('../../..', import.meta.url)));
@@ -7,7 +8,15 @@ const folder = resolve(root, process.argv[2] ?? '');
 if (!process.argv[2] || !folder.startsWith(resolve(root, 'demos') + sep)) {
   throw new Error('Pass an example directory inside demos/');
 }
-const config = JSON.parse(readFileSync(resolve(folder, 'example.json'), 'utf8'));
+let file = resolve(folder, 'example.json');
+if (!existsSync(file)) {
+  const key = createHash('sha256').update(relative(root, folder).split(sep).join('/')).digest('hex');
+  file = resolve(root, 'examples/compat/demos', key + '.json');
+}
+const config = JSON.parse(readFileSync(file, 'utf8'));
+if (config.endpoint === 'legacy') {
+  config.endpoint = 'https://api.nexscope.ai/api/skill-api/v1/skills/' + basename(folder) + '/run';
+}
 const payloadPath = resolve(root, config.payload);
 if (!payloadPath.startsWith(root + sep)) throw new Error('Payload must be inside repository');
 const request = JSON.parse(readFileSync(payloadPath, 'utf8'));

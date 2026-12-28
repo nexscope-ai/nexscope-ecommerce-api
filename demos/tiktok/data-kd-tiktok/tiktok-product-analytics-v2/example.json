@@ -1,0 +1,12 @@
+{
+  "slug": "tiktok-product-analytics-v2",
+  "name": "Tiktok Product Analytics API",
+  "platform": "tiktok",
+  "category": "data-kd-tiktok",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/tiktok/productAnalyticsV2",
+  "payload": "payloads/tiktok-product-analytics-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/tiktok-product-analytics-v2?co-from=github-ecommerce-api"
+}

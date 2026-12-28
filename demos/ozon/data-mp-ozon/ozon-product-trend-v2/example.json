@@ -1,0 +1,12 @@
+{
+  "slug": "ozon-product-trend-v2",
+  "name": "Ozon Product Trend API",
+  "platform": "ozon",
+  "category": "data-mp-ozon",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/ozon/productTrendV2",
+  "payload": "payloads/ozon-product-trend-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/ozon-product-trend-v2?co-from=github-ecommerce-api"
+}

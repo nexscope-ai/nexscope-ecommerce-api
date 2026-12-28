@@ -1,0 +1,340 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "costToken": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Tokens consumed",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "keywordInfoList": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Keyword information list",
+                  "example": [],
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "name": {
+                        "type": "string",
+                        "description": "Keyword name",
+                        "example": null
+                      },
+                      "country": {
+                        "type": "string",
+                        "description": "Marketplace code",
+                        "example": null
+                      },
+                      "monthlySearchVolumeExact": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Monthly average exact match search volume",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "monthlySearchVolumeBroad": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Monthly average broad match search volume",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "monthlyTrend": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Monthly search volume change percentage",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "quarterlyTrend": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Quarterly search volume change percentage",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "dominantCategory": {
+                        "type": "string",
+                        "description": "Category with the highest share in search results",
+                        "example": null
+                      },
+                      "relevancyScore": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Relative relevance score to the seed keyword. Higher values indicate a closer match; the upstream provider does not document a fixed 0-100 range",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "easeOfRankingScore": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Ease of ranking score (higher means easier to rank)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "organicProductCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Number of organic ranking products",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "sponsoredProductCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Number of sponsored products",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "ppcBidExact": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Exact match PPC suggested bid (USD)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "ppcBidBroad": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Broad match PPC suggested bid (USD)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "spBrandAdBid": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Sponsored Brand ad suggested bid (USD)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "recommendedPromotions": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Number of recommended promotion giveaways",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific render or payload type.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "title": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific response title.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sourceType": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific source platform type.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costTime": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Execution time reported by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "page": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageSize": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Page size returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageItemCount": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Item count on the current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "totalPage": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total page count returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "dataSnapshotMonth": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Data snapshot month returned by the upstream provider.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [],
+          "additionalProperties": true
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

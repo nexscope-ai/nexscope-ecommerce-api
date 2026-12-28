@@ -1,6 +1,6 @@
 {
   "type": "object",
-  "description": "Run the Nexscope interactive cutout create/info flow as one API API call. The point list marks foreground/background guidance points.",
+  "description": "Run the Nexscope interactive cutout create/info flow as one Skill API call. The point list marks foreground/background guidance points.",
   "fields": [
     {
       "name": "imageUrl",

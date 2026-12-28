@@ -1,0 +1,127 @@
+{
+  "type": "object",
+  "description": "Request parameters documented by ecommerce.tiktok-creator-analytics.",
+  "fields": [
+    {
+      "name": "region",
+      "type": "string",
+      "required": false,
+      "description": "Region/market code, e.g., US",
+      "example": "US",
+      "constraints": {}
+    },
+    {
+      "name": "dateRange",
+      "type": "string",
+      "required": false,
+      "description": "Time range, e.g., last7Day, last30Day",
+      "example": "last30Day",
+      "constraints": {}
+    },
+    {
+      "name": "pageNumber",
+      "type": "integer",
+      "required": false,
+      "description": "Rank requests only: page number 1-5; detail requests are unaffected. Finite numeric strings and optional null remain accepted for compatibility.",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "pageSize",
+      "type": "integer",
+      "required": false,
+      "description": "Rank requests only: items per page 5-100; detail requests are unaffected. Finite numeric strings and optional null remain accepted for compatibility.",
+      "example": 10,
+      "constraints": {}
+    },
+    {
+      "name": "language",
+      "type": "string",
+      "required": false,
+      "description": "Return language, e.g., zh-CN, en-US",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "currency",
+      "type": "string",
+      "required": false,
+      "description": "Currency unit, e.g., USD",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "sortField",
+      "type": "object",
+      "required": false,
+      "description": "Sort criteria; pass an empty object {} for default rank order when not sorting",
+      "example": {},
+      "constraints": {}
+    },
+    {
+      "name": "category_ids",
+      "type": "array",
+      "required": false,
+      "description": "Category ID list filter",
+      "example": [],
+      "constraints": {}
+    },
+    {
+      "name": "shop_id",
+      "type": "string",
+      "required": false,
+      "description": "Shop ID filter",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "revenue_range",
+      "type": "string",
+      "required": false,
+      "description": "Revenue / GMV range filter",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "creator_type",
+      "type": "string",
+      "required": false,
+      "description": "Creator type filter",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "followers_range",
+      "type": "string",
+      "required": false,
+      "description": "Follower range filter",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "engagement_rate",
+      "type": "string",
+      "required": false,
+      "description": "Engagement-rate filter",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "creatorId",
+      "type": "string",
+      "required": false,
+      "description": "Creator unique ID, e.g., 7153432386608251946, obtainable from the creator_id in the creator rank response",
+      "example": "68616495085350913",
+      "constraints": {}
+    }
+  ],
+  "example": {
+    "pageNumber": 1,
+    "pageSize": 10,
+    "dateRange": "last30Day",
+    "sortField": {},
+    "creatorId": "68616495085350913",
+    "region": "US"
+  },
+  "jsonSchema": null
+}

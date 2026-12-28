@@ -1,0 +1,12 @@
+{
+  "slug": "seo-google-business-updates-v2",
+  "name": "Google Business Updates API",
+  "platform": "seo",
+  "category": "reviews-reputation",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/seo/googleBusinessUpdatesV2",
+  "payload": "payloads/seo-google-business-updates-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/seo-google-business-updates-v2?co-from=github-ecommerce-api"
+}

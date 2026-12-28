@@ -1,0 +1,12 @@
+{
+  "slug": "tiktok-shop-detail",
+  "name": "TikTok Shop Detail API",
+  "platform": "tiktok",
+  "category": "data-cj-tiktok",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/tiktok/shopDetail",
+  "payload": "payloads/tiktok-shop-detail.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/tiktok-shop-detail?co-from=github-ecommerce-api"
+}

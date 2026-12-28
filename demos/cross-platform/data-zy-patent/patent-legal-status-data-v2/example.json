@@ -1,0 +1,12 @@
+{
+  "slug": "patent-legal-status-data-v2",
+  "name": "Patent Legal Status Data API",
+  "platform": "cross-platform",
+  "category": "data-zy-patent",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/patent/legalStatusDataV2",
+  "payload": "payloads/patent-legal-status-data-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/patent-legal-status-data-v2?co-from=github-ecommerce-api"
+}

@@ -1,0 +1,236 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "additionalProperties": true,
+          "properties": {
+            "request_id": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "data": {
+              "additionalProperties": true,
+              "properties": {
+                "items": {
+                  "anyOf": [
+                    {
+                      "nullable": true,
+                      "type": "array",
+                      "items": {
+                        "additionalProperties": true,
+                        "properties": {
+                          "id": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Livestream identity: id."
+                          },
+                          "title": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Livestream identity: title."
+                          },
+                          "room_link": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Livestream identity: room link."
+                          },
+                          "user_id": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Livestream identity: user id."
+                          },
+                          "user_nickname": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Livestream identity: user nickname."
+                          },
+                          "country_code": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Livestream identity: country code."
+                          },
+                          "most_product_category_label": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Livestream identity: most product category label."
+                          },
+                          "start_time": {
+                            "nullable": true,
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Unix timestamp in milliseconds: start time.",
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "end_time": {
+                            "nullable": true,
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Unix timestamp in milliseconds: end time.",
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "cover": {
+                            "nullable": true,
+                            "type": "object",
+                            "description": "Image object with url and thumb_url: cover."
+                          },
+                          "user_unique_id": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Host identity: user unique id."
+                          },
+                          "user_category_label": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Host identity: user category label."
+                          },
+                          "product_count": {
+                            "nullable": true,
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Livestream performance count: product count.",
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "total_sold_count": {
+                            "nullable": true,
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Livestream performance count: total sold count.",
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "total_user": {
+                            "nullable": true,
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Livestream performance count: total user.",
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "max_user_count": {
+                            "nullable": true,
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Livestream performance count: max user count.",
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "new_follow_count": {
+                            "nullable": true,
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Livestream performance count: new follow count.",
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "gmv": {
+                            "nullable": true,
+                            "type": "object",
+                            "description": "Monetary metric preserving original unit and value: gmv."
+                          },
+                          "gpm": {
+                            "nullable": true,
+                            "type": "object",
+                            "description": "Monetary metric preserving original unit and value: gpm."
+                          },
+                          "opm": {
+                            "nullable": true,
+                            "type": [
+                              "number",
+                              "string"
+                            ],
+                            "description": "Orders per thousand viewers: opm.",
+                            "pattern": "^-?[0-9]+$"
+                          }
+                        },
+                        "type": "object"
+                      }
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "total_count": {
+                  "anyOf": [
+                    {
+                      "type": [
+                        "integer",
+                        "string"
+                      ],
+                      "nullable": true,
+                      "pattern": "^-?[0-9]+$"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              },
+              "type": "object"
+            }
+          },
+          "type": "object",
+          "required": []
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

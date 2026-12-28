@@ -3,56 +3,14 @@
     "data": {
       "anyOf": [
         {
-          "required": [
-            "status",
-            "level",
-            "target",
-            "firstDate",
-            "lastDate",
-            "p75"
-          ],
+          "additionalProperties": false,
           "properties": {
-            "p75": {
-              "required": [
-                "lcpMs",
-                "inpMs",
-                "cls"
-              ],
-              "properties": {
-                "cls": {
-                  "type": [
-                    "number",
-                    "null"
-                  ],
-                  "description": "Unitless Cumulative Layout Shift p75."
-                },
-                "inpMs": {
-                  "type": [
-                    "number",
-                    "null"
-                  ],
-                  "description": "Interaction to Next Paint p75 in milliseconds."
-                },
-                "lcpMs": {
-                  "type": [
-                    "number",
-                    "null"
-                  ],
-                  "description": "Largest Contentful Paint p75 in milliseconds."
-                }
-              },
-              "additionalProperties": false,
-              "type": [
-                "object",
-                "null"
+            "status": {
+              "type": "string",
+              "enum": [
+                "AVAILABLE",
+                "NO_DATA"
               ]
-            },
-            "firstDate": {
-              "type": [
-                "string",
-                "null"
-              ],
-              "description": "Inclusive first observation date in YYYY-MM-DD."
             },
             "level": {
               "type": [
@@ -65,19 +23,53 @@
                 null
               ]
             },
-            "status": {
-              "type": "string",
-              "enum": [
-                "AVAILABLE",
-                "NO_DATA"
-              ]
-            },
-            "target": {
+            "firstDate": {
               "type": [
                 "string",
                 "null"
               ],
-              "description": "Page URL or origin that supplied the measurements."
+              "description": "Inclusive first observation date in YYYY-MM-DD."
+            },
+            "p75": {
+              "additionalProperties": false,
+              "properties": {
+                "inpMs": {
+                  "type": [
+                    "number",
+                    "null",
+                    "string"
+                  ],
+                  "description": "Interaction to Next Paint p75 in milliseconds.",
+                  "pattern": "^-?[0-9]+$"
+                },
+                "cls": {
+                  "type": [
+                    "number",
+                    "null",
+                    "string"
+                  ],
+                  "description": "Unitless Cumulative Layout Shift p75.",
+                  "pattern": "^-?[0-9]+$"
+                },
+                "lcpMs": {
+                  "type": [
+                    "number",
+                    "null",
+                    "string"
+                  ],
+                  "description": "Largest Contentful Paint p75 in milliseconds.",
+                  "pattern": "^-?[0-9]+$"
+                }
+              },
+              "required": [
+                "lcpMs",
+                "inpMs",
+                "cls"
+              ],
+              "type": [
+                "object",
+                "null"
+              ]
             },
             "lastDate": {
               "type": [
@@ -85,9 +77,23 @@
                 "null"
               ],
               "description": "Inclusive last observation date in YYYY-MM-DD."
+            },
+            "target": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "Page URL or origin that supplied the measurements."
             }
           },
-          "additionalProperties": false,
+          "required": [
+            "status",
+            "level",
+            "target",
+            "firstDate",
+            "lastDate",
+            "p75"
+          ],
           "type": "object"
         },
         {
@@ -124,6 +130,7 @@
       ]
     }
   },
+  "type": "object",
   "required": [
     "code",
     "msg",
@@ -132,6 +139,5 @@
     "time",
     "cost",
     "traceId"
-  ],
-  "type": "object"
+  ]
 }

@@ -1,0 +1,17 @@
+{
+  "data": {
+    "operation": "detail",
+    "requestConsumed": 1,
+    "value": {
+      "Title": "Example Walmart product",
+      "Price": 1,
+      "ProductId": "5169493923"
+    }
+  },
+  "code": 0,
+  "msg": null,
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
+}

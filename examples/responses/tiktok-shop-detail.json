@@ -1,0 +1,37 @@
+{
+  "data": {
+    "data": {
+      "items": [
+        {
+          "id": null,
+          "seller_id": null,
+          "shop_name": null
+        }
+      ],
+      "core": {
+        "items": [
+          {
+            "id": null,
+            "core_seller_id": null,
+            "core_region": null
+          }
+        ]
+      },
+      "channel": {
+        "items": [
+          {
+            "id": null,
+            "channel_seller_id": null,
+            "channel_seller_sold_count_for_last_30_days": null
+          }
+        ]
+      }
+    }
+  },
+  "code": 0,
+  "msg": "ok",
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
+}

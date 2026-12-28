@@ -1,0 +1,33 @@
+{
+  "data": {
+    "total": 1,
+    "storeNum": 1,
+    "stores": [
+      {
+        "storeId": "example-id",
+        "siteId": "100",
+        "logoUrl": "https://example.com/image.jpg",
+        "orderTotal": 1,
+        "orderWeek": 1,
+        "orderMonth": 1,
+        "totalRevenue": 1,
+        "weekRevenue": 1,
+        "monthRevenue": 1,
+        "rating": 4.8,
+        "reviewNum": 1,
+        "followerNum": 1,
+        "productNum": 1,
+        "categoriesCn": [],
+        "categories": [],
+        "isLocal": 0
+      }
+    ],
+    "columns": []
+  },
+  "code": 0,
+  "msg": null,
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
+}

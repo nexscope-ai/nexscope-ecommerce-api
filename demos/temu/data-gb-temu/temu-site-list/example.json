@@ -1,0 +1,12 @@
+{
+  "slug": "temu-site-list",
+  "name": "Nexscope Temu Site List API",
+  "platform": "temu",
+  "category": "data-gb-temu",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/temu/siteListV2",
+  "payload": "payloads/temu-site-list.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/temu-site-list?co-from=github-ecommerce-api"
+}

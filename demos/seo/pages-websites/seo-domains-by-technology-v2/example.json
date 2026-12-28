@@ -1,0 +1,12 @@
+{
+  "slug": "seo-domains-by-technology-v2",
+  "name": "Domains by Technology API",
+  "platform": "seo",
+  "category": "pages-websites",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/seo/domainsByTechnologyV2",
+  "payload": "payloads/seo-domains-by-technology-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/seo-domains-by-technology-v2?co-from=github-ecommerce-api"
+}

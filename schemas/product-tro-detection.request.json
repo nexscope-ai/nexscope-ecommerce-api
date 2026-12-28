@@ -1,0 +1,77 @@
+{
+  "type": "object",
+  "description": "mainProductImage is required. Provide a public image URL or a data:image/...;base64, URI; local file paths are not accepted by Run.",
+  "fields": [
+    {
+      "name": "mainProductImage",
+      "type": "string",
+      "required": true,
+      "description": "Main product image as a public URL or data:image/...;base64, URI; maximum 1,000 characters.",
+      "example": "https://example.com/product.jpg",
+      "constraints": {}
+    },
+    {
+      "name": "referenceImages",
+      "type": "array",
+      "required": false,
+      "description": "Up to 3 reference images, each a public URL or image data URI.",
+      "example": [],
+      "constraints": {}
+    },
+    {
+      "name": "otherProductImages",
+      "type": "array",
+      "required": false,
+      "description": "Up to 5 additional product images, each a public URL or image data URI.",
+      "example": [],
+      "constraints": {}
+    },
+    {
+      "name": "ipImages",
+      "type": "array",
+      "required": false,
+      "description": "Up to 3 intellectual-property evidence images, each a public URL or image data URI.",
+      "example": [],
+      "constraints": {}
+    },
+    {
+      "name": "referenceText",
+      "type": "string",
+      "required": false,
+      "description": "Similar-product text, maximum 1,000 characters.",
+      "example": "Wireless speaker",
+      "constraints": {}
+    },
+    {
+      "name": "description",
+      "type": "string",
+      "required": false,
+      "description": "Product description, preferably the title; maximum 1,000 characters.",
+      "example": "Portable wireless speaker",
+      "constraints": {}
+    },
+    {
+      "name": "ipKeywords",
+      "type": "array",
+      "required": false,
+      "description": "Up to 20 intellectual-property keywords.",
+      "example": [
+        "speaker"
+      ],
+      "constraints": {}
+    },
+    {
+      "name": "language",
+      "type": "string",
+      "required": false,
+      "description": "Legal report language: zh (default) or en; affects report only.",
+      "example": "zh",
+      "constraints": {}
+    }
+  ],
+  "example": {
+    "language": "zh",
+    "mainProductImage": "https://example.com/product.jpg"
+  },
+  "jsonSchema": null
+}

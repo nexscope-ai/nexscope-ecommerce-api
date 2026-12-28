@@ -17,4 +17,4 @@ node demos/clients/node/run.mjs demos/amazon/amazon-advertising/amazon-ads-repor
 java demos/clients/java/Run.java demos/amazon/amazon-advertising/amazon-ads-reporting
 ```
 
-Transport: **REST**. Endpoint: `https://api.nexscope.ai/api/skill-api/v1/skills/amazon-ads-reporting/run`.
+Transport: **REST**. Endpoint: `https://api.nexscope.ai/amazon/adsReporting`.

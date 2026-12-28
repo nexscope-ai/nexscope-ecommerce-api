@@ -1,0 +1,200 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "additionalProperties": true,
+          "properties": {
+            "total": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "null",
+                    "string"
+                  ],
+                  "description": "Number of returned records.",
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "columns": {
+              "anyOf": [
+                {
+                  "type": [
+                    "array",
+                    "null"
+                  ],
+                  "description": "Provider render column metadata.",
+                  "items": {}
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "title": {
+              "anyOf": [
+                {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "Provider render/source metadata."
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "Provider render/source metadata."
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sourceType": {
+              "anyOf": [
+                {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "Provider render/source metadata."
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sites": {
+              "anyOf": [
+                {
+                  "type": [
+                    "array",
+                    "null"
+                  ],
+                  "description": "Supported Temu sites.",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "regionId": {
+                        "type": [
+                          "integer",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Positive Temu region ID accepted by other endpoints.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "siteId": {
+                        "type": [
+                          "integer",
+                          "string",
+                          "null"
+                        ],
+                        "description": "Provider internal ID; do not use it as a regionId filter."
+                      },
+                      "name": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "Temu site name."
+                      },
+                      "cnName": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "Provider cnName."
+                      },
+                      "lang": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "Provider lang."
+                      },
+                      "currency": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "Provider currency."
+                      },
+                      "extraFields": {
+                        "type": [
+                          "object",
+                          "null"
+                        ],
+                        "description": "Optional provider extension fields."
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "type": "object",
+          "required": []
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

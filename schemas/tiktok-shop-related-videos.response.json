@@ -1,0 +1,186 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "additionalProperties": true,
+          "properties": {
+            "request_id": {
+              "anyOf": [
+                {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "data": {
+              "additionalProperties": true,
+              "properties": {
+                "items": {
+                  "anyOf": [
+                    {
+                      "type": [
+                        "array",
+                        "null"
+                      ],
+                      "description": "Provider business records for TikTok Shop Related Videos. Known row fields: id, tiktok_seller_detail_video_id, tiktok_seller_detail_video_desc, tiktok_seller_detail_video_play_count. Missing and null fields remain unchanged; monetary values retain their original unit and runtime type.",
+                      "items": {
+                        "additionalProperties": true,
+                        "properties": {
+                          "id": {
+                            "description": "Source-documented id; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "tiktok_seller_detail_video_id": {
+                            "description": "Source-documented tiktok_seller_detail_video_id; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "tiktok_seller_detail_video_seller_id": {
+                            "description": "Source-documented tiktok_seller_detail_video_seller_id; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "tiktok_seller_detail_video_desc": {
+                            "description": "Source-documented tiktok_seller_detail_video_desc; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "tiktok_seller_detail_share_url": {
+                            "description": "Source-documented tiktok_seller_detail_share_url; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "tiktok_seller_detail_cover_url": {
+                            "description": "Source-documented tiktok_seller_detail_cover_url; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "tiktok_seller_detail_video_launch_time": {
+                            "description": "Source-documented tiktok_seller_detail_video_launch_time; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "tiktok_seller_detail_video_duration": {
+                            "description": "Source-documented tiktok_seller_detail_video_duration; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "tiktok_seller_detail_video_play_count": {
+                            "description": "Source-documented tiktok_seller_detail_video_play_count; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "tiktok_seller_detail_video_30d_play_count": {
+                            "description": "Source-documented tiktok_seller_detail_video_30d_play_count; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "tiktok_seller_detail_video_like_count": {
+                            "description": "Source-documented tiktok_seller_detail_video_like_count; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "tiktok_seller_detail_video_comment_count": {
+                            "description": "Source-documented tiktok_seller_detail_video_comment_count; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "tiktok_seller_detail_video_engagement_rate": {
+                            "description": "Source-documented tiktok_seller_detail_video_engagement_rate; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "tiktok_seller_detail_video_30d_sold_count": {
+                            "description": "Source-documented tiktok_seller_detail_video_30d_sold_count; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "tiktok_seller_detail_video_30d_gmv": {
+                            "description": "Source-documented tiktok_seller_detail_video_30d_gmv; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "tiktok_seller_detail_is_ad": {
+                            "description": "Source-documented tiktok_seller_detail_is_ad; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "tiktok_seller_detail_is_aigc_video": {
+                            "description": "Source-documented tiktok_seller_detail_is_aigc_video; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "tiktok_seller_detail_video_ad_source": {
+                            "description": "Source-documented tiktok_seller_detail_video_ad_source; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "tiktok_seller_detail_user_id": {
+                            "description": "Source-documented tiktok_seller_detail_user_id; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "tiktok_seller_detail_user_unique_id": {
+                            "description": "Source-documented tiktok_seller_detail_user_unique_id; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "tiktok_seller_detail_user_nickname": {
+                            "description": "Source-documented tiktok_seller_detail_user_nickname; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "tiktok_seller_detail_user_avatar": {
+                            "description": "Source-documented tiktok_seller_detail_user_avatar; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "tiktok_seller_detail_follower_count": {
+                            "description": "Source-documented tiktok_seller_detail_follower_count; may be absent or null. Preserve the provider value and original monetary units."
+                          }
+                        },
+                        "type": [
+                          "object",
+                          "null"
+                        ]
+                      }
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "total_count": {
+                  "anyOf": [
+                    {
+                      "type": [
+                        "integer",
+                        "null",
+                        "string"
+                      ],
+                      "description": "Total matching records.",
+                      "pattern": "^-?[0-9]+$"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              },
+              "type": [
+                "object",
+                "null"
+              ]
+            }
+          },
+          "type": "object",
+          "required": []
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

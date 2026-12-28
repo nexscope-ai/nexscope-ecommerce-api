@@ -10,7 +10,7 @@ Category: Patent & IP Risk · Data API
 
 `POST https://api.nexscope.ai/ai/designSimilaritySearch`
 
-The existing alias `POST https://api.nexscope.ai/api/skill-api/v1/skills/design-similarity-search/run` remains supported. MCP tool name: `nexscope_design_similarity_search`.
+MCP tool name: `nexscope_design_similarity_search`.
 
 Headers: `Authorization: Bearer YOUR_API_KEY` and `Content-Type: application/json`.
 

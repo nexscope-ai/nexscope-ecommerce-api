@@ -1,0 +1,22 @@
+{
+  "data": {
+    "total": 1,
+    "data": [
+      {
+        "patentId": "patent-id",
+        "pn": "US10123456B2",
+        "citedBy3y": 1,
+        "citedBy5y": 1,
+        "citedByPatents": []
+      }
+    ],
+    "columns": [],
+    "costToken": 6000
+  },
+  "code": 0,
+  "msg": null,
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
+}

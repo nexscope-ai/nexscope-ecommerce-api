@@ -1,0 +1,12 @@
+{
+  "slug": "tiktok-creative-detail",
+  "name": "TikTok Creative Detail API",
+  "platform": "tiktok",
+  "category": "data-cj-tiktok",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/tiktok/creativeDetail",
+  "payload": "payloads/tiktok-creative-detail.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/tiktok-creative-detail?co-from=github-ecommerce-api"
+}

@@ -1,0 +1,818 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "total": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Number of data records actually returned",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "data": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Return data, ASIN summary object array (see below)",
+                  "example": [],
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "asin": {
+                        "type": "string",
+                        "description": "ASIN code. Amazon Standard Identification Number",
+                        "example": "B072MQ5BRX"
+                      },
+                      "productTitle": {
+                        "type": "string",
+                        "description": "Product title",
+                        "example": null
+                      },
+                      "productCategory": {
+                        "type": "string",
+                        "description": "Product category",
+                        "example": null
+                      },
+                      "productPrice": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Product price",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "productImageUrl": {
+                        "type": "string",
+                        "description": "Product main image URL",
+                        "example": "https://example.com/image.jpg"
+                      },
+                      "productFeatures": {
+                        "type": "array",
+                        "description": "Product feature list",
+                        "example": []
+                      },
+                      "customerRatingCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Total customer rating count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "productStarRating": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Product star rating (0-5 stars)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "productRatingScore": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Product rating score value (0-5, as displayed on Amazon page)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "isVariantProduct": {
+                        "type": "boolean",
+                        "description": "Whether it is a variant",
+                        "example": false
+                      },
+                      "recentMonthlySalesBucket": {
+                        "type": "string",
+                        "description": "Recent month sales bucket (only has value in keywordSummary path, e.g. \"300+\" or \"1,000+\")",
+                        "example": null
+                      },
+                      "isMonitored": {
+                        "type": "boolean",
+                        "description": "Whether it is being monitored",
+                        "example": false
+                      },
+                      "monitoringStartTime": {
+                        "type": "string",
+                        "description": "Product monitoring start time",
+                        "example": null
+                      },
+                      "dataPeriodStartDate": {
+                        "type": "string",
+                        "description": "Data period start date (yyyy-MM-dd)",
+                        "example": "2026-01-01"
+                      },
+                      "totalExposureScore": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Total exposure score. Composite exposure score of this product across all keywords",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalExposureScorePrev": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Previous period total exposure score",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalTrafficKeywordCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Total traffic keyword count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalTrafficKeywordCountIn": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "New incoming traffic keyword count for this period",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalTrafficKeywordCountOut": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Outgoing traffic keyword count for this period",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalTrafficKeywordCountPrev": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Previous period total traffic keyword count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "naturalSearchExposureScore": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Natural search exposure total score",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "naturalSearchExposureRatio": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Natural search exposure ratio",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "naturalSearchExposureScorePrev": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Previous period natural search exposure score",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "naturalSearchKeywordCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Natural search keyword count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "naturalSearchKeywordCountIn": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "New incoming natural search keyword count for this period",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "naturalSearchKeywordCountOut": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Outgoing natural search keyword count for this period",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "naturalSearchKeywordCountPrev": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Previous period natural search keyword count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "sponsoredProductsExposureScore": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "SP ad exposure total score",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "sponsoredProductsExposureRatio": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "SP ad exposure ratio",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "sponsoredProductsExposureScorePrev": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Previous period SP ad exposure score",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "sponsoredProductsKeywordCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "SP ad keyword count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "brandAdExposureScore": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Brand ad exposure total score",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "brandAdExposureRatio": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Brand ad exposure ratio",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "brandAdExposureScorePrev": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Previous period brand ad exposure score",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "brandAdKeywordCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Total brand ad keyword count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "topBrandAdKeywordCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Top-of-page brand ad keyword count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "bottomBrandAdKeywordCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Bottom-of-page brand ad keyword count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "videoAdExposureScore": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Video ad exposure total score",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "videoAdExposureRatio": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Video ad exposure ratio",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "videoAdExposureScorePrev": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Previous period video ad exposure score",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "videoAdKeywordCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Video ad keyword count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "amazonsChoiceExposureScore": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Amazon's Choice exposure total score",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "amazonsChoiceExposureRatio": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Amazon's Choice exposure ratio",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "amazonsChoiceExposureScorePrev": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Previous period AC exposure score",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "amazonsChoiceKeywordCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Amazon's Choice keyword count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "amazonsChoiceKeywordCountIn": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "New incoming AC keyword count for this period",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "amazonsChoiceKeywordCountOut": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Outgoing AC keyword count for this period",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "editorialRecommendationsExposureScore": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Editorial Recommendations exposure total score",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "editorialRecommendationsExposureRatio": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Editorial Recommendations exposure ratio",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "editorialRecommendationsKeywordCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Editorial Recommendations keyword count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "topRatedExposureScore": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Top Rated recommendation exposure total score",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "topRatedExposureRatio": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Top Rated recommendation exposure ratio",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "topRatedKeywordCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Top Rated recommendation keyword count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "frequentlyBoughtKeywordCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Frequently Bought recommendation keyword count (Top Rated Frequently Bought)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "recommendPositionExposureScore": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Recommendation position exposure total score",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "recommendAdExposureScore": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Recommendation position ad exposure score",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "recommendNonadExposureScore": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Recommendation position non-ad exposure score",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "nonAcRecommendExposureScore": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Non-AC recommendation position exposure score",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "recommendKeywordCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Total recommendation position keyword count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "recommendAdKeywordCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Recommendation position ad keyword count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "recommendNonadKeywordCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Recommendation position non-ad keyword count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "ppcTrafficSources": {
+                        "type": "array",
+                        "description": "PPC paid ad traffic source markers. Contains: SP ads, top brand ads, bottom brand ads, video ads",
+                        "example": []
+                      },
+                      "naturalSearchTrafficSources": {
+                        "type": "array",
+                        "description": "Natural search traffic source markers",
+                        "example": []
+                      },
+                      "amazonRecommendationSources": {
+                        "type": "array",
+                        "description": "Amazon recommendation traffic source markers. Contains: Best Seller, AC, ER, TR, TRFOB, etc.",
+                        "example": []
+                      },
+                      "promotionalDealSources": {
+                        "type": "array",
+                        "description": "Promotional deal traffic source markers. Contains: Coupon, Limited Time Deal, Lowest Price in 30 Days, etc.",
+                        "example": []
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "columns": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Render columns",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Render style",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "title": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Title",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "isParentAsin": {
+              "anyOf": [
+                {
+                  "type": "boolean",
+                  "description": "Whether the search value is a parent ASIN",
+                  "example": false
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "variantsNum": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Number of variant products with keywords",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "noKeywordVariantsNum": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Number of variant products without keywords",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costTime": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Latency (ms)",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costToken": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Tokens consumed",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sourceType": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific source platform type.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "page": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageSize": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Page size returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageItemCount": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Item count on the current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "totalPage": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total page count returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "dataSnapshotMonth": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Data snapshot month returned by the upstream provider.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [],
+          "additionalProperties": true
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "additionalProperties": true,
+          "properties": {
+            "request_id": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "data": {
+              "additionalProperties": true,
+              "properties": {
+                "items": {
+                  "anyOf": [
+                    {
+                      "nullable": true,
+                      "type": "array",
+                      "items": {
+                        "additionalProperties": true,
+                        "properties": {
+                          "id": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Creative identity and copy: id."
+                          },
+                          "video_id": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Creative identity and copy: video id."
+                          },
+                          "product_id": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Creative identity and copy: product id."
+                          },
+                          "author_uid": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Creative identity and copy: author uid."
+                          },
+                          "author_unique_id": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Creative identity and copy: author unique id."
+                          },
+                          "author_nickname": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Creative identity and copy: author nickname."
+                          },
+                          "video_desc": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Creative identity and copy: video desc."
+                          },
+                          "country_code": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Creative identity and copy: country code."
+                          },
+                          "platform": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Creative identity and copy: platform."
+                          },
+                          "follower_cnt": {
+                            "nullable": true,
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Creative audience and engagement count: follower cnt.",
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "video_play_count": {
+                            "nullable": true,
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Creative audience and engagement count: video play count.",
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "video_like_count": {
+                            "nullable": true,
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Creative audience and engagement count: video like count.",
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "video_comment_count": {
+                            "nullable": true,
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Creative audience and engagement count: video comment count.",
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "video_share_count": {
+                            "nullable": true,
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Creative audience and engagement count: video share count.",
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "video_collect_count": {
+                            "nullable": true,
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Creative audience and engagement count: video collect count.",
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "video_engagement_rate": {
+                            "nullable": true,
+                            "type": [
+                              "number",
+                              "string"
+                            ],
+                            "description": "Provider engagement ratio: video engagement rate.",
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "video_30d_gmv": {
+                            "nullable": true,
+                            "type": "object",
+                            "description": "Monetary metric with original unit and value: video 30d gmv."
+                          },
+                          "video_total_gmv": {
+                            "nullable": true,
+                            "type": "object",
+                            "description": "Monetary metric with original unit and value: video total gmv."
+                          },
+                          "video_30d_gpm": {
+                            "nullable": true,
+                            "type": "object",
+                            "description": "Monetary metric with original unit and value: video 30d gpm."
+                          },
+                          "content_tag_v2": {
+                            "description": "Provider content tag v2. The source establishes this field name; preserve its runtime JSON type and missing values."
+                          },
+                          "is_aigc_video": {
+                            "description": "Provider is aigc video. The source establishes this field name; preserve its runtime JSON type and missing values."
+                          },
+                          "user_avatar": {
+                            "description": "Provider user avatar. The source establishes this field name; preserve its runtime JSON type and missing values."
+                          },
+                          "content_intent": {
+                            "description": "Provider content intent. The source establishes this field name; preserve its runtime JSON type and missing values."
+                          },
+                          "video_duration": {
+                            "description": "Provider video duration. The source establishes this field name; preserve its runtime JSON type and missing values."
+                          },
+                          "video_date": {
+                            "description": "Provider video date. The source establishes this field name; preserve its runtime JSON type and missing values."
+                          },
+                          "video_launch_time": {
+                            "description": "Provider video launch time. The source establishes this field name; preserve its runtime JSON type and missing values."
+                          }
+                        },
+                        "type": "object"
+                      }
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "total_count": {
+                  "anyOf": [
+                    {
+                      "type": [
+                        "integer",
+                        "string"
+                      ],
+                      "nullable": true,
+                      "pattern": "^-?[0-9]+$"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              },
+              "type": "object"
+            }
+          },
+          "type": "object",
+          "required": []
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

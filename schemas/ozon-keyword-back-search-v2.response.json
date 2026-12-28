@@ -1,0 +1,554 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "total": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total record count",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "data": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Keyword back-search data (see details below)",
+                  "example": [],
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "query": {
+                        "type": "string",
+                        "description": "Keyword (original Russian)",
+                        "example": "phone case"
+                      },
+                      "queryCn": {
+                        "type": "string",
+                        "description": "Keyword Chinese translation",
+                        "example": "phone case"
+                      },
+                      "platform": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Platform: 0 Ozon, 1 Wildberries",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "searchVolume": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Monthly search volume",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "count30GrowthRate": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Monthly search growth (%, can be negative)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "productCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Product count (may be missing in some rows)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "competingProducts": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Competing product count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "sellers": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Seller count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgPrice": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average price",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "itemsViews": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Product visibility",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "viewSharing": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "View concentration (%)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "conversionSharing": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Conversion concentration (%)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "marketSpace": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Market space",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "returnCancellationRate": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Return/cancellation rate (%)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "uniqQueriesWCa": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Add-to-cart count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "ca": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Add-to-cart conversion rate (%)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "titleDensity": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Title density",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "wordCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Word count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "categories": {
+                        "type": "array",
+                        "description": "Category ID array",
+                        "example": []
+                      },
+                      "dimension": {
+                        "type": "object",
+                        "description": "Dimension object, carrying back-search-specific metrics (see below)",
+                        "example": {},
+                        "properties": {
+                          "type": {
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Search term channel: 0 organic search term, 1 ad search term",
+                            "example": 1,
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "naturalRank": {
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Organic ranking (the back-searched SKU's organic position under this term)",
+                            "example": 1,
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "exposure": {
+                            "type": [
+                              "number",
+                              "string"
+                            ],
+                            "description": "Exposure (0–1)",
+                            "example": 1,
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "conversion": {
+                            "type": [
+                              "number",
+                              "string"
+                            ],
+                            "description": "Conversion rate (0–1)",
+                            "example": 1,
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "x": {
+                            "type": "array",
+                            "description": "Position/pagination indicator, semantics opaque",
+                            "example": []
+                          }
+                        }
+                      },
+                      "products": {
+                        "type": "array",
+                        "description": "Top product data (see below)",
+                        "example": [],
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "ozonId": {
+                              "type": [
+                                "integer",
+                                "string"
+                              ],
+                              "description": "Ozon product ID",
+                              "example": 1,
+                              "pattern": "^-?[0-9]+$"
+                            },
+                            "sku": {
+                              "type": [
+                                "integer",
+                                "string"
+                              ],
+                              "description": "SKU ID",
+                              "example": 1,
+                              "pattern": "^-?[0-9]+$"
+                            },
+                            "title": {
+                              "type": "string",
+                              "description": "Product title (Russian)",
+                              "example": null
+                            },
+                            "imageUrl": {
+                              "type": "string",
+                              "description": "Main image URL",
+                              "example": "https://example.com/image.jpg"
+                            },
+                            "advert": {
+                              "type": [
+                                "integer",
+                                "string"
+                              ],
+                              "description": "Ad indicator (0/1)",
+                              "example": 1,
+                              "pattern": "^-?[0-9]+$"
+                            }
+                          }
+                        }
+                      },
+                      "id": {
+                        "type": "string",
+                        "description": "Record ID",
+                        "example": "example-id"
+                      },
+                      "categoryInfos": {
+                        "type": "array",
+                        "description": "Schema-defined category information; current supplier examples omit it",
+                        "example": [],
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "titleCn": {
+                              "type": "string",
+                              "description": "Category Chinese name",
+                              "example": null
+                            },
+                            "titleEn": {
+                              "type": "string",
+                              "description": "Category English name",
+                              "example": null
+                            },
+                            "titleRu": {
+                              "type": "string",
+                              "description": "Category Russian name",
+                              "example": null
+                            },
+                            "cnTitlePath": {
+                              "type": "string",
+                              "description": "Chinese category path",
+                              "example": null
+                            },
+                            "enTitlePath": {
+                              "type": "string",
+                              "description": "English category path",
+                              "example": null
+                            },
+                            "titlePath": {
+                              "type": "string",
+                              "description": "Russian category path",
+                              "example": null
+                            },
+                            "id": {
+                              "type": "string",
+                              "description": "Category ID",
+                              "example": "example-id"
+                            },
+                            "crossBorderSellable": {
+                              "type": "boolean",
+                              "description": "Whether cross-border sales are allowed",
+                              "example": false
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "columns": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Column definitions, elements contain {field, title, cellType, sortable, filterable}",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costTime": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "API latency (milliseconds)",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costToken": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Tokens consumed",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Response display type, e.g., tableListWorkbenches",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "title": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific response title.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sourceType": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific source platform type.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "page": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageSize": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Page size returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageItemCount": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Item count on the current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "totalPage": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total page count returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "dataSnapshotMonth": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Data snapshot month returned by the upstream provider.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [],
+          "additionalProperties": true
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

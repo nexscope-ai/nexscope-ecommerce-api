@@ -1,0 +1,44 @@
+{
+  "type": "object",
+  "description": "Request parameters documented by ecommerce.patent-title-abstract-translation.",
+  "fields": [
+    {
+      "name": "patentId",
+      "type": "string",
+      "required": false,
+      "description": "Nexscope patent IDs separated by English commas; maximum 60,000 characters",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "patentNumber",
+      "type": "string",
+      "required": false,
+      "description": "Publication numbers separated by English commas; maximum 60,000 characters",
+      "example": "CN115000000A",
+      "constraints": {}
+    },
+    {
+      "name": "replaceByRelated",
+      "type": "integer",
+      "required": false,
+      "description": "Whether to substitute with a family patent's abstract when the abstract is unavailable: 1 Yes, 0 No. Default 0",
+      "example": 0,
+      "constraints": {}
+    },
+    {
+      "name": "lang",
+      "type": "string",
+      "required": false,
+      "description": "Target translation language. Options: en (English, default), cn (Chinese), jp (Japanese). Max length: 1,000 characters",
+      "example": "en",
+      "constraints": {}
+    }
+  ],
+  "example": {
+    "lang": "en",
+    "patentNumber": "CN115000000A",
+    "replaceByRelated": 0
+  },
+  "jsonSchema": null
+}

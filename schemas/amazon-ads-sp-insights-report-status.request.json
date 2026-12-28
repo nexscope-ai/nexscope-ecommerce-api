@@ -1,18 +1,18 @@
 {
-  "required": [
-    "connectionId",
-    "reportId"
-  ],
-  "type": "object",
   "properties": {
     "connectionId": {
       "type": "integer",
       "minimum": 1
     },
     "reportId": {
-      "minLength": 1,
-      "type": "string"
+      "type": "string",
+      "minLength": 1
     }
   },
-  "additionalProperties": false
+  "additionalProperties": false,
+  "required": [
+    "connectionId",
+    "reportId"
+  ],
+  "type": "object"
 }

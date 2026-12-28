@@ -22,15 +22,22 @@
       "name": "payload",
       "type": "object",
       "required": false,
-      "description": "Documented fields for the selected operation; required by create/update operations.",
-      "example": {},
+      "description": "Documented fields for the selected operation; required by create/update operations. SP POST /list filters such as campaignIdFilter and stateFilter belong in payload as objects with non-empty include arrays of strings.",
+      "example": {
+        "maxResults": 10,
+        "campaignIdFilter": {
+          "include": [
+            "123456789"
+          ]
+        }
+      },
       "constraints": {}
     },
     {
       "name": "queryString",
       "type": "string",
       "required": false,
-      "description": "Optional operation-specific query string without a leading ?.",
+      "description": "Optional operation-specific query string without a leading ?; do not use it for SP POST /list filters.",
       "example": "",
       "constraints": {}
     },
@@ -60,9 +67,16 @@
     }
   ],
   "example": {
+    "payload": {
+      "maxResults": 10,
+      "campaignIdFilter": {
+        "include": [
+          "123456789"
+        ]
+      }
+    },
     "connectionId": 123,
-    "operationId": "ads_manager.sp.list_campaigns",
-    "payload": {}
+    "operationId": "ads_manager.sp.list_campaigns"
   },
   "jsonSchema": null
 }

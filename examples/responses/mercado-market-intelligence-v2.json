@@ -1,0 +1,21 @@
+{
+  "data": {
+    "operation": "search_categories",
+    "total": 1,
+    "data": {
+      "records": [
+        {
+          "taxonomy_code": "MLM1055",
+          "taxonomy_name": "Cell Phones"
+        }
+      ],
+      "record_count": 1
+    }
+  },
+  "code": 0,
+  "msg": null,
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
+}

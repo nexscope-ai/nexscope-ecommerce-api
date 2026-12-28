@@ -1,0 +1,12 @@
+{
+  "slug": "tiktok-new-product-rank-v2",
+  "name": "Tiktok New Product Rank API",
+  "platform": "tiktok",
+  "category": "data-et-tiktok",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/tiktok/newProductRankV2",
+  "payload": "payloads/tiktok-new-product-rank-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/tiktok-new-product-rank-v2?co-from=github-ecommerce-api"
+}

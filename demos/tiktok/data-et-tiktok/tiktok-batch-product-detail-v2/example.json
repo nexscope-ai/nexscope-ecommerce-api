@@ -1,0 +1,12 @@
+{
+  "slug": "tiktok-batch-product-detail-v2",
+  "name": "Tiktok Batch Product Detail API",
+  "platform": "tiktok",
+  "category": "data-et-tiktok",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/tiktok/batchProductDetailV2",
+  "payload": "payloads/tiktok-batch-product-detail-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/tiktok-batch-product-detail-v2?co-from=github-ecommerce-api"
+}

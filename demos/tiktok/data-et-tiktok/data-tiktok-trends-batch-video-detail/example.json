@@ -1,0 +1,12 @@
+{
+  "slug": "data-tiktok-trends-batch-video-detail",
+  "name": "TikTok Categories and Creators: batch Video Detail API",
+  "platform": "tiktok",
+  "category": "data-et-tiktok",
+  "mode": "mcp",
+  "endpoint": "https://api.nexscope.ai/api/skill-api/v1/mcp",
+  "payload": "demos/tiktok/data-et-tiktok/data-tiktok-trends-batch-video-detail/request.json",
+  "mcpToolName": "nexscope_data_tiktok_trends_batch_video_detail",
+  "source": "live API Docs",
+  "documentation": "https://www.nexscope.ai/api-docs/data-tiktok-trends-batch-video-detail?co-from=github-ecommerce-api"
+}

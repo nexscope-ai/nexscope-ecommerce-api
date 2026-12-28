@@ -1,0 +1,457 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "total": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Number of products returned (typically 1 for this endpoint)",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "products": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Product list (see product object below)",
+                  "example": [],
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "usItemId": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Internal product ID (same as the requested productId)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "productId": {
+                        "type": "string",
+                        "description": "Walmart product unique identifier (alphanumeric, e.g., \"6YBM50F6ZXAE\")",
+                        "example": "example-id"
+                      },
+                      "title": {
+                        "type": "string",
+                        "description": "Product name",
+                        "example": null
+                      },
+                      "description": {
+                        "type": "string",
+                        "description": "Product description",
+                        "example": null
+                      },
+                      "price": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Current selling price (USD)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "wasPrice": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Striketrough price (USD), may be null when no discount",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "minPrice": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Minimum price (USD)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "brand": {
+                        "type": "string",
+                        "description": "Brand name",
+                        "example": null
+                      },
+                      "rating": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Product rating (0.0-5.0)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "reviews": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Review count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "salesEstimate": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Sales estimate (units, in recent period)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "revenue": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Revenue estimate (USD)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "sellerName": {
+                        "type": "string",
+                        "description": "Seller name",
+                        "example": null
+                      },
+                      "fulfillmentType": {
+                        "type": "string",
+                        "description": "Fulfillment type: \"MARKETPLACE\" (third-party seller self-fulfilled) or \"WFS\" (Walmart Fulfillment Services)",
+                        "example": null
+                      },
+                      "productPageUrl": {
+                        "type": "string",
+                        "description": "Product page URL",
+                        "example": "https://example.com/image.jpg"
+                      },
+                      "imageUrl": {
+                        "type": "string",
+                        "description": "Product image URL (thumbnail)",
+                        "example": "https://example.com/image.jpg"
+                      },
+                      "departmentName": {
+                        "type": "string",
+                        "description": "Department name (e.g., \"Cell Phones\")",
+                        "example": null
+                      },
+                      "departmentId": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Department ID",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "listingScore": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Listing quality score",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "contentScore": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Content quality score",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "outOfStock": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Whether out of stock (0=in stock, 1=out of stock)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "sponsored": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Whether a sponsored product (0=no, 1=yes)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "isBranded": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Whether a branded product (0=no, 1=yes)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "multipleOptionsAvailable": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Whether there are variants (0=no, 1=yes)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "createdAt": {
+                        "type": "string",
+                        "description": "First indexed time by Nexscope (format: yyyy-MM-dd'T'HH:mm:ss.SSSSSS'Z')",
+                        "example": null
+                      },
+                      "updatedAt": {
+                        "type": "string",
+                        "description": "Most recent data update time (same format as above)",
+                        "example": "2026-01-01T00:00:00.000000Z"
+                      },
+                      "stats": {
+                        "type": "object",
+                        "description": "Historical statistics (only returned when includeStats=true, otherwise null. See structure below)",
+                        "example": {},
+                        "properties": {
+                          "price": {
+                            "type": "array",
+                            "description": "Historical selling price time series (sorted by date ascending). Each item is a single date-price mapping",
+                            "example": []
+                          },
+                          "sales": {
+                            "type": "array",
+                            "description": "Historical sales time series (sorted by date ascending). Each item is a single date-sales mapping",
+                            "example": []
+                          }
+                        }
+                      },
+                      "sourceType": {
+                        "type": "string",
+                        "description": "Product source platform (fixed value \"walmart\")",
+                        "example": null
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "columns": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Column definitions (metadata describing each field in products, including field, title, cellType, etc.)",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Response render type (fixed value \"productWorkbenches\")",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costTime": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "API elapsed time (milliseconds)",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costToken": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Token cost",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "title": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific response title.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sourceType": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific source platform type.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "page": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageSize": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Page size returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageItemCount": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Item count on the current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "totalPage": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total page count returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "dataSnapshotMonth": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Data snapshot month returned by the upstream provider.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [],
+          "additionalProperties": true
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

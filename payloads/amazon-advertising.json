@@ -1,5 +1,12 @@
 {
+  "payload": {
+    "maxResults": 10,
+    "campaignIdFilter": {
+      "include": [
+        "123456789"
+      ]
+    }
+  },
   "connectionId": 123,
-  "operationId": "ads_manager.sp.list_campaigns",
-  "payload": {}
+  "operationId": "ads_manager.sp.list_campaigns"
 }

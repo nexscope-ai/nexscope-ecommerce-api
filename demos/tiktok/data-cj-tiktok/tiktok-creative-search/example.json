@@ -1,0 +1,12 @@
+{
+  "slug": "tiktok-creative-search",
+  "name": "TikTok Creative Search API",
+  "platform": "tiktok",
+  "category": "data-cj-tiktok",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/tiktok/creativeSearch",
+  "payload": "payloads/tiktok-creative-search.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/tiktok-creative-search?co-from=github-ecommerce-api"
+}

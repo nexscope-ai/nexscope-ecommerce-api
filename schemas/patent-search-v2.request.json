@@ -1,0 +1,110 @@
+{
+  "type": "object",
+  "description": "Patent search parameters.",
+  "fields": [
+    {
+      "name": "queryText",
+      "type": "string",
+      "required": true,
+      "description": "Analytics query expression, at most 12,000 characters; supports TACD:, TAC:, TA: and AND/OR/NOT.",
+      "example": "TACD: virtual reality",
+      "constraints": {}
+    },
+    {
+      "name": "limit",
+      "type": "integer",
+      "required": false,
+      "description": "Number of records, 1–1000; default 10.",
+      "example": 10,
+      "constraints": {}
+    },
+    {
+      "name": "offset",
+      "type": "integer",
+      "required": false,
+      "description": "Offset, 0–19,999; limit + offset must not exceed 20,000; default 0.",
+      "example": 0,
+      "constraints": {}
+    },
+    {
+      "name": "sort",
+      "type": "array",
+      "required": false,
+      "description": "Optional sort rules. Each item requires a field and an order.",
+      "example": [],
+      "constraints": {
+        "items": {
+          "required": [
+            "field",
+            "order"
+          ],
+          "type": "object",
+          "properties": {
+            "field": {
+              "type": "string",
+              "enum": [
+                "PBDT_YEARMONTHDAY",
+                "APD_YEARMONTHDAY",
+                "ISD",
+                "SCORE"
+              ]
+            },
+            "order": {
+              "type": "string",
+              "enum": [
+                "DESC",
+                "ASC"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "stemming",
+      "type": "integer",
+      "required": false,
+      "description": "Stemming: 1 enabled, 0 disabled (default).",
+      "example": 0,
+      "constraints": {}
+    },
+    {
+      "name": "collapseType",
+      "type": "string",
+      "required": false,
+      "description": "Deduplication: ALL (default), APNO, DOCDB, INPADOC or EXTEND.",
+      "example": "ALL",
+      "constraints": {}
+    },
+    {
+      "name": "collapseBy",
+      "type": "string",
+      "required": false,
+      "description": "Deduplication sort field: APD, PBD, AUTHORITY or SCORE.",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "collapseOrder",
+      "type": "string",
+      "required": false,
+      "description": "Deduplication order: OLDEST or LATEST.",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "collapseOrderAuthority",
+      "type": "array",
+      "required": false,
+      "description": "Authority priority when collapseBy=AUTHORITY.",
+      "example": [],
+      "constraints": {}
+    }
+  ],
+  "example": {
+    "queryText": "TACD: virtual reality",
+    "limit": 10,
+    "offset": 0
+  },
+  "jsonSchema": null
+}

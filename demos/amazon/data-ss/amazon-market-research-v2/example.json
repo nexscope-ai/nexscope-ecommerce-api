@@ -1,0 +1,12 @@
+{
+  "slug": "amazon-market-research-v2",
+  "name": "Amazon Market Research API",
+  "platform": "amazon",
+  "category": "data-ss",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/amazon/marketResearchV2",
+  "payload": "payloads/amazon-market-research-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/amazon-market-research-v2?co-from=github-ecommerce-api"
+}

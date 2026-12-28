@@ -1,0 +1,12 @@
+{
+  "slug": "amazon-product-database-search-v2",
+  "name": "Amazon Product Database Search API",
+  "platform": "amazon",
+  "category": "data-kp",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/amazon/productDatabaseSearchV2",
+  "payload": "payloads/amazon-product-database-search-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/amazon-product-database-search-v2?co-from=github-ecommerce-api"
+}

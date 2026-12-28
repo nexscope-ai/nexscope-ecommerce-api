@@ -1,0 +1,539 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "total": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total number of matched products under the category",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "products": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Product list (see details below)",
+                  "example": [],
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "productId": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "SKU ID",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "title": {
+                        "type": "string",
+                        "description": "Product name (Russian)",
+                        "example": null
+                      },
+                      "brand": {
+                        "type": "string",
+                        "description": "Brand",
+                        "example": null
+                      },
+                      "brandId": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Brand ID",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "sellerName": {
+                        "type": "string",
+                        "description": "Seller name",
+                        "example": null
+                      },
+                      "sellerId": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Seller ID",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "category": {
+                        "type": "string",
+                        "description": "Category path (Russian, / separated)",
+                        "example": null
+                      },
+                      "nicheName": {
+                        "type": "string",
+                        "description": "Niche path (Russian)",
+                        "example": null
+                      },
+                      "nicheId": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Niche ID",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "country": {
+                        "type": "string",
+                        "description": "Country of sale, always RU for Ozon",
+                        "example": null
+                      },
+                      "firstDate": {
+                        "type": "string",
+                        "description": "Listing date (yyyy-MM-dd)",
+                        "example": "2026-01-01"
+                      },
+                      "imageUrl": {
+                        "type": "string",
+                        "description": "Main image URL",
+                        "example": "https://example.com/image.jpg"
+                      },
+                      "productPageUrl": {
+                        "type": "string",
+                        "description": "Product page URL",
+                        "example": "https://example.com/image.jpg"
+                      },
+                      "sourceType": {
+                        "type": "string",
+                        "description": "Data source identifier",
+                        "example": null
+                      },
+                      "price": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Current selling price",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "oldPrice": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Original price before discount",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "ozonCardPrice": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Ozon Card price",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "minPrice": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Minimum price during the statistics period",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "maxPrice": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Maximum price during the statistics period",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "averagePrice": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average price during the statistics period",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "currency": {
+                        "type": "string",
+                        "description": "Currency symbol (₽ / $ / €)",
+                        "example": null
+                      },
+                      "rating": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Rating, 0-5",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "reviewCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Number of reviews",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "balance": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Current stock (units)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "balanceFbs": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "FBS stock (seller self-ship units)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "frozenStocks": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Slow-moving stock",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "warehousesCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Number of FBO warehouses",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "isFbs": {
+                        "type": "boolean",
+                        "description": "Whether shipped via FBS",
+                        "example": false
+                      },
+                      "salesPerDay": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average daily sales (units/day)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "monthlySalesUnits": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Sales volume during the statistics period (units)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "monthlySalesRevenue": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Sales revenue during the statistics period",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "lostProfit": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Lost revenue (due to stockouts, etc.)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "daysInSite": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Days on sale (statistics period, including out-of-stock days)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "daysInStock": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Days in stock",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "turnoverDays": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Turnover days (lower is faster)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "position": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Ranking within the current query dimension (category for this endpoint)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "categoryPosition": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Ranking within the category",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "revenueSharePercent": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Revenue share of this SKU within the current query dimension, 0-100",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "columns": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Rendered column definitions",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costTime": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "API latency (milliseconds)",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costToken": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Tokens consumed",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Response type",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "title": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific response title.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sourceType": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific source platform type.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "page": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageSize": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Page size returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageItemCount": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Item count on the current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "totalPage": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total page count returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "dataSnapshotMonth": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Data snapshot month returned by the upstream provider.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [],
+          "additionalProperties": true
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

@@ -1,0 +1,608 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "total": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total record count",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "marketplace": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Site code",
+                  "example": "US"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "data": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Statistics result list (corresponds to third-party data)",
+                  "example": [],
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "marketplace": {
+                        "type": "string",
+                        "description": "Site code for this statistics row",
+                        "example": "US"
+                      },
+                      "nodeIdPath": {
+                        "type": "string",
+                        "description": "Node ID path",
+                        "example": null
+                      },
+                      "nodeLabelPath": {
+                        "type": "string",
+                        "description": "Node name path",
+                        "example": null
+                      },
+                      "nodeLabelLocale": {
+                        "type": "string",
+                        "description": "Node name translation",
+                        "example": null
+                      },
+                      "nodeLabelPathLocale": {
+                        "type": "string",
+                        "description": "Node name path translation",
+                        "example": null
+                      },
+                      "countryCode": {
+                        "type": "string",
+                        "description": "Two-letter country code",
+                        "example": null
+                      },
+                      "currency": {
+                        "type": "string",
+                        "description": "Currency type for this market",
+                        "example": null
+                      },
+                      "totalProducts": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Total product count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "products": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Sample product count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "sellers": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Seller count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "brands": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Brand count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgSellers": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average seller count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "hlProducts": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Top N Listing sample product count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgUnits": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Average monthly sales volume",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgRevenue": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average monthly sales revenue",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgPrice": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average price",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgRating": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average star rating",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgRatings": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Average review count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgRatingsCv": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Average monthly review growth count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgBsr": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Average BSR",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgProfit": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average profit margin",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgWeight": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average weight (pound)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "baseAvgWeight": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average weight (g)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgVolume": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average volume (in³)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "baseAvgVolume": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average volume (cm³)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "hlAvgUnits": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Top N Listing average monthly sales volume",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "hlAvgRevenue": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Top N Listing average monthly sales revenue",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "hlAvgPrice": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Top N Listing average price",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "hlAvgRating": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Top N Listing average star rating",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "hlAvgRatings": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Top N Listing average review count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "hlAvgRatingsCv": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Top N Listing average monthly review growth count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "hlAvgBsr": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Top N Listing average BSR",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "newProducts": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "New product count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "newProductProportion": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "New product share",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "newAvgUnits": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "New product average monthly sales volume",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "newAvgRevenue": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "New product average monthly sales revenue",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "newAvgPrice": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "New product average price",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "newAvgRating": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "New product average star rating",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "newAvgRatings": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "New product average review count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "minNewRatings": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Minimum new product review count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "maxNewRatings": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Maximum new product review count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "firstShelfDate": {
+                        "type": "string",
+                        "description": "Product first listing date",
+                        "example": "2026-01-01"
+                      },
+                      "lastShelfDate": {
+                        "type": "string",
+                        "description": "Product latest listing date",
+                        "example": "2026-01-01"
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "columns": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Render columns",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costToken": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Tokens consumed",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Render style",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "title": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific response title.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sourceType": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific source platform type.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costTime": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Execution time reported by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "page": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageSize": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Page size returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageItemCount": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Item count on the current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "totalPage": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total page count returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "dataSnapshotMonth": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Data snapshot month returned by the upstream provider.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [],
+          "additionalProperties": true
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

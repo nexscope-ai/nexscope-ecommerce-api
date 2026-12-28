@@ -11,8 +11,8 @@
         "https://example.com/product.jpg"
       ],
       "constraints": {
-        "maxItems": 2,
-        "minItems": 1
+        "minItems": 1,
+        "maxItems": 2
       }
     },
     {

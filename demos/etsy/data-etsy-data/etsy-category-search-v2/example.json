@@ -1,0 +1,12 @@
+{
+  "slug": "etsy-category-search-v2",
+  "name": "Etsy Category Search API",
+  "platform": "etsy",
+  "category": "data-etsy-data",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/etsy/categorySearchV2",
+  "payload": "payloads/etsy-category-search-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/etsy-category-search-v2?co-from=github-ecommerce-api"
+}

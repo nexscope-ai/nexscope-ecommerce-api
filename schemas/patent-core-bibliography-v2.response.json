@@ -1,0 +1,406 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "total": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Number of returned records.",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "allRecordsCount": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total matching record count.",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "data": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Bibliographic patent records.",
+                  "example": [],
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "patentId": {
+                        "type": "string",
+                        "description": "Patent ID.",
+                        "example": "patent-id"
+                      },
+                      "title": {
+                        "type": "string",
+                        "description": "Patent title.",
+                        "example": "Wireless speaker system"
+                      },
+                      "abstractContent": {
+                        "type": "string",
+                        "description": "Patent abstract.",
+                        "example": "A wireless speaker system..."
+                      },
+                      "publicationNumber": {
+                        "type": "string",
+                        "description": "Publication number.",
+                        "example": "US10123456B2"
+                      },
+                      "pn": {
+                        "type": "string",
+                        "description": "Publication or grant number.",
+                        "example": null
+                      },
+                      "country": {
+                        "type": "string",
+                        "description": "Country code.",
+                        "example": null
+                      },
+                      "publicationCountry": {
+                        "type": "string",
+                        "description": "Publication country.",
+                        "example": null
+                      },
+                      "publicationDate": {
+                        "type": "string",
+                        "description": "Publication date.",
+                        "example": null
+                      },
+                      "publicationKind": {
+                        "type": "string",
+                        "description": "Publication kind code.",
+                        "example": null
+                      },
+                      "patentType": {
+                        "type": "string",
+                        "description": "Patent type.",
+                        "example": null
+                      },
+                      "kind": {
+                        "type": "string",
+                        "description": "Patent kind code.",
+                        "example": null
+                      },
+                      "applicationNo": {
+                        "type": "string",
+                        "description": "Application number.",
+                        "example": "US15/123456"
+                      },
+                      "applicationDate": {
+                        "type": "string",
+                        "description": "Application date.",
+                        "example": null
+                      },
+                      "applicants": {
+                        "type": "array",
+                        "description": "Applicants.",
+                        "example": []
+                      },
+                      "inventors": {
+                        "type": "array",
+                        "description": "Inventors.",
+                        "example": []
+                      },
+                      "assignees": {
+                        "type": "array",
+                        "description": "Assignees.",
+                        "example": []
+                      },
+                      "assigneeAddresses": {
+                        "type": "array",
+                        "description": "Assignee addresses.",
+                        "example": []
+                      },
+                      "ipcMain": {
+                        "type": "string",
+                        "description": "Main IPC classification.",
+                        "example": null
+                      },
+                      "ipcFurther": {
+                        "type": "array",
+                        "description": "IPC classifications.",
+                        "example": []
+                      },
+                      "cpcMain": {
+                        "type": "string",
+                        "description": "Main CPC classification.",
+                        "example": null
+                      },
+                      "cpcFurther": {
+                        "type": "array",
+                        "description": "Additional CPC classifications.",
+                        "example": []
+                      },
+                      "loc": {
+                        "type": "array",
+                        "description": "LOC classifications.",
+                        "example": []
+                      },
+                      "gbc": {
+                        "type": "array",
+                        "description": "GBC classifications.",
+                        "example": []
+                      },
+                      "priorityClaims": {
+                        "type": "array",
+                        "description": "Priority claims.",
+                        "example": []
+                      },
+                      "pctApplicationNo": {
+                        "type": "string",
+                        "description": "PCT application number.",
+                        "example": null
+                      },
+                      "pctFilingDate": {
+                        "type": "string",
+                        "description": "PCT filing date.",
+                        "example": null
+                      },
+                      "pctEntryDate": {
+                        "type": "string",
+                        "description": "PCT entry date.",
+                        "example": null
+                      },
+                      "citedPatents": {
+                        "type": "array",
+                        "description": "Cited patents.",
+                        "example": []
+                      },
+                      "citedNonPatents": {
+                        "type": "array",
+                        "description": "Cited non-patent literature.",
+                        "example": []
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "columns": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Provider rendering columns.",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider render style.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costToken": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Provider-reported token cost.",
+                  "example": 6000,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "title": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific response title.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sourceType": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific source platform type.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costTime": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Execution time reported by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "page": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageSize": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Page size returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageItemCount": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Item count on the current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "totalPage": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total page count returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "dataSnapshotMonth": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Data snapshot month returned by the upstream provider.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [],
+          "additionalProperties": true
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

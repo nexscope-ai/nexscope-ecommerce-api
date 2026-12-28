@@ -122,18 +122,18 @@
     }
   ],
   "example": {
-    "reportTypeId": "spCampaigns",
-    "startDate": "2026-07-01",
-    "columns": [
-      "campaignId",
-      "impressions"
-    ],
     "endDate": "2026-07-31",
     "groupBy": [
       "campaign"
     ],
     "connectionId": 123,
-    "adProduct": "SPONSORED_PRODUCTS"
+    "adProduct": "SPONSORED_PRODUCTS",
+    "reportTypeId": "spCampaigns",
+    "startDate": "2026-07-01",
+    "columns": [
+      "campaignId",
+      "impressions"
+    ]
   },
   "jsonSchema": null
 }

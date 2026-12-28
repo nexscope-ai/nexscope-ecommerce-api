@@ -1,0 +1,12 @@
+{
+  "slug": "tiktok-live-search",
+  "name": "TikTok Live Search API",
+  "platform": "tiktok",
+  "category": "data-cj-tiktok",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/tiktok/liveSearch",
+  "payload": "payloads/tiktok-live-search.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/tiktok-live-search?co-from=github-ecommerce-api"
+}

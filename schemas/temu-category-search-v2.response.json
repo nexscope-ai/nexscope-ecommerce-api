@@ -1,0 +1,572 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "additionalProperties": true,
+          "properties": {
+            "columns": {
+              "anyOf": [
+                {
+                  "type": [
+                    "array",
+                    "null"
+                  ],
+                  "description": "Render column definitions; business records are separate.",
+                  "items": {}
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "title": {
+              "anyOf": [
+                {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "Provider render/source metadata: title."
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "Provider render/source metadata: type."
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sourceType": {
+              "anyOf": [
+                {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "Provider render/source metadata: sourceType."
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "items": {
+              "anyOf": [
+                {
+                  "type": [
+                    "array",
+                    "null"
+                  ],
+                  "description": "Returned records, including valid empty results; preserve duplicate records and unknown fields.",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "catName": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "Provider catName; preserve identifier and timestamp strings."
+                      },
+                      "thumbnail": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "Provider thumbnail; preserve identifier and timestamp strings."
+                      },
+                      "createTime": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "Provider createTime; preserve identifier and timestamp strings."
+                      },
+                      "updateTime": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "Provider updateTime; preserve identifier and timestamp strings."
+                      },
+                      "regionId": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider regionId; monetary values use the selected site's currency unless identified as supply prices.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "dsr": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider dsr; monetary values use the selected site's currency unless identified as supply prices.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalSold": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider totalSold; monetary values use the selected site's currency unless identified as supply prices.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalSales": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider totalSales; monetary values use the selected site's currency unless identified as supply prices.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgPrice": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider avgPrice; monetary values use the selected site's currency unless identified as supply prices.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "itemCount": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider itemCount; monetary values use the selected site's currency unless identified as supply prices.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "mallCount": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider mallCount; monetary values use the selected site's currency unless identified as supply prices.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "semiManagedItemCount": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider semiManagedItemCount; monetary values use the selected site's currency unless identified as supply prices.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "semiManagedMallCount": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider semiManagedMallCount; monetary values use the selected site's currency unless identified as supply prices.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "catId": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider catId; monetary values use the selected site's currency unless identified as supply prices.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "optId": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider optId; monetary values use the selected site's currency unless identified as supply prices.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "catLevel": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider catLevel; monetary values use the selected site's currency unless identified as supply prices.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "parentCatId": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider parentCatId; monetary values use the selected site's currency unless identified as supply prices.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "isLeaf": {
+                        "type": [
+                          "boolean",
+                          "null"
+                        ],
+                        "description": "Whether this category is a leaf."
+                      },
+                      "parentCatItems": {
+                        "type": [
+                          "array",
+                          "null"
+                        ],
+                        "description": "Full parent category path.",
+                        "items": {}
+                      },
+                      "daySold": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider day Sold metric; sales revenue uses site currency.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "daySoldRate": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider growth rate for day Sold.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "daySales": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider day Sales metric; sales revenue uses site currency.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "daySalesRate": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider growth rate for day Sales.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "dayItemCount": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider day ItemCount metric; sales revenue uses site currency.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "dayItemCountRate": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider growth rate for day ItemCount.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "dayMallCount": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider day MallCount metric; sales revenue uses site currency.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "dayMallCountRate": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider growth rate for day MallCount.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "weekSold": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider week Sold metric; sales revenue uses site currency.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "weekSoldRate": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider growth rate for week Sold.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "weekSales": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider week Sales metric; sales revenue uses site currency.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "weekSalesRate": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider growth rate for week Sales.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "weekItemCount": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider week ItemCount metric; sales revenue uses site currency.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "weekItemCountRate": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider growth rate for week ItemCount.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "weekMallCount": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider week MallCount metric; sales revenue uses site currency.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "weekMallCountRate": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider growth rate for week MallCount.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "monthSold": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider month Sold metric; sales revenue uses site currency.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "monthSoldRate": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider growth rate for month Sold.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "monthSales": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider month Sales metric; sales revenue uses site currency.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "monthSalesRate": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider growth rate for month Sales.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "monthItemCount": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider month ItemCount metric; sales revenue uses site currency.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "monthItemCountRate": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider growth rate for month ItemCount.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "monthMallCount": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider month MallCount metric; sales revenue uses site currency.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "monthMallCountRate": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider growth rate for month MallCount.",
+                        "pattern": "^-?[0-9]+$"
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "total": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "null",
+                    "string"
+                  ],
+                  "description": "Provider match count, possibly capped at 10000 for searches.",
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "regionId": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "null",
+                    "string"
+                  ],
+                  "description": "Region used for the query.",
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "page": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "null",
+                    "string"
+                  ],
+                  "description": "Current page.",
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "size": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "null",
+                    "string"
+                  ],
+                  "description": "Items per page.",
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "type": "object",
+          "required": []
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

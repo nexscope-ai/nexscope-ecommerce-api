@@ -1,0 +1,12 @@
+{
+  "slug": "google-ai-mode-search-v2",
+  "name": "Google AI Mode Search API",
+  "platform": "google",
+  "category": "data-google-tools",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/google/aiModeSearchV2",
+  "payload": "payloads/google-ai-mode-search-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/google-ai-mode-search-v2?co-from=github-ecommerce-api"
+}

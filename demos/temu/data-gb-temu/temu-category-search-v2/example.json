@@ -1,0 +1,12 @@
+{
+  "slug": "temu-category-search-v2",
+  "name": "Nexscope Temu Category Research API",
+  "platform": "temu",
+  "category": "data-gb-temu",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/temu/categorySearchV2",
+  "payload": "payloads/temu-category-search-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/temu-category-search-v2?co-from=github-ecommerce-api"
+}

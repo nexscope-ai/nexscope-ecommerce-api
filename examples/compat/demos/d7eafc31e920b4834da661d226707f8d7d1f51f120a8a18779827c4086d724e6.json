@@ -1,0 +1,6 @@
+{
+  "mode": "mcp",
+  "endpoint": "https://api.nexscope.ai/api/skill-api/v1/mcp",
+  "payload": "examples/compat/requests/f73b85dbf849bc3a80d92908f421265ecf7f6ddedfb9724f7b9df384812ee8a9.json",
+  "mcpToolName": "nexscope_data_et_batch_video_detail"
+}

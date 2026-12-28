@@ -17,4 +17,4 @@ node demos/clients/node/run.mjs demos/cross-platform/ai-content-generation/produ
 java demos/clients/java/Run.java demos/cross-platform/ai-content-generation/product-description-generator
 ```
 
-Transport: **REST**. Endpoint: `https://api.nexscope.ai/api/skill-api/v1/skills/product-description-generator/run`.
+Transport: **REST**. Endpoint: `https://api.nexscope.ai/product/descriptionGenerator`.

@@ -1,0 +1,46 @@
+{
+  "data": {
+    "data": {
+      "items": [
+        {
+          "id": null,
+          "ins_id": null,
+          "nickname": null
+        }
+      ],
+      "channel": {
+        "items": [
+          {
+            "channel_country_code": null,
+            "channel_ec_video_30d_avg_engagement_rate": null,
+            "channel_ec_video_30d_avg_play_count": null
+          }
+        ]
+      },
+      "portrait": {
+        "items": [
+          {
+            "id": null,
+            "portrait_age_distribution": null,
+            "portrait_follower_count": null
+          }
+        ]
+      },
+      "core": {
+        "items": [
+          {
+            "core_author_avg_engagement_rate": null,
+            "core_follower_count": null,
+            "core_product_count": null
+          }
+        ]
+      }
+    }
+  },
+  "code": 0,
+  "msg": "ok",
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
+}

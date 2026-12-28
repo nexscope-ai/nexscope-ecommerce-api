@@ -1,0 +1,550 @@
+{
+  "type": "object",
+  "description": "Request parameters documented by ecommerce.amazon-broad-product-search.",
+  "fields": [
+    {
+      "name": "chatId",
+      "type": "string",
+      "required": false,
+      "description": "Chat ID, maxLength 1000",
+      "example": "example-id",
+      "constraints": {}
+    },
+    {
+      "name": "uid",
+      "type": "string",
+      "required": false,
+      "description": "User ID, maxLength 1000",
+      "example": "example-id",
+      "constraints": {}
+    },
+    {
+      "name": "requestId",
+      "type": "string",
+      "required": false,
+      "description": "Push ID, maxLength 1000",
+      "example": "example-id",
+      "constraints": {}
+    },
+    {
+      "name": "teamId",
+      "type": "string",
+      "required": false,
+      "description": "Team ID, maxLength 1000",
+      "example": "example-id",
+      "constraints": {}
+    },
+    {
+      "name": "keyword",
+      "type": "string",
+      "required": false,
+      "description": "Search keyword; translate to the corresponding country's language whenever possible, e.g. use English keywords for the US, German keywords for Germany, etc.; maxLength 10240",
+      "example": "phone case",
+      "constraints": {}
+    },
+    {
+      "name": "matchType",
+      "type": "integer",
+      "required": false,
+      "description": "Match type: 1 = phrase match (default), 2 = fuzzy match, 3 = exact match",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "excludeKeywords",
+      "type": "string",
+      "required": false,
+      "description": "Exclude keywords; maxLength 10240",
+      "example": "phone case",
+      "constraints": {}
+    },
+    {
+      "name": "marketplace",
+      "type": "string",
+      "required": false,
+      "description": "Marketplace site code, default US. Only US, UK, DE, FR, JP, CA, IT, ES, MX, IN are allowed (must match this enum; AU, TR, and other unlisted sites are not supported)",
+      "example": "US",
+      "constraints": {}
+    },
+    {
+      "name": "nodeLabel",
+      "type": "string",
+      "required": false,
+      "description": "Amazon category name; maxLength 1000",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "nodeIdPath",
+      "type": "string",
+      "required": false,
+      "description": "Amazon category node ID; maxLength 1000",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "filterSubNode",
+      "type": "boolean",
+      "required": false,
+      "description": "Whether to filter subcategory nodes; only effective when nodeLabel or nodeIdPath has a value; pass JSON boolean true / false",
+      "example": false,
+      "constraints": {}
+    },
+    {
+      "name": "dataSnapshotMonth",
+      "type": "string",
+      "required": false,
+      "description": "Product data snapshot month, format yyyyMM (e.g. 202412 for December 2024 data snapshot), or nearly for last 30 days real-time data. Default: nearly. Used for historical analysis and period comparison; only supports existing historical snapshots, future dates are not supported; maxLength 1000",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "minPrice",
+      "type": "number",
+      "required": false,
+      "description": "Minimum price (>= 0)",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxPrice",
+      "type": "number",
+      "required": false,
+      "description": "Maximum price (>= 0)",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minProfit",
+      "type": "number",
+      "required": false,
+      "description": "Minimum gross margin, unit % (1-100)",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxProfit",
+      "type": "number",
+      "required": false,
+      "description": "Maximum gross margin, unit % (1-100)",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minRevenue",
+      "type": "number",
+      "required": false,
+      "description": "Minimum monthly sales revenue (>= 0)",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxRevenue",
+      "type": "number",
+      "required": false,
+      "description": "Maximum monthly sales revenue (>= 0)",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minFba",
+      "type": "number",
+      "required": false,
+      "description": "Minimum FBA shipping fee (>= 0)",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxFba",
+      "type": "number",
+      "required": false,
+      "description": "Maximum FBA shipping fee (>= 0)",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minUnits",
+      "type": "integer",
+      "required": false,
+      "description": "Minimum monthly sales volume (>= 0)",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxUnits",
+      "type": "integer",
+      "required": false,
+      "description": "Maximum monthly sales volume (>= 0)",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minAmzUnit",
+      "type": "integer",
+      "required": false,
+      "description": "Minimum variant last-30-day sales volume (only supported when dataSnapshotMonth is a \"last 30 days\" type query); minimum 0",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxAmzUnit",
+      "type": "integer",
+      "required": false,
+      "description": "Maximum variant last-30-day sales volume (only supported for last 30 days queries); minimum 0",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minUnitsGrowthRate",
+      "type": "number",
+      "required": false,
+      "description": "Minimum monthly sales volume growth rate, unit %",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxUnitsGrowthRate",
+      "type": "number",
+      "required": false,
+      "description": "Maximum monthly sales volume growth rate, unit %",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minBsr",
+      "type": "integer",
+      "required": false,
+      "description": "Lowest main category BSR rank",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxBsr",
+      "type": "integer",
+      "required": false,
+      "description": "Highest main category BSR rank",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minBsrGrowthRate",
+      "type": "number",
+      "required": false,
+      "description": "Minimum BSR growth rate, unit %",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxBsrGrowthRate",
+      "type": "number",
+      "required": false,
+      "description": "Maximum BSR growth rate, unit %",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minBsrGrowthCount",
+      "type": "integer",
+      "required": false,
+      "description": "Minimum BSR growth count",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxBsrGrowthCount",
+      "type": "integer",
+      "required": false,
+      "description": "Maximum main category BSR growth count",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minSubNodeBsrRank",
+      "type": "integer",
+      "required": false,
+      "description": "Lowest subcategory BSR rank (requires filterSubNode = true)",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxSubNodeBsrRank",
+      "type": "integer",
+      "required": false,
+      "description": "Highest subcategory BSR rank (requires filterSubNode = true)",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minRating",
+      "type": "number",
+      "required": false,
+      "description": "Minimum rating value (0-5)",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxRating",
+      "type": "number",
+      "required": false,
+      "description": "Maximum rating value (0-5), 3.8-4.3 is the product improvement opportunity range",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minRatings",
+      "type": "integer",
+      "required": false,
+      "description": "Minimum review count (0-10000)",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxRatings",
+      "type": "integer",
+      "required": false,
+      "description": "Maximum review count (0-10000)",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minRatingsGrowthCount",
+      "type": "integer",
+      "required": false,
+      "description": "Minimum monthly new review count (>= 0)",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxRatingsGrowthCount",
+      "type": "integer",
+      "required": false,
+      "description": "Maximum monthly new review count (>= 0)",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minListingQualityScore",
+      "type": "number",
+      "required": false,
+      "description": "Minimum Listing page quality score (>= 0)",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxListingQualityScore",
+      "type": "number",
+      "required": false,
+      "description": "Maximum Listing page quality score (>= 0)",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minVariations",
+      "type": "integer",
+      "required": false,
+      "description": "Minimum number of variations",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxVariations",
+      "type": "integer",
+      "required": false,
+      "description": "Maximum number of variations",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minWeights",
+      "type": "number",
+      "required": false,
+      "description": "Minimum weight (>= 0)",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxWeights",
+      "type": "number",
+      "required": false,
+      "description": "Maximum weight (>= 0)",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "weightUnit",
+      "type": "string",
+      "required": false,
+      "description": "Weight unit: g, kg, oz, lb. This field must be specified if the parameters include weight filtering",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "dimensionType",
+      "type": "string",
+      "required": false,
+      "description": "Package dimension type (codes vary by site, see below)",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "minSellers",
+      "type": "integer",
+      "required": false,
+      "description": "Minimum number of sellers",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxSellers",
+      "type": "integer",
+      "required": false,
+      "description": "Maximum number of sellers",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "badgeBestSeller",
+      "type": "string",
+      "required": false,
+      "description": "Best Seller badge filter: Y, N, or empty (all)",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "badgeAmazonsChoice",
+      "type": "string",
+      "required": false,
+      "description": "Amazon's Choice badge filter: Y, N, or empty (all)",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "badgeNewRelease",
+      "type": "string",
+      "required": false,
+      "description": "New Release badge filter: Y, N, or empty (all)",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "fulfillment",
+      "type": "string",
+      "required": false,
+      "description": "Fulfillment method: single select AMZ / FBA / FBM, or multi-select such as AMZ,FBA, FBA,FBM, AMZ,FBA,FBM, etc.; multiple conditions use comma separation; empty means no limit",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "showVariation",
+      "type": "string",
+      "required": false,
+      "description": "Whether to query variants: Y or N, default N",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "hideUnlistedProduct",
+      "type": "boolean",
+      "required": false,
+      "description": "Whether to hide delisted products, default true",
+      "example": false,
+      "constraints": {}
+    },
+    {
+      "name": "listedWithinLastMonths",
+      "type": "integer",
+      "required": false,
+      "description": "Time since listing (months), only allowed: 1, 3, 6, 12, 24 (must match these enum values; do not pass other integers)",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "sellerNation",
+      "type": "string",
+      "required": false,
+      "description": "Seller location code (e.g. US, CN, HK), multiple conditions comma-separated, default no limit",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "includeSellers",
+      "type": "string",
+      "required": false,
+      "description": "Include sellers; maxLength 10240",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "excludeSellers",
+      "type": "string",
+      "required": false,
+      "description": "Exclude sellers; maxLength 10240",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "includeBrands",
+      "type": "string",
+      "required": false,
+      "description": "Include brands; maxLength 10240",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "excludeBrands",
+      "type": "string",
+      "required": false,
+      "description": "Exclude brands; maxLength 10240",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "order",
+      "type": "object",
+      "required": false,
+      "description": "Optional sort configuration. When supplied, both field and desc are required. Omit to sort by total_units descending.",
+      "example": {},
+      "constraints": {}
+    },
+    {
+      "name": "order.field",
+      "type": "string",
+      "required": false,
+      "description": "Required with order. Sort field: total_units, total_amount, bsr_rank, price, rating, reviews, profit, reviews_rate, available_date, questions, total_units_growth, total_amount_growth, reviews_increasement, bsr_rank_cv, bsr_rank_cr, amz_unit. An empty string disables business-field sorting.",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "order.desc",
+      "type": "string",
+      "required": false,
+      "description": "Required with order. Use the string \"true\" for descending or \"false\" for ascending.",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "page",
+      "type": "integer",
+      "required": false,
+      "description": "Page number, starting from 1, default 1",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "size",
+      "type": "integer",
+      "required": false,
+      "description": "Results per page (10-100), default 20. page * size must not exceed 2000.",
+      "example": 20,
+      "constraints": {}
+    }
+  ],
+  "example": {
+    "size": 20,
+    "keyword": "phone case",
+    "matchType": 1,
+    "marketplace": "US",
+    "page": 1
+  },
+  "jsonSchema": null
+}

@@ -6,41 +6,37 @@ Generate ecommerce videos with the seedance-2-0 model.
 
 Category: Video Generation Models · Creative API
 
-Generate a video with Seedance 2.0 using a primary image, up to 9 reference images, or a reference video. The model is fixed by this API, so videoType must not be supplied in the request.
-
 ## Endpoint
 
-`POST https://api.nexscope.ai/api/skill-api/v1/skills/seedance-2-0-video-generation/run`
+MCP tool: `nexscope_seedance_2_0_video_generation`
 
-Headers: `Authorization: Bearer YOUR_API_KEY` and `Content-Type: application/json`.
+`POST https://api.nexscope.ai/creative/seedance20VideoGeneration`
 
-Execution: asynchronous; submission returns a task ID. Follow [task polling](../calling-apis.md#asynchronous-creative-apis).
+Send `Authorization: Bearer YOUR_API_KEY` and `Content-Type: application/json`.
 
-Creative API access requires an active subscription; trial credits do not enable API key access.
+Use the returned task ID to check the result without submitting another request.
 
-Task result: `GET https://api.nexscope.ai/api/skill-api/v1/skills/seedance-2-0-video-generation/tasks/{taskId}`
+`GET https://api.nexscope.ai/creative/seedance20VideoGeneration/tasks/{taskId}`
 
 ## Request parameters
+
+[Complete request definition](../../schemas/seedance-2-0-video-generation.request.json)
 
 | Name | Type | Required | Description | Constraints |
 |---|---|---|---|---|
 | `videoTime` | integer | Yes | Video duration in seconds. Supported values: 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15. | {"allowedValues": [4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]} |
-| `prompt` | string | Yes | Video generation prompt describing motion, subject consistency, camera movement, and the ecommerce scene. Maximum 2000 characters. | {"maxLength": 2000} |
-| `promptOptimizer` | boolean | No | Whether Nexscope should optimize the video prompt before generation. Defaults to false. | {} |
-| `isPro` | boolean | No | Whether to use the model's professional generation mode when supported. Defaults to false. | {} |
+| `prompt` | string | Yes | Video generation prompt describing motion, subject consistency, camera movement, and the ecommerce scene. Maximum 10000 characters. | {"maxLength": 10000} |
+| `promptOptimizer` | boolean | No | Whether Nexscope should optimize the video prompt before generation. Defaults to false. |  |
+| `isPro` | boolean | No | Whether to use the model's professional generation mode when supported. Defaults to false. |  |
 | `resolution` | string | No | Output resolution. Supported values: 480p, 720p, 1080p. | {"allowedValues": ["480p", "720p", "1080p"]} |
-| `imageUrl` | string | No | Public URL of a first-frame or primary reference image. Each image must be between 300 and 6000 pixels in both width and height. | {} |
-| `imageList` | array | No | Public reference image URLs. Provide 1 to 9 images. Each image must be between 300 and 6000 pixels in both width and height. | {"maxItems": 9, "minItems": 1} |
+| `imageUrl` | string | No | Public URL of a first-frame or primary reference image. Each image must be between 300 and 6000 pixels in both width and height. |  |
+| `imageList` | array | No | Public reference image URLs. Provide 1 to 9 images. Each image must be between 300 and 6000 pixels in both width and height. | {"minItems": 1, "maxItems": 9} |
 | `video` | array | No | Optional public reference-video URL list. Reference-video mode cannot be combined with image references or a final-frame image. | {"minItems": 1, "conflictsWith": ["imageUrl", "imageList", "lastFrameImageUrl"]} |
-| `aspectRatio` | string | No | Target video aspect ratio supported by this model. Supported values: 16:9, 4:3, 1:1, 3:4, 9:16, 21:9, adaptive. | {"allowedValues": ["16:9", "4:3", "1:1", "3:4", "9:16", "21:9", "adaptive"]} |
+| `audio` | array | No | Optional mp3/wav reference audio URLs, <=15 MB each. Seedance 2.0: up to 3 clips, each 2..15s and total <=15s; requires image/video. Seedance 2.5: up to 10 clips, each 2..30s and total <=30s; audio-only allowed. | {"conflictsWith": ["lastFrameImageUrl"], "maxItems": 3} |
+| `aspectRatio` | string | No | Target video aspect ratio supported by this model. Supported values: 16:9, 4:3, 1:1, 3:4, 9:16, 21:9. | {"allowedValues": ["16:9", "4:3", "1:1", "3:4", "9:16", "21:9"]} |
+| `voice` | boolean | No | Whether to generate an audio track. Defaults to true. | {"default": true} |
 
-The table summarizes the published fields. Consult the full request definition for nested objects, alternatives, and conditional requirements.
-
-### Alternative required fields
-
-- Add at least one reference using imageUrl, imageList, or video. Fields: `imageUrl`, `imageList`, `video`.
-
-### Media constraints
+### Asset upload constraints
 
 ```json
 [
@@ -93,20 +89,41 @@ The table summarizes the published fields. Consult the full request definition f
     "maxHeightPixels": null,
     "minAspectRatio": null,
     "maxAspectRatio": null
+  },
+  {
+    "fieldName": "audio",
+    "mediaKind": "audio",
+    "acceptedContentTypes": [
+      "audio/mpeg",
+      "audio/wav",
+      "audio/x-wav"
+    ],
+    "maxFileSizeBytes": "15728640",
+    "maxFiles": 3,
+    "minWidthPixels": null,
+    "maxWidthPixels": null,
+    "minHeightPixels": null,
+    "maxHeightPixels": null,
+    "minAspectRatio": null,
+    "maxAspectRatio": null
   }
 ]
 ```
 
 ## Call this API
 
-Run these commands from the repository root after [setting your API key](../../README.md#1-get-and-configure-your-api-key). Copy the sample to a separate file and replace illustrative URLs, IDs, search terms, and required values before submitting. Sample responses are documentation fixtures, not live results.
+Replace illustrative values and review the payload before submitting. Running without `--dry-run` may consume credits or change account data.
 
 ```bash
 cp payloads/seedance-2-0-video-generation.json request.json
-# Edit request.json for your inputs.
-bash examples/curl/run.sh seedance-2-0-video-generation request.json
-# Or: node examples/javascript/run.mjs seedance-2-0-video-generation request.json
-# Or: python3 examples/python/run.py seedance-2-0-video-generation request.json
+python3 examples/python/run.py seedance-2-0-video-generation request.json --dry-run
+node examples/javascript/run.mjs seedance-2-0-video-generation request.json --dry-run
+```
+
+Check an existing task with the same account.
+
+```bash
+python3 examples/python/run.py seedance-2-0-video-generation --task TASK_ID --dry-run
 ```
 
 ### Published request example
@@ -122,29 +139,22 @@ bash examples/curl/run.sh seedance-2-0-video-generation request.json
 
 ## Response
 
-Follow the response envelope and field paths in the current official API reference linked above. HTTP 200 alone does not establish business success; when the response includes `code`, check that it is `0` before reading `data`. For asynchronous APIs, distinguish the submission receipt from the final task result and follow the documented task polling contract. The response example below is a historical definition-service fixture; it has not been reconciled with the current HTTP response envelope and must not be used to infer top-level field paths.
+[Complete response definition](../../schemas/seedance-2-0-video-generation.response.json) · [Response example](../../examples/responses/seedance-2-0-video-generation.json)
 
-### Published response example
+Check the outer `code` for success before using `data`. Check the task status and any item-level errors before taking further action. Keep the request trace when reporting errors.
 
 ```json
 {
-  "taskId": "6b3f1c61-1b7d-4a59-8a7d-3b23e4b0c9e2",
-  "status": "PENDING",
-  "message": "The task has been created. Use taskId to query the result."
+  "data": {
+    "taskId": "example-task",
+    "status": "PENDING",
+    "result": null
+  },
+  "code": 0,
+  "msg": null,
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
 }
 ```
-
-## Full definitions
-
-- [Request definition](../../schemas/seedance-2-0-video-generation.request.json) — field-descriptors
-- [Response definition](../../schemas/seedance-2-0-video-generation.response.json) — field-descriptors
-- [Editable request sample](../../payloads/seedance-2-0-video-generation.json)
-- [Response fixture](../../examples/responses/seedance-2-0-video-generation.json)
-
-Some source definitions use field descriptors rather than JSON Schema; these are preserved and labeled rather than presented as strict validation schemas.
-
-## MCP
-
-Tool name: `nexscope_seedance_2_0_video_generation`. See [MCP integration](../calling-apis.md#mcp).
-
-Source retrieved: 2026-09-10. See [source and validation notes](../source-notes.md).

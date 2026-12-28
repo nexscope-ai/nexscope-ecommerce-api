@@ -1,0 +1,377 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "data": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Shop rank list (rank) or 1-element detail array (detail)",
+                  "example": [],
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "rank": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Rank position (1 is highest)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "shop_name": {
+                        "type": "string",
+                        "description": "Shop name",
+                        "example": null
+                      },
+                      "shop_id": {
+                        "type": "string",
+                        "description": "Shop unique ID (string, to avoid large integer precision loss)",
+                        "example": "example-id"
+                      },
+                      "shop_type": {
+                        "type": "string",
+                        "description": "Shop type (e.g., BRAND)",
+                        "example": null
+                      },
+                      "revenue": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Total revenue / GMV (in the requested currency)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "sales_volumn": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Sales volume (note the field is spelled volumn)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "on_sell_product_count": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Products currently on sale",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "unit_price": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Unit price (in the requested currency)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "revenue_growth_rate": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Revenue growth rate (%, can be positive or negative)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "self_promotion_revenue": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Self-operated/self-promoted revenue",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "affiliate_revenue": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Affiliate distribution revenue",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "shopping_mall_revenue": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Mall revenue",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "seller_type": {
+                        "type": "string",
+                        "description": "Shop/seller type (e.g., BRAND) -- detail uses seller_type, not shop_type",
+                        "example": null
+                      },
+                      "region": {
+                        "type": "string",
+                        "description": "Region/market (e.g., US)",
+                        "example": "US"
+                      },
+                      "product_number": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Products currently on sale",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "self_account_revenue": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Self-operated/self-broadcast revenue -- detail uses self_account_revenue, not self_promotion_revenue",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "shoppingmall_revenue": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Mall revenue (note: no underscore between shopping and mall)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "creator_number": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Creator collaborations",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "video_number": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Associated video count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "live_number": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Associated livestream count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costToken": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Tokens consumed for this call, fixed at 14000",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific render or payload type.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "title": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific response title.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sourceType": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific source platform type.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costTime": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Execution time reported by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "page": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageSize": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Page size returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageItemCount": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Item count on the current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "totalPage": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total page count returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "dataSnapshotMonth": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Data snapshot month returned by the upstream provider.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [],
+          "additionalProperties": true
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

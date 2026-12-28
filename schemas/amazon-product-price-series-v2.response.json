@@ -1,0 +1,380 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "asin": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "ASIN",
+                  "example": "B072MQ5BRX"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "buyboxPrice": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Buy Box price (time=timestamp, value=Buy Box price)",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "price": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Price (time=timestamp, value=price)",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "priceList": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "List/strikethrough price (time=timestamp, value=list price)",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "priceDeal": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Deal price (time=timestamp, value=deal price)",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pricePrime": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Prime price (time=timestamp, value=Prime price)",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "priceFba": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "FBA price (time=timestamp, value=FBA price)",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "priceFbm": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "FBM price (time=timestamp, value=FBM price)",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "priceCoupon": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Coupon price (time=timestamp, value=coupon price)",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "bsrMain": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Main category BSR, each element contains categoryName (category name) and points (time=timestamp, value=ranking)",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "bsrSub": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Subcategory BSR, each element contains categoryName (category name) and points (time=timestamp, value=ranking)",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sellerCount": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Seller count (time=timestamp, value=seller count)",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "rating": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Rating (time=timestamp, value=rating)",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "ratingCount": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Rating count (time=timestamp, value=rating count)",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "monthlySold": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Child ASIN sales (time=timestamp, value=sales units)",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costToken": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Token consumption",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific render or payload type.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "title": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific response title.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sourceType": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific source platform type.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costTime": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Execution time reported by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "page": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageSize": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Page size returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageItemCount": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Item count on the current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "totalPage": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total page count returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "dataSnapshotMonth": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Data snapshot month returned by the upstream provider.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [],
+          "additionalProperties": true
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

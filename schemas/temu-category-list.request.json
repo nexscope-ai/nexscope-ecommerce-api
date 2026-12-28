@@ -1,0 +1,10 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "parentCatId": {
+      "type": "integer",
+      "minimum": 0
+    }
+  },
+  "type": "object"
+}

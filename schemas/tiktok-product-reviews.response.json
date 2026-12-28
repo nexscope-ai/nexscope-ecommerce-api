@@ -1,0 +1,153 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "additionalProperties": true,
+          "properties": {
+            "request_id": {
+              "anyOf": [
+                {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "data": {
+              "additionalProperties": true,
+              "properties": {
+                "items": {
+                  "anyOf": [
+                    {
+                      "type": [
+                        "array",
+                        "null"
+                      ],
+                      "description": "Provider business records for TikTok Product Reviews. Known row fields: review_id. Missing and null fields remain unchanged; monetary values retain their original unit and runtime type.",
+                      "items": {
+                        "additionalProperties": true,
+                        "properties": {
+                          "review_id": {
+                            "description": "Source-documented review_id; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "review_text": {
+                            "description": "Source-documented review_text; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "rating": {
+                            "description": "Source-documented rating; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "create_time": {
+                            "description": "Source-documented create_time; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "publish_time": {
+                            "description": "Source-documented publish_time; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "user_id": {
+                            "description": "Source-documented user_id; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "user_unique_id": {
+                            "description": "Source-documented user_unique_id; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "user_nickname": {
+                            "description": "Source-documented user_nickname; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "user_avatar": {
+                            "description": "Source-documented user_avatar; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "review_images": {
+                            "description": "Source-documented review_images; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "review_videos": {
+                            "description": "Source-documented review_videos; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "sku_info": {
+                            "description": "Source-documented sku_info; may be absent or null. Preserve the provider value and original monetary units."
+                          }
+                        },
+                        "type": [
+                          "object",
+                          "null"
+                        ]
+                      }
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "total_count": {
+                  "anyOf": [
+                    {
+                      "type": [
+                        "integer",
+                        "null",
+                        "string"
+                      ],
+                      "description": "Total matching records.",
+                      "pattern": "^-?[0-9]+$"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              },
+              "type": [
+                "object",
+                "null"
+              ]
+            }
+          },
+          "type": "object",
+          "required": []
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

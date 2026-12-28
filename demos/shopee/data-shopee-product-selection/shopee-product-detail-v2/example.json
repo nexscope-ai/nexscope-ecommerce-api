@@ -1,0 +1,12 @@
+{
+  "slug": "shopee-product-detail-v2",
+  "name": "Shopee Product Detail API",
+  "platform": "shopee",
+  "category": "data-shopee-product-selection",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/shopee/productDetailV2",
+  "payload": "payloads/shopee-product-detail-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/shopee-product-detail-v2?co-from=github-ecommerce-api"
+}

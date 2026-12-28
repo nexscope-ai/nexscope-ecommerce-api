@@ -1,0 +1,227 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "boundingBoxCount": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Number of test results",
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "radarResult": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Radar detection results"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "total": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Number of records",
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "data": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Test result list (see element fields below for details)",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "image": {
+                        "type": "string",
+                        "description": "Matching trademark image address"
+                      },
+                      "boundingBox": {
+                        "type": "string",
+                        "description": "YOLO coordinates, comma separated"
+                      },
+                      "subRadarResult": {
+                        "type": "string",
+                        "description": "Sub-radar detection results"
+                      },
+                      "applicationNumber": {
+                        "type": "string",
+                        "description": "Application number"
+                      },
+                      "niceClassName": {
+                        "type": "string",
+                        "description": "Nice classification names, comma separated"
+                      },
+                      "applicantName": {
+                        "type": "string",
+                        "description": "Rights holders, separated by commas"
+                      },
+                      "tradeMarkStatus": {
+                        "type": "string",
+                        "description": "Trademark status, enumeration value is `DEL`, `ended`, `registered`, `act`, `pend`, `filed` or empty string"
+                      },
+                      "niceClass": {
+                        "type": "array",
+                        "description": "Nice classification details",
+                        "items": {}
+                      },
+                      "similarity": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Similarity (0 to 1, higher values are more similar)",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "registrationNumber": {
+                        "type": "string",
+                        "description": "Registration number"
+                      },
+                      "registrationOfficeCode": {
+                        "type": "string",
+                        "description": "Trademark Acceptance Office"
+                      },
+                      "registrationDate": {
+                        "type": "string",
+                        "description": "Registration date"
+                      },
+                      "bid": {
+                        "type": "string",
+                        "description": "logo"
+                      },
+                      "trademarkName": {
+                        "type": "string",
+                        "description": "Text brand name in image"
+                      },
+                      "applicationDate": {
+                        "type": "string",
+                        "description": "Application date"
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "detectId": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Detection ID"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "columns": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Rendered column definitions",
+                  "items": {}
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costToken": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Consume token",
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Rendering style"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "additionalProperties": true,
+          "required": []
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

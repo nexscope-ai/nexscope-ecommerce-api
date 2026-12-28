@@ -1,15 +1,15 @@
 {
+  "properties": {
+    "url": {
+      "maxLength": 2048,
+      "description": "A public HTTP or HTTPS page URL up to 2,048 characters.",
+      "minLength": 1,
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
   "required": [
     "url"
   ],
-  "additionalProperties": false,
-  "properties": {
-    "url": {
-      "description": "A public HTTP or HTTPS page URL up to 2,048 characters.",
-      "maxLength": 2048,
-      "type": "string",
-      "minLength": 1
-    }
-  },
   "type": "object"
 }

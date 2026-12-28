@@ -1,0 +1,12 @@
+{
+  "slug": "utility-patent-detector-v2",
+  "name": "Utility Patent Detector API",
+  "platform": "cross-platform",
+  "category": "data-rg-ip-detection",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/tools/utilityPatentDetectorV2",
+  "payload": "payloads/utility-patent-detector-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/utility-patent-detector-v2?co-from=github-ecommerce-api"
+}

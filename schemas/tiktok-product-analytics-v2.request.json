@@ -1,0 +1,159 @@
+{
+  "type": "object",
+  "description": "Request parameters documented by ecommerce.tiktok-product-analytics.",
+  "fields": [
+    {
+      "name": "region",
+      "type": "string",
+      "required": false,
+      "description": "TikTok Shop market region code, e.g., US. If not specified, defaults to the server default (usually US)",
+      "example": "US",
+      "constraints": {}
+    },
+    {
+      "name": "dateRange",
+      "type": "string",
+      "required": false,
+      "description": "Relative date range, e.g., last7Day, last30Day",
+      "example": "last30Day",
+      "constraints": {}
+    },
+    {
+      "name": "currency",
+      "type": "string",
+      "required": false,
+      "description": "Currency code, e.g., USD",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "language",
+      "type": "string",
+      "required": false,
+      "description": "Return language, e.g., zh-CN, en-US",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "sortField",
+      "type": "object",
+      "required": false,
+      "description": "Sort specification object; omitted to use default ranking",
+      "example": {},
+      "constraints": {}
+    },
+    {
+      "name": "category_ids",
+      "type": "array",
+      "required": false,
+      "description": "Category ID list filter",
+      "example": [],
+      "constraints": {}
+    },
+    {
+      "name": "shop_id",
+      "type": "string",
+      "required": false,
+      "description": "Shop ID filter",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "creator_id",
+      "type": "string",
+      "required": false,
+      "description": "Creator ID filter",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "video_id",
+      "type": "string",
+      "required": false,
+      "description": "Return products associated with the specified video",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "livestream_id",
+      "type": "string",
+      "required": false,
+      "description": "Return products associated with the specified livestream",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "revenue_range",
+      "type": "string",
+      "required": false,
+      "description": "Revenue / GMV range filter",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "is_affiliate",
+      "type": "string",
+      "required": false,
+      "description": "Affiliate filter: PUBLIC_PLAN or NON_AFFILIATE",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "commission_rate",
+      "type": "number",
+      "required": false,
+      "description": "Affiliate commission rate, e.g. 0.15",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "is_tts_product",
+      "type": "integer",
+      "required": false,
+      "description": "Fully managed product filter: 1 or 0",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "unit_price_range",
+      "type": "string",
+      "required": false,
+      "description": "Product unit-price range filter",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "pageNumber",
+      "type": "integer",
+      "required": false,
+      "description": "Page number, range 1-5",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "pageSize",
+      "type": "integer",
+      "required": false,
+      "description": "Items per page, range 5-100",
+      "example": 10,
+      "constraints": {}
+    },
+    {
+      "name": "productId",
+      "type": "string",
+      "required": false,
+      "description": "TikTok product ID, e.g., 1729508370969629931 (string format, to avoid large integer precision loss), obtainable from the product_id in the product rank response",
+      "example": "1732505564636812173",
+      "constraints": {}
+    }
+  ],
+  "example": {
+    "pageNumber": 1,
+    "productId": "1732505564636812173",
+    "pageSize": 10,
+    "dateRange": "last30Day",
+    "sortField": {},
+    "region": "US"
+  },
+  "jsonSchema": null
+}

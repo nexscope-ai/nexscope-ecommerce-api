@@ -1,0 +1,12 @@
+{
+  "slug": "tiktok-live-detail",
+  "name": "TikTok Live Detail API",
+  "platform": "tiktok",
+  "category": "data-cj-tiktok",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/tiktok/liveDetail",
+  "payload": "payloads/tiktok-live-detail.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/tiktok-live-detail?co-from=github-ecommerce-api"
+}

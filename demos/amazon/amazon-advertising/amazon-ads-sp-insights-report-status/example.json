@@ -4,7 +4,7 @@
   "platform": "amazon",
   "category": "amazon-advertising",
   "mode": "rest",
-  "endpoint": "https://api.nexscope.ai/api/skill-api/v1/skills/amazon-ads-sp-insights-report-status/run",
+  "endpoint": "https://api.nexscope.ai/amazon/adsSpInsightsReportStatus",
   "payload": "payloads/amazon-ads-sp-insights-report-status.json",
   "mcpToolName": null,
   "source": "repository catalog",

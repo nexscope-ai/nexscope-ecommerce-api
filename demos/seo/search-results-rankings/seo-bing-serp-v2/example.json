@@ -1,0 +1,12 @@
+{
+  "slug": "seo-bing-serp-v2",
+  "name": "BING Organic SERP API",
+  "platform": "seo",
+  "category": "search-results-rankings",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/seo/bingSerpV2",
+  "payload": "payloads/seo-bing-serp-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/seo-bing-serp-v2?co-from=github-ecommerce-api"
+}

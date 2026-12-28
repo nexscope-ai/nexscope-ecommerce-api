@@ -1,0 +1,12 @@
+{
+  "slug": "tiktok-shop-analytics-v2",
+  "name": "Tiktok Shop Analytics API",
+  "platform": "tiktok",
+  "category": "data-kd-tiktok",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/tiktok/shopAnalyticsV2",
+  "payload": "payloads/tiktok-shop-analytics-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/tiktok-shop-analytics-v2?co-from=github-ecommerce-api"
+}

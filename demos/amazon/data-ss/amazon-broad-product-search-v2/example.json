@@ -1,0 +1,12 @@
+{
+  "slug": "amazon-broad-product-search-v2",
+  "name": "Amazon Broad Product Search API",
+  "platform": "amazon",
+  "category": "data-ss",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/amazon/broadProductSearchV2",
+  "payload": "payloads/amazon-broad-product-search-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/amazon-broad-product-search-v2?co-from=github-ecommerce-api"
+}

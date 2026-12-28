@@ -20,10 +20,10 @@
       "name": "prompt",
       "type": "string",
       "required": true,
-      "description": "Video generation prompt describing motion, subject consistency, camera movement, and the ecommerce scene. Maximum 2000 characters.",
+      "description": "Video generation prompt describing motion, subject consistency, camera movement, and the ecommerce scene. Maximum 10000 characters.",
       "example": "Keep the product consistent while the camera slowly orbits and highlights material details.",
       "constraints": {
-        "maxLength": 2000
+        "maxLength": 10000
       }
     },
     {

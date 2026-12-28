@@ -1,0 +1,21 @@
+{
+  "data": {
+    "total": 1,
+    "categories": [
+      {
+        "id": "example-id",
+        "categoryId": "example-id",
+        "parentId": "example-id",
+        "level": 1,
+        "isDeleted": 1,
+        "hasChildren": false
+      }
+    ]
+  },
+  "code": 0,
+  "msg": null,
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
+}

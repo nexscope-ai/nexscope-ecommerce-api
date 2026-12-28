@@ -1,0 +1,797 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "query": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "description": "Normalized query in matches mode.",
+                  "example": {}
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "matches": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Ranked matches in matches mode.",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "caveats": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Provider-derived estimate limits in matches mode.",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "total": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total rows",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "totalCount": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total count",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "perPage": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Items per page",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "currentPage": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Current page",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Rendering style",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sourceType": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Source type",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "columns": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Column definitions used for rendering",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costToken": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Tokens consumed",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "products": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Product list; see the product fields below",
+                  "example": [],
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "asin": {
+                        "type": "string",
+                        "description": "ASIN",
+                        "example": "B072MQ5BRX"
+                      },
+                      "title": {
+                        "type": "string",
+                        "description": "Product title",
+                        "example": null
+                      },
+                      "imageUrl": {
+                        "type": "string",
+                        "description": "Image URL",
+                        "example": "https://example.com/image.jpg"
+                      },
+                      "asinUrl": {
+                        "type": "string",
+                        "description": "Amazon ASIN detail URL",
+                        "example": "https://www.amazon.com/dp/B072MQ5BRX"
+                      },
+                      "price": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Current price in the marketplace currency",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "oldPrice": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "List price",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "currency": {
+                        "type": "string",
+                        "description": "Currency",
+                        "example": null
+                      },
+                      "rating": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Current rating from 0.0 to 5.0",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "ratings": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Rating count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "brand": {
+                        "type": "string",
+                        "description": "Brand",
+                        "example": null
+                      },
+                      "sourceType": {
+                        "type": "string",
+                        "description": "Product source type",
+                        "example": null
+                      },
+                      "salesRank": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Sales rank from Nexscope",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "salesRank30": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Average sales rank over the past 30 days from Nexscope",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "salesRank90": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Average sales rank over the past 90 days from Nexscope",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "salesRank180": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Average sales rank over the past 180 days from Nexscope",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "monthlySalesUnits": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Monthly units sold from Nexscope",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "monthlySalesRevenue": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Monthly sales revenue from Nexscope",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "monthlySalesUnits1MonthAgo": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Monthly units sold 1 month ago, from Nexscope",
+                        "example": null,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "monthlySalesUnits2MonthsAgo": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Monthly units sold 2 months ago, from Nexscope",
+                        "example": null,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "monthlySalesUnits3MonthsAgo": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Monthly units sold 3 months ago, from Nexscope",
+                        "example": null,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "monthlySalesUnits4MonthsAgo": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Monthly units sold 4 months ago, from Nexscope",
+                        "example": null,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "monthlySalesUnits5MonthsAgo": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Monthly units sold 5 months ago, from Nexscope",
+                        "example": null,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "monthlySalesUnits6MonthsAgo": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Monthly units sold 6 months ago, from Nexscope",
+                        "example": null,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "monthlySalesUnits7MonthsAgo": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Monthly units sold 7 months ago, from Nexscope",
+                        "example": null,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "monthlySalesUnits8MonthsAgo": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Monthly units sold 8 months ago, from Nexscope",
+                        "example": null,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "monthlySalesUnits9MonthsAgo": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Monthly units sold 9 months ago, from Nexscope",
+                        "example": null,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "monthlySalesUnits10MonthsAgo": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Monthly units sold 10 months ago, from Nexscope",
+                        "example": null,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "monthlySalesUnits11MonthsAgo": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Monthly units sold 11 months ago, from Nexscope",
+                        "example": null,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "monthlySalesUnits12MonthsAgo": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Monthly units sold 12 months ago, from Nexscope",
+                        "example": null,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "reviewCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Review count from Nexscope",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "fbaFees": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "FBA fulfillment fee in the marketplace currency from Nexscope",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "profit": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Profit margin percentage from Nexscope; for example, 25.5 means 25.5%",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "referralFeePercentage": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Referral fee percentage from Nexscope",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "fulfillment": {
+                        "type": "string",
+                        "description": "Fulfillment method from Nexscope: AMZ, FBA, or FBM",
+                        "example": null
+                      },
+                      "primePrice": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Prime price from Nexscope",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "buyBoxSellerId": {
+                        "type": "string",
+                        "description": "Buy Box seller ID from Nexscope",
+                        "example": "example-id"
+                      },
+                      "sellerNum": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Seller count from Nexscope",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "variationNum": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Variation count from Nexscope",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "parentAsin": {
+                        "type": "string",
+                        "description": "Parent ASIN from Nexscope",
+                        "example": "B072MQ5BRX"
+                      },
+                      "availableDate": {
+                        "type": "string",
+                        "description": "Listing date from Nexscope in yyyy-MM-dd HH:mm:ss format",
+                        "example": "2026-01-01"
+                      },
+                      "lastUpdate": {
+                        "type": "string",
+                        "description": "Last update time from Nexscope in yyyy-MM-dd HH:mm:ss format",
+                        "example": "2026-01-01"
+                      },
+                      "manufacturer": {
+                        "type": "string",
+                        "description": "Manufacturer from Nexscope",
+                        "example": null
+                      },
+                      "model": {
+                        "type": "string",
+                        "description": "Model from Nexscope",
+                        "example": null
+                      },
+                      "color": {
+                        "type": "string",
+                        "description": "Color from Nexscope",
+                        "example": null
+                      },
+                      "material": {
+                        "type": "string",
+                        "description": "Primary materials used in the product construction, from Nexscope",
+                        "example": null
+                      },
+                      "weight": {
+                        "type": "string",
+                        "description": "Weight in grams from Nexscope",
+                        "example": null
+                      },
+                      "dimension": {
+                        "type": "string",
+                        "description": "Dimensions from Nexscope",
+                        "example": null
+                      },
+                      "itemLength": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Product length in millimeters from Nexscope; 0 or -1 when unavailable",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "itemWidth": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Product width in millimeters from Nexscope; 0 or -1 when unavailable",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "itemHeight": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Product height in millimeters from Nexscope; 0 or -1 when unavailable",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "packageLength": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Package length in millimeters from Nexscope",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "packageWidth": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Package width in millimeters from Nexscope",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "packageHeight": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Package height in millimeters from Nexscope",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "packageWeight": {
+                        "type": "string",
+                        "description": "Package weight in grams from Nexscope",
+                        "example": null
+                      },
+                      "packageDimensions": {
+                        "type": "string",
+                        "description": "Package dimensions from Nexscope",
+                        "example": null
+                      },
+                      "packageQuantity": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Number of items in the package from Nexscope; 0 or -1 when unavailable",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "dimensionsType": {
+                        "type": "string",
+                        "description": "Dimension type from Nexscope",
+                        "example": null
+                      },
+                      "categoryTree": {
+                        "type": "string",
+                        "description": "Category tree from Nexscope",
+                        "example": null
+                      },
+                      "categoryTreeId": {
+                        "type": "string",
+                        "description": "Category tree ID from Nexscope",
+                        "example": "example-id"
+                      },
+                      "rootCategory": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Root category ID from Nexscope",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "isAdultProduct": {
+                        "type": "boolean",
+                        "description": "Whether the product is classified as adult content by Nexscope",
+                        "example": false
+                      },
+                      "isHazmat": {
+                        "type": "boolean",
+                        "description": "Whether the product is classified as hazardous by Nexscope",
+                        "example": false
+                      },
+                      "urlSlug": {
+                        "type": "string",
+                        "description": "URL slug from Nexscope",
+                        "example": null
+                      },
+                      "productImageUrls": {
+                        "type": "array",
+                        "description": "Product image URLs from Nexscope",
+                        "example": []
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "title": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific response title.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costTime": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Execution time reported by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "page": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageSize": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Page size returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageItemCount": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Item count on the current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "totalPage": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total page count returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "dataSnapshotMonth": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Data snapshot month returned by the upstream provider.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [],
+          "additionalProperties": true
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

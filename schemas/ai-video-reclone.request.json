@@ -24,7 +24,7 @@
       "name": "videoType",
       "type": "string",
       "required": true,
-      "description": "Video model. Supported values: seedance-2-0, seedance-2-0-fast, seedance-2-0-mini, seedance-2-5, or happyhorse-v2.",
+      "description": "Video model. Supported values: seedance-2-0, seedance-2-0-fast, seedance-2-0-mini, seedance-2-5, happyhorse-v2, or happywan.",
       "example": "seedance-2-0-fast",
       "constraints": {}
     },
@@ -32,23 +32,37 @@
       "name": "videoTime",
       "type": "integer",
       "required": false,
-      "description": "Optional target video duration in seconds. Seedance 2.0, Fast, Mini, and HappyHorse V2 support any integer from 5 through 15; Seedance 2.5 supports 5, 10, 15, 20, 25, or 30.",
+      "description": "Optional target video duration in seconds. Seedance 2.0, Fast, Mini, and HappyHorse V2 support any integer from 5 through 15; Seedance 2.5 supports 5, 10, 15, 20, 25, or 30; HappyWan supports 5, 10, 15, 20, 25, 30, 35, 40, or 45.",
       "example": 10,
       "constraints": {
+        "allowedValues": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          20,
+          25,
+          30,
+          35,
+          40,
+          45
+        ],
         "allowedValuesBy": {
           "videoType": {
-            "seedance-2-0": [
+            "seedance-2-5": [
               5,
-              6,
-              7,
-              8,
-              9,
               10,
-              11,
-              12,
-              13,
-              14,
-              15
+              15,
+              20,
+              25,
+              30
             ],
             "seedance-2-0-mini": [
               5,
@@ -89,32 +103,32 @@
               14,
               15
             ],
-            "seedance-2-5": [
+            "happywan": [
               5,
               10,
               15,
               20,
               25,
-              30
+              30,
+              35,
+              40,
+              45
+            ],
+            "seedance-2-0": [
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
             ]
           }
-        },
-        "allowedValues": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          12,
-          13,
-          14,
-          15,
-          20,
-          25,
-          30
-        ]
+        }
       }
     },
     {

@@ -1,0 +1,12 @@
+{
+  "slug": "temu-store-source-query-v2",
+  "name": "Temu Store Source Query API",
+  "platform": "temu",
+  "category": "data-temu-data",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/temu/storeSourceQueryV2",
+  "payload": "payloads/temu-store-source-query-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/temu-store-source-query-v2?co-from=github-ecommerce-api"
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "amazon-product-discovery-v2",
+  "name": "Amazon Product Discovery API",
+  "platform": "amazon",
+  "category": "data-jm",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/amazon/productDiscoveryV2",
+  "payload": "payloads/amazon-product-discovery-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/amazon-product-discovery-v2?co-from=github-ecommerce-api"
+}

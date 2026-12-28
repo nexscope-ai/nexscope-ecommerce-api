@@ -1,0 +1,354 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "success": {
+              "anyOf": [
+                {
+                  "type": "boolean",
+                  "description": "Whether the query succeeded",
+                  "example": false
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "tables": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Result data array, each element containing data (data rows), columns (column definitions), name (Sheet name)",
+                  "example": [],
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "data": {
+                        "type": "array",
+                        "description": "Query result rows; actual columns vary with the query",
+                        "example": [],
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "searchTerm": {
+                              "type": "string",
+                              "description": "Consumer search term",
+                              "example": null
+                            },
+                            "reportStartDate": {
+                              "type": "string",
+                              "description": "Start date of the reporting week",
+                              "example": null
+                            },
+                            "region": {
+                              "type": "string",
+                              "description": "Amazon marketplace code",
+                              "example": null
+                            },
+                            "searchFrequencyRank": {
+                              "type": [
+                                "integer",
+                                "null",
+                                "string"
+                              ],
+                              "description": "Search frequency rank; lower values indicate higher popularity",
+                              "example": null,
+                              "pattern": "^-?[0-9]+$"
+                            },
+                            "clickedAsin": {
+                              "type": "string",
+                              "description": "ASIN of the clicked product",
+                              "example": null
+                            },
+                            "clickedItemName": {
+                              "type": "string",
+                              "description": "Name of the clicked product",
+                              "example": null
+                            },
+                            "clickShareRank": {
+                              "type": [
+                                "integer",
+                                "null",
+                                "string"
+                              ],
+                              "description": "Click share rank of this ASIN for the search term",
+                              "example": null,
+                              "pattern": "^-?[0-9]+$"
+                            },
+                            "clickShare": {
+                              "type": [
+                                "number",
+                                "null",
+                                "string"
+                              ],
+                              "description": "Click share for this ASIN, from 0 to 1",
+                              "example": null,
+                              "pattern": "^-?[0-9]+$"
+                            },
+                            "conversionShare": {
+                              "type": [
+                                "number",
+                                "null",
+                                "string"
+                              ],
+                              "description": "Conversion share for this ASIN, from 0 to 1",
+                              "example": null,
+                              "pattern": "^-?[0-9]+$"
+                            }
+                          }
+                        }
+                      },
+                      "columns": {
+                        "type": "array",
+                        "description": "Result column definitions",
+                        "example": []
+                      },
+                      "name": {
+                        "type": "string",
+                        "description": "Sheet name",
+                        "example": null
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "total": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total result count",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "downloadUrl": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "When createDownloadUrl is true, returns the CSV file URL",
+                  "example": "https://example.com/image.jpg"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "downloadNote": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Download-related note",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costTime": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Latency (ms)",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costToken": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Tokens consumed",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific render or payload type.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "title": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific response title.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sourceType": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific source platform type.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "page": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageSize": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Page size returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageItemCount": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Item count on the current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "totalPage": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total page count returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "dataSnapshotMonth": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Data snapshot month returned by the upstream provider.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [],
+          "additionalProperties": true
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

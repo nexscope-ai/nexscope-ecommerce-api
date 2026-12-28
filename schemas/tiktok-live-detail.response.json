@@ -1,0 +1,313 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "additionalProperties": true,
+          "properties": {
+            "request_id": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "data": {
+              "additionalProperties": true,
+              "properties": {
+                "items": {
+                  "anyOf": [
+                    {
+                      "nullable": true,
+                      "type": "array",
+                      "items": {
+                        "additionalProperties": true,
+                        "properties": {
+                          "id": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Livestream identity: id."
+                          },
+                          "title": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Livestream identity: title."
+                          },
+                          "room_link": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Livestream identity: room link."
+                          },
+                          "user_id": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Livestream identity: user id."
+                          },
+                          "user_nickname": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Livestream identity: user nickname."
+                          },
+                          "country_code": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Livestream identity: country code."
+                          },
+                          "most_product_category_label": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Livestream identity: most product category label."
+                          },
+                          "start_time": {
+                            "nullable": true,
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Unix timestamp in milliseconds: start time.",
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "end_time": {
+                            "nullable": true,
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Unix timestamp in milliseconds: end time.",
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "cover": {
+                            "nullable": true,
+                            "type": "object",
+                            "description": "Image object with url and thumb_url: cover."
+                          },
+                          "user_avatar": {
+                            "nullable": true,
+                            "type": "object",
+                            "description": "Host avatar with url and thumb_url: user avatar."
+                          },
+                          "user_follower_count": {
+                            "nullable": true,
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Host historical count: user follower count.",
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "user_live_count": {
+                            "nullable": true,
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Host historical count: user live count.",
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "user_avg_audience_count": {
+                            "nullable": true,
+                            "type": [
+                              "number",
+                              "string"
+                            ],
+                            "description": "Host historical average audience: user avg audience count.",
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "user_avg_max_audience_count": {
+                            "nullable": true,
+                            "type": [
+                              "number",
+                              "string"
+                            ],
+                            "description": "Host historical average audience: user avg max audience count.",
+                            "pattern": "^-?[0-9]+$"
+                          }
+                        },
+                        "type": "object"
+                      }
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "core": {
+                  "properties": {
+                    "items": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "items": {
+                            "additionalProperties": true,
+                            "properties": {
+                              "id": {
+                                "type": "string",
+                                "nullable": true,
+                                "description": "Core livestream identifier: id."
+                              },
+                              "core_room_id": {
+                                "type": "string",
+                                "nullable": true,
+                                "description": "Core livestream identifier: core room id."
+                              },
+                              "core_country_code": {
+                                "type": "string",
+                                "nullable": true,
+                                "description": "Core livestream identifier: core country code."
+                              },
+                              "core_gmv": {
+                                "type": "object",
+                                "nullable": true,
+                                "description": "Monetary metric with original unit and value: core gmv."
+                              },
+                              "core_gpm": {
+                                "type": "object",
+                                "nullable": true,
+                                "description": "Monetary metric with original unit and value: core gpm."
+                              },
+                              "core_avg_price": {
+                                "type": "object",
+                                "nullable": true,
+                                "description": "Monetary metric with original unit and value: core avg price."
+                              },
+                              "core_product_count": {
+                                "type": [
+                                  "integer",
+                                  "string"
+                                ],
+                                "nullable": true,
+                                "description": "Core livestream performance count: core product count.",
+                                "pattern": "^-?[0-9]+$"
+                              },
+                              "core_sold_product_id_count": {
+                                "type": [
+                                  "integer",
+                                  "string"
+                                ],
+                                "nullable": true,
+                                "description": "Core livestream performance count: core sold product id count.",
+                                "pattern": "^-?[0-9]+$"
+                              },
+                              "core_total_sold_count": {
+                                "type": [
+                                  "integer",
+                                  "string"
+                                ],
+                                "nullable": true,
+                                "description": "Core livestream performance count: core total sold count.",
+                                "pattern": "^-?[0-9]+$"
+                              },
+                              "core_total_user": {
+                                "type": [
+                                  "integer",
+                                  "string"
+                                ],
+                                "nullable": true,
+                                "description": "Core livestream performance count: core total user.",
+                                "pattern": "^-?[0-9]+$"
+                              },
+                              "core_max_user_count": {
+                                "type": [
+                                  "integer",
+                                  "string"
+                                ],
+                                "nullable": true,
+                                "description": "Core livestream performance count: core max user count.",
+                                "pattern": "^-?[0-9]+$"
+                              },
+                              "core_new_follow_count": {
+                                "type": [
+                                  "integer",
+                                  "string"
+                                ],
+                                "nullable": true,
+                                "description": "Core livestream performance count: core new follow count.",
+                                "pattern": "^-?[0-9]+$"
+                              },
+                              "core_avg_online_viewer": {
+                                "type": [
+                                  "number",
+                                  "string"
+                                ],
+                                "nullable": true,
+                                "description": "Average online audience: core avg online viewer.",
+                                "pattern": "^-?[0-9]+$"
+                              },
+                              "core_follower_conversion_rate": {
+                                "type": [
+                                  "number",
+                                  "string"
+                                ],
+                                "nullable": true,
+                                "description": "Decimal follower conversion ratio: core follower conversion rate.",
+                                "pattern": "^-?[0-9]+$"
+                              }
+                            },
+                            "type": "object"
+                          }
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    }
+                  },
+                  "additionalProperties": true,
+                  "nullable": true,
+                  "type": "object"
+                }
+              },
+              "type": "object"
+            }
+          },
+          "type": "object",
+          "required": []
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

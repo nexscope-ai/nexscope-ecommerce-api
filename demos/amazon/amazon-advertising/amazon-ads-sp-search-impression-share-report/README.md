@@ -17,4 +17,4 @@ node demos/clients/node/run.mjs demos/amazon/amazon-advertising/amazon-ads-sp-se
 java demos/clients/java/Run.java demos/amazon/amazon-advertising/amazon-ads-sp-search-impression-share-report
 ```
 
-Transport: **REST**. Endpoint: `https://api.nexscope.ai/api/skill-api/v1/skills/amazon-ads-sp-search-impression-share-report/run`.
+Transport: **REST**. Endpoint: `https://api.nexscope.ai/amazon/adsSpSearchImpressionShareReport`.

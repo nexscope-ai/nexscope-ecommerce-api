@@ -1,0 +1,45 @@
+{
+  "type": "object",
+  "description": "Request parameters documented by ecommerce.ozon-product-detail.",
+  "fields": [
+    {
+      "name": "productId",
+      "type": "integer|string",
+      "required": true,
+      "description": "One Ozon product SKU as an integer or string; arrays and productIds are not accepted",
+      "example": 1786874757,
+      "constraints": {}
+    },
+    {
+      "name": "startDate",
+      "type": "string",
+      "required": false,
+      "description": "Statistics start date, format YYYY-MM-DD; latest is yesterday",
+      "example": "2025-03-01",
+      "constraints": {}
+    },
+    {
+      "name": "endDate",
+      "type": "string",
+      "required": false,
+      "description": "Statistics end date, format YYYY-MM-DD; latest is yesterday",
+      "example": "2025-03-31",
+      "constraints": {}
+    },
+    {
+      "name": "includeFbs",
+      "type": "boolean",
+      "required": false,
+      "description": "Whether to include FBS data for the requested SKU",
+      "example": false,
+      "constraints": {}
+    }
+  ],
+  "example": {
+    "includeFbs": false,
+    "startDate": "2025-03-01",
+    "endDate": "2025-03-31",
+    "productId": 1786874757
+  },
+  "jsonSchema": null
+}

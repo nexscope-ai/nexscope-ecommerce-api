@@ -1,0 +1,6 @@
+{
+  "mode": "mcp",
+  "endpoint": "https://api.nexscope.ai/api/skill-api/v1/mcp",
+  "payload": "examples/compat/requests/2d44e5738fff94ae9a57e4b73501deabc21e59a75fa596e04e7692374995a339.json",
+  "mcpToolName": "nexscope_data_kd_video_rank"
+}

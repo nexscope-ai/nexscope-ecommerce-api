@@ -1,0 +1,12 @@
+{
+  "slug": "shopify-store-query-v2",
+  "name": "Shopify Store Query API",
+  "platform": "shopify",
+  "category": "data-shopify-data",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/shopify/storeQueryV2",
+  "payload": "payloads/shopify-store-query-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/shopify-store-query-v2?co-from=github-ecommerce-api"
+}

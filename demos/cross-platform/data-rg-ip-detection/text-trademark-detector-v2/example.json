@@ -1,0 +1,12 @@
+{
+  "slug": "text-trademark-detector-v2",
+  "name": "Text Trademark Detector API",
+  "platform": "cross-platform",
+  "category": "data-rg-ip-detection",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/tools/textTrademarkDetectorV2",
+  "payload": "payloads/text-trademark-detector-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/text-trademark-detector-v2?co-from=github-ecommerce-api"
+}

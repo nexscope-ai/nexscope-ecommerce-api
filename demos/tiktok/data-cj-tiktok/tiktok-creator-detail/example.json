@@ -1,0 +1,12 @@
+{
+  "slug": "tiktok-creator-detail",
+  "name": "TikTok Creator Detail API",
+  "platform": "tiktok",
+  "category": "data-cj-tiktok",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/tiktok/creatorDetail",
+  "payload": "payloads/tiktok-creator-detail.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/tiktok-creator-detail?co-from=github-ecommerce-api"
+}

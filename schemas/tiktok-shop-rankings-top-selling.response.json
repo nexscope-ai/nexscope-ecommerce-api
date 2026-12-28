@@ -1,0 +1,171 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "additionalProperties": true,
+          "properties": {
+            "request_id": {
+              "anyOf": [
+                {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "data": {
+              "additionalProperties": true,
+              "properties": {
+                "items": {
+                  "anyOf": [
+                    {
+                      "type": [
+                        "array",
+                        "null"
+                      ],
+                      "description": "Provider business records for TikTok Shop Top Selling. Known row fields: id, seller_id, shop_name, region, shop_rating, interval_sold_count, interval_gmv, interval_total_gmv. Missing and null fields remain unchanged; monetary values retain their original unit and runtime type.",
+                      "items": {
+                        "additionalProperties": true,
+                        "properties": {
+                          "id": {
+                            "description": "Source-documented id; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "seller_id": {
+                            "description": "Source-documented seller_id; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "shop_name": {
+                            "description": "Source-documented shop_name; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "region": {
+                            "description": "Source-documented region; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "shop_rating": {
+                            "description": "Source-documented shop_rating; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "shop_product_count": {
+                            "description": "Source-documented shop_product_count; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "seller_main_category": {
+                            "description": "Source-documented seller_main_category; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "seller_business_info": {
+                            "description": "Source-documented seller_business_info; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "seller_avatar": {
+                            "description": "Source-documented seller_avatar; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "biz_type": {
+                            "description": "Source-documented biz_type; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "interval_sold_count": {
+                            "description": "Source-documented interval_sold_count; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "interval_total_sold_count": {
+                            "description": "Source-documented interval_total_sold_count; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "interval_sold_count_growth_rate": {
+                            "description": "Source-documented interval_sold_count_growth_rate; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "interval_gmv": {
+                            "description": "Source-documented interval_gmv; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "interval_total_gmv": {
+                            "description": "Source-documented interval_total_gmv; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "interval_gmv_pop_growth_rate": {
+                            "description": "Source-documented interval_gmv_pop_growth_rate; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "interval_related_creator_count": {
+                            "description": "Source-documented interval_related_creator_count; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "interval_total_related_creator_count": {
+                            "description": "Source-documented interval_total_related_creator_count; may be absent or null. Preserve the provider value and original monetary units."
+                          }
+                        },
+                        "type": [
+                          "object",
+                          "null"
+                        ]
+                      }
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "total_count": {
+                  "anyOf": [
+                    {
+                      "type": [
+                        "integer",
+                        "null",
+                        "string"
+                      ],
+                      "description": "Total matching records.",
+                      "pattern": "^-?[0-9]+$"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              },
+              "type": [
+                "object",
+                "null"
+              ]
+            }
+          },
+          "type": "object",
+          "required": []
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

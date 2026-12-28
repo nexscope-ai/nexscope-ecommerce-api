@@ -1,0 +1,44 @@
+{
+  "type": "object",
+  "properties": {
+    "productTitle": {
+      "type": "string",
+      "description": "Product title, maximum 1000 characters",
+      "maxLength": 1000,
+      "minLength": 1,
+      "pattern": "^[\\s\\S]*\\S[\\s\\S]*$"
+    },
+    "productDescription": {
+      "type": "string",
+      "description": "Product description, max 1000 characters",
+      "maxLength": 1000,
+      "minLength": 1,
+      "pattern": "^[\\s\\S]*\\S[\\s\\S]*$"
+    },
+    "region": {
+      "type": "string",
+      "description": "Target market. Currently only US is supported.",
+      "default": "US",
+      "maxLength": 1000,
+      "minLength": 1,
+      "pattern": "^[\\s\\S]*\\S[\\s\\S]*$",
+      "enum": [
+        "US"
+      ]
+    },
+    "topNumber": {
+      "type": "integer",
+      "description": "Recall quantity, range 10-200",
+      "default": 100,
+      "minimum": 10,
+      "maximum": 200
+    }
+  },
+  "required": [
+    "productTitle",
+    "productDescription",
+    "region",
+    "topNumber"
+  ],
+  "additionalProperties": true
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "detection-patent-design",
+  "name": "Nexscope Detection Patent Design API",
+  "platform": "cross-platform",
+  "category": "data-rg-ip-detection",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/tools/detectionPatentDesign",
+  "payload": "payloads/detection-patent-design.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/detection-patent-design?co-from=github-ecommerce-api"
+}

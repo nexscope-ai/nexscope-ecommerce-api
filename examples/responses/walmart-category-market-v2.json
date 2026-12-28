@@ -1,0 +1,18 @@
+{
+  "data": {
+    "operation": "searchByName",
+    "requestConsumed": 1,
+    "value": [
+      {
+        "CategoryName": "Personal Care",
+        "NodeId": "100_1005862"
+      }
+    ]
+  },
+  "code": 0,
+  "msg": null,
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
+}

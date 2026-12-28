@@ -1,0 +1,12 @@
+{
+  "slug": "temu-keyword-search",
+  "name": "Nexscope Temu Keyword Research API",
+  "platform": "temu",
+  "category": "data-gb-temu",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/temu/keywordSearchV2",
+  "payload": "payloads/temu-keyword-search.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/temu-keyword-search?co-from=github-ecommerce-api"
+}

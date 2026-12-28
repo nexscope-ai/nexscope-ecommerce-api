@@ -1,0 +1,583 @@
+{
+  "type": "object",
+  "description": "Request parameters documented by ecommerce.amazon-market-research.",
+  "fields": [
+    {
+      "name": "marketplace",
+      "type": "string",
+      "required": true,
+      "description": "Site code, see [marketplace](#marketplace-options)",
+      "example": "US",
+      "constraints": {}
+    },
+    {
+      "name": "nodeIdPath",
+      "type": "string",
+      "required": false,
+      "description": "Category node ID path, e.g. 172282:281407",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "departmentKeyword",
+      "type": "string",
+      "required": false,
+      "description": "Category keyword path, e.g. Electronics:Accessories & Supplies",
+      "example": "phone case",
+      "constraints": {}
+    },
+    {
+      "name": "sellerLocation",
+      "type": "string",
+      "required": false,
+      "description": "Seller location, multiple values comma-separated; see Nexscope table 1.3 for values",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "newProduct",
+      "type": "integer",
+      "required": false,
+      "description": "New product definition (months)",
+      "example": 3,
+      "constraints": {}
+    },
+    {
+      "name": "topNum",
+      "type": "integer",
+      "required": false,
+      "description": "Top Listing count",
+      "example": 10,
+      "constraints": {}
+    },
+    {
+      "name": "month",
+      "type": "string",
+      "required": false,
+      "description": "Filter date: nearly or yyyyMM",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "page",
+      "type": "integer",
+      "required": false,
+      "description": "Page number, starting from 1",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "size",
+      "type": "integer",
+      "required": false,
+      "description": "Results per page",
+      "example": 50,
+      "constraints": {}
+    },
+    {
+      "name": "orderField",
+      "type": "string",
+      "required": false,
+      "description": "Sort field, see [orderField](#orderfield-options)",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "orderDesc",
+      "type": "boolean",
+      "required": false,
+      "description": "true descending, false ascending",
+      "example": false,
+      "constraints": {}
+    },
+    {
+      "name": "minAvgRevenue",
+      "type": "number",
+      "required": false,
+      "description": "Minimum / maximum average monthly sales revenue",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxAvgRevenue",
+      "type": "number",
+      "required": false,
+      "description": "Minimum / maximum average monthly sales revenue",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minAvgUnits",
+      "type": "integer",
+      "required": false,
+      "description": "Minimum / maximum average monthly sales volume",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxAvgUnits",
+      "type": "integer",
+      "required": false,
+      "description": "Minimum / maximum average monthly sales volume",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minGoodsCount",
+      "type": "integer",
+      "required": false,
+      "description": "Minimum / maximum product count",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxGoodsCount",
+      "type": "integer",
+      "required": false,
+      "description": "Minimum / maximum product count",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minSellers",
+      "type": "integer",
+      "required": false,
+      "description": "Minimum / maximum seller count",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxSellers",
+      "type": "integer",
+      "required": false,
+      "description": "Minimum / maximum seller count",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minBrands",
+      "type": "integer",
+      "required": false,
+      "description": "Minimum / maximum brand count",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxBrands",
+      "type": "integer",
+      "required": false,
+      "description": "Minimum / maximum brand count",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minAvgSellers",
+      "type": "number",
+      "required": false,
+      "description": "Minimum / maximum average seller count",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxAvgSellers",
+      "type": "number",
+      "required": false,
+      "description": "Minimum / maximum average seller count",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minGoodsCrn",
+      "type": "number",
+      "required": false,
+      "description": "Minimum / maximum product concentration (decimal 0-1)",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxGoodsCrn",
+      "type": "number",
+      "required": false,
+      "description": "Minimum / maximum product concentration (decimal 0-1)",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minSellerCrn",
+      "type": "number",
+      "required": false,
+      "description": "Minimum / maximum seller concentration (decimal 0-1)",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxSellerCrn",
+      "type": "number",
+      "required": false,
+      "description": "Minimum / maximum seller concentration (decimal 0-1)",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minBrandCrn",
+      "type": "number",
+      "required": false,
+      "description": "Minimum / maximum brand concentration (decimal 0-1)",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxBrandCrn",
+      "type": "number",
+      "required": false,
+      "description": "Minimum / maximum brand concentration (decimal 0-1)",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minAmazonSelfProportion",
+      "type": "number",
+      "required": false,
+      "description": "Minimum / maximum Amazon self-operated share (decimal 0-1)",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxAmazonSelfProportion",
+      "type": "number",
+      "required": false,
+      "description": "Minimum / maximum Amazon self-operated share (decimal 0-1)",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minFbaProportion",
+      "type": "number",
+      "required": false,
+      "description": "Minimum / maximum FBA share (decimal 0-1)",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxFbaProportion",
+      "type": "number",
+      "required": false,
+      "description": "Minimum / maximum FBA share (decimal 0-1)",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minFbmProportion",
+      "type": "number",
+      "required": false,
+      "description": "Minimum / maximum FBM share (decimal 0-1)",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxFbmProportion",
+      "type": "number",
+      "required": false,
+      "description": "Minimum / maximum FBM share (decimal 0-1)",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minEbcProportion",
+      "type": "number",
+      "required": false,
+      "description": "Minimum / maximum A+ share (decimal 0-1)",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxEbcProportion",
+      "type": "number",
+      "required": false,
+      "description": "Minimum / maximum A+ share (decimal 0-1)",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minNewProportion",
+      "type": "number",
+      "required": false,
+      "description": "Minimum / maximum new product share (scale may differ from other ratio fields; refer to tool schema / actual network behavior)",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxNewProportion",
+      "type": "number",
+      "required": false,
+      "description": "Minimum / maximum new product share (scale may differ from other ratio fields; refer to tool schema / actual network behavior)",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minAvgPrice",
+      "type": "number",
+      "required": false,
+      "description": "Minimum / maximum average price",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxAvgPrice",
+      "type": "number",
+      "required": false,
+      "description": "Minimum / maximum average price",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minAvgRating",
+      "type": "number",
+      "required": false,
+      "description": "Minimum / maximum average rating value",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxAvgRating",
+      "type": "number",
+      "required": false,
+      "description": "Minimum / maximum average rating value",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minAvgRatings",
+      "type": "integer",
+      "required": false,
+      "description": "Minimum / maximum average review count",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxAvgRatings",
+      "type": "integer",
+      "required": false,
+      "description": "Minimum / maximum average review count",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minAvgProfit",
+      "type": "number",
+      "required": false,
+      "description": "Minimum / maximum average gross margin (input N means N%, 0-100)",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxAvgProfit",
+      "type": "number",
+      "required": false,
+      "description": "Minimum / maximum average gross margin (input N means N%, 0-100)",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minAvgBsr",
+      "type": "integer",
+      "required": false,
+      "description": "Minimum / maximum average BSR rank",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxAvgBsr",
+      "type": "integer",
+      "required": false,
+      "description": "Minimum / maximum average BSR rank",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minNewCount",
+      "type": "integer",
+      "required": false,
+      "description": "Minimum / maximum new product count",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxNewCount",
+      "type": "integer",
+      "required": false,
+      "description": "Minimum / maximum new product count",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minNewAvgPrice",
+      "type": "number",
+      "required": false,
+      "description": "Minimum / maximum new product average price",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxNewAvgPrice",
+      "type": "number",
+      "required": false,
+      "description": "Minimum / maximum new product average price",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minNewAvgRating",
+      "type": "number",
+      "required": false,
+      "description": "Minimum / maximum new product average star rating",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxNewAvgRating",
+      "type": "number",
+      "required": false,
+      "description": "Minimum / maximum new product average star rating",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minNewAvgRatings",
+      "type": "integer",
+      "required": false,
+      "description": "Minimum / maximum new product average review count",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxNewAvgRatings",
+      "type": "integer",
+      "required": false,
+      "description": "Minimum / maximum new product average review count",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minNewAvgUnits",
+      "type": "number",
+      "required": false,
+      "description": "Minimum / maximum new product average monthly sales",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxNewAvgUnits",
+      "type": "number",
+      "required": false,
+      "description": "Minimum / maximum new product average monthly sales",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minNewAvgRevenue",
+      "type": "number",
+      "required": false,
+      "description": "Minimum / maximum new product average monthly revenue",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxNewAvgRevenue",
+      "type": "number",
+      "required": false,
+      "description": "Minimum / maximum new product average monthly revenue",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minTopAvgUnits",
+      "type": "integer",
+      "required": false,
+      "description": "Minimum / maximum top listing average monthly sales",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxTopAvgUnits",
+      "type": "integer",
+      "required": false,
+      "description": "Minimum / maximum top listing average monthly sales",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minTopAvgRevenue",
+      "type": "number",
+      "required": false,
+      "description": "Minimum / maximum top listing average monthly revenue",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxTopAvgRevenue",
+      "type": "number",
+      "required": false,
+      "description": "Minimum / maximum top listing average monthly revenue",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minTopAvgBsr",
+      "type": "integer",
+      "required": false,
+      "description": "Minimum / maximum top listing average BSR",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxTopAvgBsr",
+      "type": "integer",
+      "required": false,
+      "description": "Minimum / maximum top listing average BSR",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minWeight",
+      "type": "number",
+      "required": false,
+      "description": "Minimum / maximum weight",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxWeight",
+      "type": "number",
+      "required": false,
+      "description": "Minimum / maximum weight",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "minVolume",
+      "type": "number",
+      "required": false,
+      "description": "Minimum / maximum volume",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "maxVolume",
+      "type": "number",
+      "required": false,
+      "description": "Minimum / maximum volume",
+      "example": 1,
+      "constraints": {}
+    }
+  ],
+  "example": {
+    "size": 50,
+    "marketplace": "US",
+    "topNum": 10,
+    "page": 1,
+    "departmentKeyword": "phone case",
+    "newProduct": 3
+  },
+  "jsonSchema": null
+}

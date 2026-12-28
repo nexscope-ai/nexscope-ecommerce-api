@@ -1,0 +1,1384 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "total": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Record count",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "data": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Niche market information list, each element is an object containing the fields below",
+                  "example": [],
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "nicheId": {
+                        "type": "string",
+                        "description": "Niche market ID",
+                        "example": "dfecfecfa9701de73a08867d7bcd3bc0"
+                      },
+                      "nicheTitle": {
+                        "type": "string",
+                        "description": "Niche market title",
+                        "example": null
+                      },
+                      "translationZh": {
+                        "type": "string",
+                        "description": "Niche market title (Chinese)",
+                        "example": null
+                      },
+                      "referenceAsinImageUrl": {
+                        "type": "string",
+                        "description": "Niche market reference image URL",
+                        "example": "B072MQ5BRX"
+                      },
+                      "marketplaceId": {
+                        "type": "string",
+                        "description": "Market ID",
+                        "example": "US"
+                      },
+                      "demand": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Niche market score",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "categorieList": {
+                        "type": "array",
+                        "description": "Product category list",
+                        "example": []
+                      },
+                      "productCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Product count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "productCountNow": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Product count (current)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "productCountT90Before": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Product count (90 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "productCountT360Before": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Product count (360 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "brandCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Brand count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "brandCountNow": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Brand count (current)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "brandCountT90Before": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Brand count (90 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "brandCountT360Before": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Brand count (360 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "brandCountT360Now": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Brand count (360-day stats) (current)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "brandCountT360T90Before": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Brand count (360-day stats) (90 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "brandCountT360T360Before": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Brand count (360-day stats) (360 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "sellingPartnerCountNow": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Selling partner count (current)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "sellingPartnerCountT90Before": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Selling partner count (90 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "sellingPartnerCountT360Before": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Selling partner count (360 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "sellingPartnerCountT360Now": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Selling partner count (360-day stats) (current)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "sellingPartnerCountT360T90Before": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Selling partner count (360-day stats) (90 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "sellingPartnerCountT360T360Before": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Selling partner count (360-day stats) (360 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgPrice": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average product price",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgProductPriceNow": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average product price (current)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgProductPriceT90Before": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average product price (90 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgProductPriceT360Before": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average product price (360 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "minimumPrice": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Lowest product price",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "maximumPrice": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Highest product price",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "searchVolumeWeekly": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Search volume (weekly data)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "searchVolumeQuarterly": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Search volume (quarterly data)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "searchVolumeGrowthWeekly": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Search volume growth rate (weekly data)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "searchVolumeGrowthQuarterly": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Search volume growth rate (quarterly data)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "searchConversionRateWeekly": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Search conversion rate (weekly data)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "searchConversionRateQuarterly": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Search conversion rate (quarterly data)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "clickCountWeekly": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Click volume (weekly data)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "clickCountQuarterly": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Click volume (quarterly data)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "clickConversionRateQuarterly": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Click conversion rate (quarterly data)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "clickToSaleConversionWeekly": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Click conversion rate (weekly data)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "unitsSoldWeekly": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Sales volume (weekly data)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "unitsSoldQuarterly": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Sales volume (quarterly data)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "top5ProductsClickShare": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Top 5 products click share",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "top5ProductsClickShareNow": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Top 5 products' click share in the niche market (current)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "top5ProductsClickShareT90Before": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Top 5 products' click share in the niche market (90 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "top5ProductsClickShareT360Before": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Top 5 products' click share in the niche market (360 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "top5ProductsClickShareT360Now": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Top 5 products click share (360-day stats) (current)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "top5ProductsClickShareT360T90Before": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Top 5 products click share (360-day stats) (90 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "top5ProductsClickShareT360T360Before": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Top 5 products click share (360-day stats) (360 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "top20ProductsClickShareNow": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Top 20 products' click share in the niche market (current)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "top20ProductsClickShareT90Before": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Top 20 products' click share in the niche market (90 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "top20ProductsClickShareT360Before": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Top 20 products' click share in the niche market (360 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "top20ProductsClickShareT360Now": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Top 20 products click share (360-day stats) (current)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "top20ProductsClickShareT360T90Before": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Top 20 products click share (360-day stats) (90 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "top20ProductsClickShareT360T360Before": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Top 20 products click share (360-day stats) (360 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "top5BrandsClickShare": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Top 5 brands' click share in the niche market",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "top5BrandsClickShareNow": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Top 5 brands' click share in the niche market (current)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "top5BrandsClickShareT90Before": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Top 5 brands' click share in the niche market (90 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "top5BrandsClickShareT360Before": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Top 5 brands' click share in the niche market (360 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "top5BrandsClickShareT360Now": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Top 5 brands' click share in the niche market (360-day stats) (current)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "top5BrandsClickShareT360T90Before": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Top 5 brands' click share in the niche market (360-day stats) (90 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "top5BrandsClickShareT360T360Before": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Top 5 brands' click share in the niche market (360-day stats) (360 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "top20BrandsClickShareNow": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Top 20 brands' click share in the niche market (current)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "top20BrandsClickShareT90Before": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Top 20 brands' click share in the niche market (90 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "top20BrandsClickShareT360Before": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Top 20 brands' click share in the niche market (360 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "top20BrandsClickShareT360Now": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Top 20 brands' click share in the niche market (360-day stats) (current)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "top20BrandsClickShareT360T90Before": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Top 20 brands' click share in the niche market (360-day stats) (90 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "top20BrandsClickShareT360T360Before": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Top 20 brands' click share in the niche market (360-day stats) (360 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "newProductsLaunchedSemiannual": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Number of new products launched (semi-annual data)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "newProductsLaunchedT180Now": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Number of new products launched (180-day stats) (current)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "newProductsLaunchedT180T90Before": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Number of new products launched (180-day stats) (90 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "newProductsLaunchedT180T360Before": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Number of new products launched (180-day stats) (360 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "newProductsLaunchedT360Now": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Number of newly listed products (360-day stats) (current)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "newProductsLaunchedT360T90Before": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Number of newly listed products (360-day stats) (90 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "newProductsLaunchedT360T360Before": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Number of newly listed products (360-day stats) (360 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "successfulLaunchedSemiannual": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Number of successfully launched products (semi-annual data)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "launchRateSemiannual": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Product launch success rate (semi-annual data)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "successfulLaunchesT90Now": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Successfully launched count (90-day stats) (current)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "successfulLaunchesT90T90Before": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Successfully launched count (90-day stats) (90 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "successfulLaunchesT90T360Before": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Successfully launched count (90-day stats) (360 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "successfulLaunchesT180Now": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Number of successfully launched products (180-day stats) (current)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "successfulLaunchesT180T90Before": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Number of successfully launched products (180-day stats) (90 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "successfulLaunchesT180T360Before": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Number of successfully launched products (180-day stats) (360 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "successfulLaunchesT360Now": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Number of successfully launched products (360-day stats) (current)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "successfulLaunchesT360T90Before": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Number of successfully launched products (360-day stats) (90 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "successfulLaunchesT360T360Before": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Number of successfully launched products (360-day stats) (360 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgOOSRateNow": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average out-of-stock rate (current)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgOOSRateT90Before": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average out-of-stock rate (90 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgOOSRateT360Before": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average out-of-stock rate (360 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgOOSRateT360Now": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average out-of-stock rate (360-day stats) (current)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgOOSRateT360T90Before": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average out-of-stock rate (360-day stats) (90 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgOOSRateT360T360Before": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average out-of-stock rate (360-day stats) (360 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "primeProductsPercentageNow": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Prime product percentage (current)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "primeProductsPercentageT90Before": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Prime product percentage (90 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "primeProductsPercentageT360Before": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Prime product percentage (360 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "primeProductsPercentageT360Now": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Prime product percentage (360-day stats) (current)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "primeProductsPercentageT360T90Before": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Prime product percentage (360-day stats) (90 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "primeProductsPercentageT360T360Before": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Prime product percentage (360-day stats) (360 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgReviewRatingNow": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average review rating (current)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgReviewRatingT90Before": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average review rating (90 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgReviewRatingT360Before": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average review rating (360 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgReviewCountNow": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average review count (current)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgReviewCountT90Before": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average review count (90 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgReviewCountT360Before": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average review count (360 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "positiveCustomerReviewInsights": {
+                        "type": "array",
+                        "description": "Positive customer review insights",
+                        "example": []
+                      },
+                      "negativeCustomerReviewInsights": {
+                        "type": "array",
+                        "description": "Negative customer review insights",
+                        "example": []
+                      },
+                      "productStarRatingImpact": {
+                        "type": "array",
+                        "description": "Product star rating impact information",
+                        "example": []
+                      },
+                      "avgBrandAgeNow": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average brand age (current)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgBrandAgeT90Before": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average brand age (90 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgBrandAgeT360Before": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average brand age (360 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgBrandAgeQuarterly": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average brand age (quarterly data)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgBrandAgeT360Now": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average brand age (360-day stats) (current)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgBrandAgeT360T90Before": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average brand age (360-day stats) (90 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgBrandAgeT360T360Before": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average brand age (360-day stats) (360 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgSellingPartnerAgeNow": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average selling partner age (current)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgSellingPartnerAgeT90Before": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average selling partner age (90 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgSellingPartnerAgeT360Before": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average selling partner age (360 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgBestSellerRankNow": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average Best Seller rank (current)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgBestSellerRankT90Before": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average Best Seller rank (90 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgBestSellerRankT360Before": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average Best Seller rank (360 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "acos": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "(ACOS) Advertising Cost of Sale",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "sponsoredProductsPercentageNow": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Percentage of products with Sponsored Products ads (current)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "sponsoredProductsPercentageT90Before": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Percentage of products with Sponsored Products ads (90 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "sponsoredProductsPercentageT360Before": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Percentage of products with Sponsored Products ads (360 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "sponsoredProductsPercentageT360Now": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Percentage of products with Sponsored Products ads (360-day stats) (current)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "sponsoredProductsPercentageT360T90Before": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Percentage of products with Sponsored Products ads (360-day stats) (90 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "sponsoredProductsPercentageT360T360Before": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Percentage of products with Sponsored Products ads (360-day stats) (360 days ago)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "profitMarginGt50PctSkuRatio": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Proportion of products with profit margin > 50%",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "breakEvenRatio": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Break-even ratio",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "returnRateAnnual": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Return rate (annual data)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "cpc": {
+                        "type": "object",
+                        "description": "CPC (Cost Per Click) data",
+                        "example": {}
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "columns": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Render columns",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costToken": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Tokens consumed",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Render style",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "title": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific response title.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sourceType": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific source platform type.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costTime": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Execution time reported by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "page": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageSize": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Page size returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageItemCount": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Item count on the current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "totalPage": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total page count returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "dataSnapshotMonth": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Data snapshot month returned by the upstream provider.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [],
+          "additionalProperties": true
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

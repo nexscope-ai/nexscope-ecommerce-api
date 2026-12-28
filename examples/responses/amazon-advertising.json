@@ -1,5 +1,13 @@
 {
-  "data": {},
-  "confirmationToken": "opaque-token",
-  "expiresAt": "1760000000000"
+  "data": {
+    "data": {},
+    "confirmationToken": "opaque-token",
+    "expiresAt": "1760000000000"
+  },
+  "code": 0,
+  "msg": null,
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
 }

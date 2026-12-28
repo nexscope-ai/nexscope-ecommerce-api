@@ -8,6 +8,8 @@ Category: 1688 Procurement · Data API · Contract refreshed: 2026-12-09
 
 ## Endpoint
 
+MCP tool: `nexscope_data_alibaba1688_confirm_receive`
+
 `POST https://api.nexscope.ai/alibaba1688/confirmReceive`
 
 Headers: `Authorization: Bearer YOUR_API_KEY` and `Content-Type: application/json`. Invoking the API consumes credits. This is a Nexscope endpoint; do not supply a supplier API key or OAuth access token.

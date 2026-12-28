@@ -1,0 +1,356 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "additionalProperties": true,
+          "properties": {
+            "request_id": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "data": {
+              "additionalProperties": true,
+              "properties": {
+                "items": {
+                  "anyOf": [
+                    {
+                      "nullable": true,
+                      "type": "array",
+                      "items": {
+                        "additionalProperties": true,
+                        "properties": {
+                          "id": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Creative author and product identity: id."
+                          },
+                          "video_id": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Creative author and product identity: video id."
+                          },
+                          "uid": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Creative author and product identity: uid."
+                          },
+                          "unique_id": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Creative author and product identity: unique id."
+                          },
+                          "nickname": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Creative author and product identity: nickname."
+                          },
+                          "share_url": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Creative author and product identity: share url."
+                          },
+                          "product_id": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Creative author and product identity: product id."
+                          },
+                          "product_name": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Creative author and product identity: product name."
+                          },
+                          "follower_count": {
+                            "nullable": true,
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Author follower count: follower count.",
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "video_comment_count": {
+                            "description": "Provider video comment count."
+                          },
+                          "video_30d_gpm": {
+                            "description": "Provider 30-day video GPM; preserve its original unit and runtime type."
+                          },
+                          "video_share_count": {
+                            "description": "Provider video share count."
+                          },
+                          "ceiling_price": {
+                            "description": "Provider upper product price; preserve its currency object and runtime type."
+                          },
+                          "product_sold_count": {
+                            "description": "Provider product sales count."
+                          },
+                          "product_gmv": {
+                            "description": "Provider product GMV; preserve its original unit and runtime type."
+                          },
+                          "video_collect_count": {
+                            "description": "Provider video collect count."
+                          },
+                          "video_like_count": {
+                            "description": "Provider video like count."
+                          },
+                          "product_status": {
+                            "description": "Provider product status."
+                          },
+                          "video_play_count": {
+                            "description": "Provider video play count."
+                          },
+                          "video_30d_gmv": {
+                            "description": "Provider 30-day video GMV; preserve its original unit and runtime type."
+                          },
+                          "product_images": {
+                            "description": "Provider product images. The source establishes this field name; preserve its runtime JSON type and missing values."
+                          },
+                          "product_l3_category": {
+                            "description": "Third-level product category."
+                          },
+                          "commission_rate": {
+                            "description": "Provider commission rate."
+                          },
+                          "product_l2_category": {
+                            "description": "Second-level product category."
+                          },
+                          "product_l1_category": {
+                            "description": "First-level product category."
+                          },
+                          "video_engagement_rate": {
+                            "description": "Provider video engagement rate."
+                          },
+                          "floor_price": {
+                            "description": "Provider lower product price; preserve its currency object and runtime type."
+                          },
+                          "product_rating": {
+                            "description": "Provider product rating."
+                          }
+                        },
+                        "type": "object"
+                      }
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "embedding": {
+                  "properties": {
+                    "items": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "items": {
+                            "additionalProperties": true,
+                            "properties": {
+                              "id": {
+                                "type": "string",
+                                "nullable": true,
+                                "description": "Creative embedding identity: id."
+                              },
+                              "video_id": {
+                                "type": "string",
+                                "nullable": true,
+                                "description": "Creative embedding identity: video id."
+                              },
+                              "video_uri": {
+                                "type": "string",
+                                "nullable": true,
+                                "description": "Creative embedding identity: video uri."
+                              },
+                              "country_code": {
+                                "type": "string",
+                                "nullable": true,
+                                "description": "Creative embedding identity: country code."
+                              },
+                              "platform": {
+                                "type": "string",
+                                "nullable": true,
+                                "description": "Creative embedding identity: platform."
+                              },
+                              "embedding": {
+                                "type": "array",
+                                "nullable": true,
+                                "description": "Numeric embedding vector; returned only when requested. Avoid inlining the vector in summaries.",
+                                "items": {
+                                  "type": [
+                                    "number",
+                                    "string"
+                                  ],
+                                  "pattern": "^-?[0-9]+$"
+                                }
+                              },
+                              "video_cover": {
+                                "description": "Creative video cover media; preserve the provider representation."
+                              },
+                              "extracted_content": {
+                                "description": "Content extracted for creative similarity analysis; preserve the provider representation."
+                              },
+                              "matched_tags": {
+                                "description": "Tags matched during creative embedding analysis; preserve the provider representation."
+                              }
+                            },
+                            "type": "object"
+                          }
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    }
+                  },
+                  "additionalProperties": true,
+                  "nullable": true,
+                  "type": "object"
+                },
+                "analysis": {
+                  "properties": {
+                    "items": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "items": {
+                            "additionalProperties": true,
+                            "properties": {
+                              "id": {
+                                "type": "string",
+                                "nullable": true,
+                                "description": "Creative analysis identifier or classification: id."
+                              },
+                              "video_id": {
+                                "type": "string",
+                                "nullable": true,
+                                "description": "Creative analysis identifier or classification: video id."
+                              },
+                              "video_uri": {
+                                "type": "string",
+                                "nullable": true,
+                                "description": "Creative analysis identifier or classification: video uri."
+                              },
+                              "country_code": {
+                                "type": "string",
+                                "nullable": true,
+                                "description": "Creative analysis identifier or classification: country code."
+                              },
+                              "platform": {
+                                "type": "string",
+                                "nullable": true,
+                                "description": "Creative analysis identifier or classification: platform."
+                              },
+                              "hook_type": {
+                                "type": "string",
+                                "nullable": true,
+                                "description": "Creative analysis identifier or classification: hook type."
+                              },
+                              "hook_subtype": {
+                                "type": "object",
+                                "nullable": true,
+                                "description": "Creative analysis identifier or classification: hook subtype."
+                              },
+                              "formula_type": {
+                                "type": "string",
+                                "nullable": true,
+                                "description": "Creative analysis identifier or classification: formula type."
+                              },
+                              "formula_subtype": {
+                                "type": "object",
+                                "nullable": true,
+                                "description": "Creative analysis identifier or classification: formula subtype."
+                              },
+                              "angle_type": {
+                                "type": "string",
+                                "nullable": true,
+                                "description": "Creative analysis identifier or classification: angle type."
+                              },
+                              "angle_subtype": {
+                                "type": "object",
+                                "nullable": true,
+                                "description": "Creative analysis identifier or classification: angle subtype."
+                              },
+                              "is_aigc_video": {
+                                "type": "boolean",
+                                "nullable": true,
+                                "description": "Provider AIGC flag: is aigc video."
+                              },
+                              "video_cover": {
+                                "description": "Creative video cover media; preserve the provider representation."
+                              },
+                              "storyboards": {
+                                "description": "Creative storyboard and scene analysis; preserve the returned structure."
+                              },
+                              "transcription_with_structure": {
+                                "description": "Creative transcription with provider structural annotations; preserve its original JSON representation."
+                              }
+                            },
+                            "type": "object"
+                          }
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    }
+                  },
+                  "additionalProperties": true,
+                  "nullable": true,
+                  "type": "object"
+                }
+              },
+              "type": "object"
+            }
+          },
+          "type": "object",
+          "required": []
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

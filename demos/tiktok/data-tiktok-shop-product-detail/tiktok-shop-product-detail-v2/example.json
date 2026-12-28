@@ -1,0 +1,12 @@
+{
+  "slug": "tiktok-shop-product-detail-v2",
+  "name": "TikTok Shop Product Detail API",
+  "platform": "tiktok",
+  "category": "data-tiktok-shop-product-detail",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/tiktok/shopProductDetailV2",
+  "payload": "payloads/tiktok-shop-product-detail-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/tiktok-shop-product-detail-v2?co-from=github-ecommerce-api"
+}

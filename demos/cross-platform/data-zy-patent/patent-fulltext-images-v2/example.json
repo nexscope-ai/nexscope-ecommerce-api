@@ -1,0 +1,12 @@
+{
+  "slug": "patent-fulltext-images-v2",
+  "name": "Patent Fulltext Images API",
+  "platform": "cross-platform",
+  "category": "data-zy-patent",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/patent/fulltextImagesV2",
+  "payload": "payloads/patent-fulltext-images-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/patent-fulltext-images-v2?co-from=github-ecommerce-api"
+}

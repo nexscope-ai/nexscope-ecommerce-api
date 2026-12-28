@@ -1,18 +1,18 @@
 {
-  "required": [
-    "connectionId",
-    "documentToken"
-  ],
-  "type": "object",
   "properties": {
     "connectionId": {
       "type": "integer",
       "minimum": 1
     },
     "documentToken": {
-      "minLength": 1,
-      "type": "string"
+      "type": "string",
+      "minLength": 1
     }
   },
-  "additionalProperties": false
+  "additionalProperties": false,
+  "required": [
+    "connectionId",
+    "documentToken"
+  ],
+  "type": "object"
 }

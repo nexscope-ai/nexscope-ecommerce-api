@@ -1,0 +1,387 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "total": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total matching results",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "products": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Product list array (see product fields below)",
+                  "example": [],
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "productId": {
+                        "type": "string",
+                        "description": "eBay product ID",
+                        "example": "example-id"
+                      },
+                      "title": {
+                        "type": "string",
+                        "description": "Product title",
+                        "example": null
+                      },
+                      "subtitle": {
+                        "type": "string",
+                        "description": "Product subtitle",
+                        "example": null
+                      },
+                      "price": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Current price / transaction price",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "minPrice": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Price range start value (for multi-SKU items)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "maxPrice": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Price range end value (for multi-SKU items)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "oldPrice": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Original price before discount",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "currency": {
+                        "type": "string",
+                        "description": "Currency unit (e.g., USD, GBP, EUR)",
+                        "example": null
+                      },
+                      "condition": {
+                        "type": "string",
+                        "description": "Item condition description",
+                        "example": null
+                      },
+                      "link": {
+                        "type": "string",
+                        "description": "eBay product detail page link",
+                        "example": null
+                      },
+                      "imageUrl": {
+                        "type": "string",
+                        "description": "Product thumbnail URL",
+                        "example": "https://example.com/image.jpg"
+                      },
+                      "shipping": {
+                        "type": "string",
+                        "description": "Shipping information",
+                        "example": null
+                      },
+                      "location": {
+                        "type": "string",
+                        "description": "Item location",
+                        "example": null
+                      },
+                      "sellerName": {
+                        "type": "string",
+                        "description": "Seller name",
+                        "example": null
+                      },
+                      "sellerReviews": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Seller feedback count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "positiveFeedbackInPercentage": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Seller positive feedback percentage",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "salesQuantity": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Provider-reported quantity sold; period and calculation are unspecified",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "bidsCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Bid count (for auction items)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "returns": {
+                        "type": "string",
+                        "description": "Return information",
+                        "example": null
+                      },
+                      "promotion": {
+                        "type": "string",
+                        "description": "Promotion information",
+                        "example": null
+                      },
+                      "sponsored": {
+                        "type": "boolean",
+                        "description": "Whether sponsored/promoted item",
+                        "example": false
+                      },
+                      "sourceType": {
+                        "type": "string",
+                        "description": "Source platform identifier (ebay)",
+                        "example": null
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "columns": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Rendered column definitions",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Render style identifier",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costToken": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Token consumption",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "title": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific response title.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sourceType": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific source platform type.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costTime": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Execution time reported by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "page": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageSize": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Page size returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageItemCount": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Item count on the current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "totalPage": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total page count returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "dataSnapshotMonth": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Data snapshot month returned by the upstream provider.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [],
+          "additionalProperties": true
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

@@ -1,0 +1,466 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "total": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Record count",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "data": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Video list (see video fields below)",
+                  "example": [],
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "videoId": {
+                        "type": "string",
+                        "description": "Video ID",
+                        "example": "example-id"
+                      },
+                      "videoDesc": {
+                        "type": "string",
+                        "description": "Video description",
+                        "example": null
+                      },
+                      "officialUrl": {
+                        "type": "string",
+                        "description": "TikTok official video URL",
+                        "example": "https://example.com/image.jpg"
+                      },
+                      "coverUrl": {
+                        "type": "string",
+                        "description": "Video cover URL",
+                        "example": "https://example.com/image.jpg"
+                      },
+                      "duration": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Video duration (seconds)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "width": {
+                        "type": "string",
+                        "description": "Video width",
+                        "example": null
+                      },
+                      "height": {
+                        "type": "string",
+                        "description": "Video height",
+                        "example": null
+                      },
+                      "ratio": {
+                        "type": "string",
+                        "description": "Video resolution (e.g., 540p/720p)",
+                        "example": null
+                      },
+                      "dataSize": {
+                        "type": "string",
+                        "description": "Video file size",
+                        "example": null
+                      },
+                      "createDate": {
+                        "type": "string",
+                        "description": "Video publish date",
+                        "example": "2026-01-01"
+                      },
+                      "userId": {
+                        "type": "string",
+                        "description": "Creator ID",
+                        "example": "example-id"
+                      },
+                      "uniqueId": {
+                        "type": "string",
+                        "description": "TikTok account ID (unique_id)",
+                        "example": "example-id"
+                      },
+                      "avatar": {
+                        "type": "string",
+                        "description": "Creator avatar",
+                        "example": null
+                      },
+                      "totalViewsCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Total view count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalViews1dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Views in last 1 day",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalViews7dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Views in last 7 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalViews30dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Views in last 30 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalDiggCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Total like count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalDigg1dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Likes in last 1 day",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalDigg7dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Likes in last 7 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalDigg30dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Likes in last 30 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalCommentsCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Total comment count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalSharesCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Total share count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalFavoritesCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Total favorite count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalVideoSaleCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Video sales (units)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalVideoSaleGmvAmt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Video sales GMV (amount)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "salesFlagText": {
+                        "type": "string",
+                        "description": "Whether promotional video",
+                        "example": null
+                      },
+                      "isAdText": {
+                        "type": "string",
+                        "description": "Whether ad video",
+                        "example": null
+                      },
+                      "createdByAiText": {
+                        "type": "string",
+                        "description": "Whether AI video (Yes/No/Unknown)",
+                        "example": null
+                      },
+                      "productCategoryList": {
+                        "type": "string",
+                        "description": "Product categories",
+                        "example": null
+                      },
+                      "videoProducts": {
+                        "type": "string",
+                        "description": "Video associated products",
+                        "example": null
+                      },
+                      "region": {
+                        "type": "string",
+                        "description": "Region code",
+                        "example": "US"
+                      },
+                      "sourceType": {
+                        "type": "string",
+                        "description": "Product source",
+                        "example": null
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "columns": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Rendered columns",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Render style",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costToken": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Token cost",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "title": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific response title.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sourceType": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific source platform type.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costTime": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Execution time reported by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "page": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageSize": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Page size returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageItemCount": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Item count on the current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "totalPage": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total page count returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "dataSnapshotMonth": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Data snapshot month returned by the upstream provider.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [],
+          "additionalProperties": true
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

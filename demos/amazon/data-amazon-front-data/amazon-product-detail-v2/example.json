@@ -1,0 +1,12 @@
+{
+  "slug": "amazon-product-detail-v2",
+  "name": "Amazon Product Detail API",
+  "platform": "amazon",
+  "category": "data-amazon-front-data",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/amazon/productDetailV3",
+  "payload": "payloads/amazon-product-detail-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/amazon-product-detail-v2?co-from=github-ecommerce-api"
+}

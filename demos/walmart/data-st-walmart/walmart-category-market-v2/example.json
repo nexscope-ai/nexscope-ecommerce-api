@@ -1,0 +1,12 @@
+{
+  "slug": "walmart-category-market-v2",
+  "name": "Walmart Category Market API",
+  "platform": "walmart",
+  "category": "data-st-walmart",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/walmart/categoryMarketV2",
+  "payload": "payloads/walmart-category-market-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/walmart-category-market-v2?co-from=github-ecommerce-api"
+}

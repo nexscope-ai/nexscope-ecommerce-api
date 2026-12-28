@@ -1,0 +1,12 @@
+{
+  "slug": "tiktok-video-search-v2",
+  "name": "TikTok Video Keyword Search API",
+  "platform": "tiktok",
+  "category": "data-cj-tiktok",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/tiktok/videoSearchV2",
+  "payload": "payloads/tiktok-video-search-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/tiktok-video-search-v2?co-from=github-ecommerce-api"
+}

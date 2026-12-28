@@ -1,0 +1,41 @@
+{
+  "properties": {
+    "country": {
+      "enum": [
+        "br",
+        "de",
+        "es",
+        "fr",
+        "gb",
+        "id",
+        "it",
+        "jp",
+        "mx",
+        "my",
+        "ph",
+        "sg",
+        "th",
+        "us",
+        "vn"
+      ],
+      "type": "string",
+      "description": "Lowercase request market. Returned country_code may differ; preserve both."
+    },
+    "id": {
+      "minLength": 1,
+      "type": "string",
+      "description": "Creative ID returned by its search operation. Keep identifiers as strings to avoid precision loss."
+    },
+    "include": {
+      "pattern": "^(analysis|embedding)(,(analysis|embedding))*$",
+      "type": "string",
+      "description": "Comma-separated expansions: analysis, embedding. Request only needed expansions."
+    }
+  },
+  "additionalProperties": false,
+  "required": [
+    "country",
+    "id"
+  ],
+  "type": "object"
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "seo-google-hotel-info-v2",
+  "name": "Google Hotel Info API",
+  "platform": "seo",
+  "category": "reviews-reputation",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/seo/googleHotelInfoV2",
+  "payload": "payloads/seo-google-hotel-info-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/seo-google-hotel-info-v2?co-from=github-ecommerce-api"
+}

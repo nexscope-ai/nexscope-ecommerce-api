@@ -1,182 +1,264 @@
 {
-  "type": "object",
-  "description": "Returns safe report lifecycle results without upstream URLs or credentials.",
-  "fields": [
-    {
-      "name": "status",
-      "type": "string",
-      "required": false,
-      "description": "Report status.",
-      "example": "PENDING",
-      "constraints": {}
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "status": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Report status.",
+                  "example": "PENDING"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "reportId": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider report ID.",
+                  "example": "report-id"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "documentToken": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Safe opaque token used for download.",
+                  "example": "opaque-document-token"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "content": {
+              "anyOf": [
+                {
+                  "type": [
+                    "object",
+                    "array",
+                    "string"
+                  ],
+                  "description": "Downloaded report content when available.",
+                  "example": {}
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "contentType": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Downloaded report content type.",
+                  "example": "application/json"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific render or payload type.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "title": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific response title.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sourceType": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific source platform type.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costToken": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Token cost reported by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costTime": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Execution time reported by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "page": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageSize": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Page size returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageItemCount": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Item count on the current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "totalPage": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total page count returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "dataSnapshotMonth": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Data snapshot month returned by the upstream provider.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [],
+          "additionalProperties": true
+        },
+        {
+          "type": "null"
+        }
+      ]
     },
-    {
-      "name": "reportId",
-      "type": "string",
-      "required": false,
-      "description": "Provider report ID.",
-      "example": "report-id",
-      "constraints": {}
-    },
-    {
-      "name": "documentToken",
-      "type": "string",
-      "required": false,
-      "description": "Safe opaque token used for download.",
-      "example": "opaque-document-token",
-      "constraints": {}
-    },
-    {
-      "name": "content",
-      "type": "object",
-      "required": false,
-      "description": "Downloaded report content when available.",
-      "example": {},
-      "constraints": {}
-    },
-    {
-      "name": "contentType",
-      "type": "string",
-      "required": false,
-      "description": "Downloaded report content type.",
-      "example": "application/json",
-      "constraints": {}
-    },
-    {
-      "name": "errcode",
+    "code": {
       "type": "integer",
-      "required": false,
-      "description": "Upstream status code returned by the provider.",
-      "example": null,
-      "constraints": {}
+      "description": "0 means accepted or successful; nonzero is a platform error."
     },
-    {
-      "name": "errmsg",
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
       "type": "string",
-      "required": false,
-      "description": "Upstream status message returned by the provider.",
-      "example": null,
-      "constraints": {}
+      "description": "Epoch milliseconds."
     },
-    {
-      "name": "code",
+    "time": {
       "type": "string",
-      "required": false,
-      "description": "Provider-specific status code.",
-      "example": null,
-      "constraints": {}
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
     },
-    {
-      "name": "msg",
+    "cost": {
       "type": "string",
-      "required": false,
-      "description": "Provider-specific status message.",
-      "example": null,
-      "constraints": {}
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
     },
-    {
-      "name": "message",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific message.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "type",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific render or payload type.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "title",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific response title.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "sourceType",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific source platform type.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "sourceTool",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific source tool name.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "costToken",
-      "type": "integer",
-      "required": false,
-      "description": "Token cost reported by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "costTime",
-      "type": "integer",
-      "required": false,
-      "description": "Execution time reported by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "page",
-      "type": "integer",
-      "required": false,
-      "description": "Current page returned by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "pageSize",
-      "type": "integer",
-      "required": false,
-      "description": "Page size returned by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "pageItemCount",
-      "type": "integer",
-      "required": false,
-      "description": "Item count on the current page returned by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "totalPage",
-      "type": "integer",
-      "required": false,
-      "description": "Total page count returned by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "dataSnapshotMonth",
-      "type": "string",
-      "required": false,
-      "description": "Data snapshot month returned by the upstream provider.",
-      "example": null,
-      "constraints": {}
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
     }
-  ],
-  "example": {
-    "status": "PENDING",
-    "reportId": "report-id",
-    "documentToken": "opaque-document-token",
-    "content": {},
-    "contentType": "application/json"
   },
-  "jsonSchema": null
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
 }

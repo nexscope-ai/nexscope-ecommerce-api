@@ -1,0 +1,12 @@
+{
+  "slug": "amazon-alexa-search-v2",
+  "name": "Amazon Alexa Search API",
+  "platform": "amazon",
+  "category": "data-amazon-front-data",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/amazon/alexaSearchV2",
+  "payload": "payloads/amazon-alexa-search-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/amazon-alexa-search-v2?co-from=github-ecommerce-api"
+}

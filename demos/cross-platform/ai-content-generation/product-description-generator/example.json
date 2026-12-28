@@ -4,7 +4,7 @@
   "platform": "cross-platform",
   "category": "ai-content-generation",
   "mode": "rest",
-  "endpoint": "https://api.nexscope.ai/api/skill-api/v1/skills/product-description-generator/run",
+  "endpoint": "https://api.nexscope.ai/product/descriptionGenerator",
   "payload": "payloads/product-description-generator.json",
   "mcpToolName": null,
   "source": "repository catalog",

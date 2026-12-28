@@ -1,0 +1,6 @@
+{
+  "mode": "mcp",
+  "endpoint": "https://api.nexscope.ai/api/skill-api/v1/mcp",
+  "payload": "examples/compat/requests/e9baf7335a615d60f4e70bdb16038e75e80f2609dba15319ea20ccb2ef39951e.json",
+  "mcpToolName": "nexscope_data_et_list_seller_product"
+}

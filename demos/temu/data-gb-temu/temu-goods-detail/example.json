@@ -1,0 +1,12 @@
+{
+  "slug": "temu-goods-detail",
+  "name": "Nexscope Temu Product Detail API",
+  "platform": "temu",
+  "category": "data-gb-temu",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/temu/goodsDetailV2",
+  "payload": "payloads/temu-goods-detail.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/temu-goods-detail?co-from=github-ecommerce-api"
+}

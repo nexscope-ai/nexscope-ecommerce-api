@@ -1,0 +1,376 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "total": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Number of results returned on this page",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "storeNum": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total number of matching stores (upstream store_num)",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "stores": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Shopify store list",
+                  "example": [],
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "storeId": {
+                        "type": "string",
+                        "description": "Store ID",
+                        "example": "example-id"
+                      },
+                      "shopId": {
+                        "type": "string",
+                        "description": "Shopify shop ID",
+                        "example": "example-id"
+                      },
+                      "storeName": {
+                        "type": "string",
+                        "description": "Store name",
+                        "example": null
+                      },
+                      "storeDomain": {
+                        "type": "string",
+                        "description": "Store domain",
+                        "example": null
+                      },
+                      "storeLink": {
+                        "type": "string",
+                        "description": "Store link",
+                        "example": null
+                      },
+                      "country": {
+                        "type": "string",
+                        "description": "Country",
+                        "example": null
+                      },
+                      "createdTime": {
+                        "type": "string",
+                        "description": "Creation time",
+                        "example": null
+                      },
+                      "productNum": {
+                        "type": "string",
+                        "description": "Product count",
+                        "example": null
+                      },
+                      "categoryNum": {
+                        "type": "string",
+                        "description": "Category count",
+                        "example": null
+                      },
+                      "categories": {
+                        "type": "array",
+                        "description": "Category list (elements contain id and name)",
+                        "example": null
+                      },
+                      "monthlyVisit": {
+                        "type": "string",
+                        "description": "Monthly visits (formatted)",
+                        "example": null
+                      },
+                      "monthOrderNum": {
+                        "type": "string",
+                        "description": "Monthly orders (formatted)",
+                        "example": null
+                      },
+                      "fbFollowers": {
+                        "type": "string",
+                        "description": "Facebook followers",
+                        "example": null
+                      },
+                      "insFollowers": {
+                        "type": "string",
+                        "description": "Instagram followers",
+                        "example": null
+                      },
+                      "advertiseCount": {
+                        "type": "string",
+                        "description": "Ad count",
+                        "example": null
+                      },
+                      "adLink": {
+                        "type": "string",
+                        "description": "Ad library link",
+                        "example": null
+                      },
+                      "email": {
+                        "type": "string",
+                        "description": "Contact email",
+                        "example": null
+                      },
+                      "facebookUrl": {
+                        "type": "string",
+                        "description": "Facebook page",
+                        "example": "https://example.com/image.jpg"
+                      },
+                      "instagramUrl": {
+                        "type": "string",
+                        "description": "Instagram page",
+                        "example": "https://example.com/image.jpg"
+                      },
+                      "socialLinks": {
+                        "type": "object",
+                        "description": "Social media links (Map)",
+                        "example": null
+                      },
+                      "globalRank": {
+                        "type": "string",
+                        "description": "Global rank",
+                        "example": null
+                      },
+                      "logo": {
+                        "type": "string",
+                        "description": "Store logo URL",
+                        "example": null
+                      },
+                      "availableStatus": {
+                        "type": "string",
+                        "description": "Whether active: 1=Active",
+                        "example": null
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "columns": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Columns for rendering",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "title": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Title (Shopify Store Query)",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sourceType": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Source type: shopify",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Render style: tableListWorkbenches",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costToken": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Token cost reported by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costTime": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Execution time reported by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "page": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageSize": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Page size returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageItemCount": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Item count on the current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "totalPage": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total page count returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "dataSnapshotMonth": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Data snapshot month returned by the upstream provider.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [],
+          "additionalProperties": true
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

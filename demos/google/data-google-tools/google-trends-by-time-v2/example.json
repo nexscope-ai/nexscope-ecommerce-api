@@ -1,0 +1,12 @@
+{
+  "slug": "google-trends-by-time-v2",
+  "name": "Google Trends By Time API",
+  "platform": "google",
+  "category": "data-google-tools",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/google/trendsByTimeV2",
+  "payload": "payloads/google-trends-by-time-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/google-trends-by-time-v2?co-from=github-ecommerce-api"
+}

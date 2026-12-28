@@ -1,0 +1,45 @@
+{
+  "type": "object",
+  "description": "Request parameters documented by ecommerce.google-trends-by-keywords.",
+  "fields": [
+    {
+      "name": "keyword",
+      "type": "string",
+      "required": true,
+      "description": "Keyword in the target country's language, at most 100 characters.",
+      "example": "phone case",
+      "constraints": {
+        "maxLength": 100
+      }
+    },
+    {
+      "name": "region",
+      "type": "string",
+      "required": false,
+      "description": "Country/region, default US. Options: US, GB, JP, CA, MX, DE, FR, IT, ES, NL, AU, SG, AE, BR, IN, TR, PL, SE",
+      "example": "US",
+      "constraints": {}
+    },
+    {
+      "name": "dayRangeStart",
+      "type": "string",
+      "required": false,
+      "description": "Time range start (use when you want to freely specify the time range; custom time range takes priority), format YYYY-MM-DD, starting from 2004",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "dayRangeEnd",
+      "type": "string",
+      "required": false,
+      "description": "Time range end (use when you want to freely specify the time range; custom time range takes priority), format YYYY-MM-DD, starting from 2004",
+      "example": null,
+      "constraints": {}
+    }
+  ],
+  "example": {
+    "region": "US",
+    "keyword": "phone case"
+  },
+  "jsonSchema": null
+}

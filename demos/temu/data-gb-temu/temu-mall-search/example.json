@@ -1,0 +1,12 @@
+{
+  "slug": "temu-mall-search",
+  "name": "Nexscope Temu Shop Search API",
+  "platform": "temu",
+  "category": "data-gb-temu",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/temu/mallSearchV2",
+  "payload": "payloads/temu-mall-search.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/temu-mall-search?co-from=github-ecommerce-api"
+}

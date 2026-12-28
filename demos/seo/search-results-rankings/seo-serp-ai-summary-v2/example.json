@@ -1,0 +1,12 @@
+{
+  "slug": "seo-serp-ai-summary-v2",
+  "name": "SERP AI Summary API",
+  "platform": "seo",
+  "category": "search-results-rankings",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/seo/serpAiSummaryV2",
+  "payload": "payloads/seo-serp-ai-summary-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/seo-serp-ai-summary-v2?co-from=github-ecommerce-api"
+}

@@ -1,0 +1,19 @@
+{
+  "data": {
+    "data": {
+      "items": [
+        {
+          "id": null,
+          "tiktok_creator_detail_live_country_code": null,
+          "tiktok_creator_detail_live_cover": null
+        }
+      ]
+    }
+  },
+  "code": 0,
+  "msg": "ok",
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
+}

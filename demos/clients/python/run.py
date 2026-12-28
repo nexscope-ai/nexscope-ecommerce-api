@@ -1,5 +1,6 @@
 """Run a catalog example with Python standard-library HTTP."""
 import argparse
+import hashlib
 import json
 import os
 import sys
@@ -24,7 +25,13 @@ def main():
     folder = (ROOT / args.example).resolve()
     if not folder.is_relative_to((ROOT / "demos").resolve()):
         parser.error("Example must be inside demos/")
-    config = json.loads((folder / "example.json").read_text(encoding="utf-8"))
+    config_file = folder / "example.json"
+    if not config_file.exists():
+        key = hashlib.sha256(folder.relative_to(ROOT).as_posix().encode()).hexdigest()
+        config_file = ROOT / "examples" / "compat" / "demos" / (key + ".json")
+    config = json.loads(config_file.read_text(encoding="utf-8"))
+    if config["endpoint"] == "legacy":
+        config["endpoint"] = "https://api.nexscope.ai/api/skill-api/v1/skills/" + folder.name + "/run"
     payload_path = (ROOT / config["payload"]).resolve()
     if not payload_path.is_relative_to(ROOT):
         parser.error("Payload must be inside repository")

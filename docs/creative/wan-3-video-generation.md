@@ -6,42 +6,52 @@ Generate ecommerce videos with the wan3 model.
 
 Category: Video Generation Models · Creative API
 
-Generate a Wan 3 video from up to 10 image references, first and final frames, or a reference video. The model is fixed by this API, so videoType must not be supplied in the request.
-
 ## Endpoint
 
-`POST https://api.nexscope.ai/api/skill-api/v1/skills/wan-3-video-generation/run`
+MCP tool: `nexscope_wan_3_video_generation`
 
-Headers: `Authorization: Bearer YOUR_API_KEY` and `Content-Type: application/json`.
+`POST https://api.nexscope.ai/creative/wan3VideoGeneration`
 
-Execution: asynchronous; submission returns a task ID. Follow [task polling](../calling-apis.md#asynchronous-creative-apis).
+Send `Authorization: Bearer YOUR_API_KEY` and `Content-Type: application/json`.
 
-Creative API access requires an active subscription; trial credits do not enable API key access.
+Use the returned task ID to check the result without submitting another request.
 
-Task result: `GET https://api.nexscope.ai/api/skill-api/v1/skills/wan-3-video-generation/tasks/{taskId}`
+`GET https://api.nexscope.ai/creative/wan3VideoGeneration/tasks/{taskId}`
 
 ## Request parameters
+
+[Complete request definition](../../schemas/wan-3-video-generation.request.json)
 
 | Name | Type | Required | Description | Constraints |
 |---|---|---|---|---|
 | `videoTime` | integer | Yes | Video duration in seconds. Supported values: 5, 10, 15, 20, 25, 30. | {"allowedValues": [5, 10, 15, 20, 25, 30]} |
-| `prompt` | string | Yes | Video generation prompt describing motion, subject consistency, camera movement, and the ecommerce scene. Maximum 2000 characters. | {"maxLength": 2000} |
-| `promptOptimizer` | boolean | No | Whether Nexscope should optimize the video prompt before generation. Defaults to false. | {} |
-| `isPro` | boolean | No | Whether to use the model's professional generation mode when supported. Defaults to false. | {} |
+| `prompt` | string | Yes | Video generation prompt describing motion, subject consistency, camera movement, and the ecommerce scene. Maximum 10000 characters. | {"maxLength": 10000} |
+| `promptOptimizer` | boolean | No | Whether Nexscope should optimize the video prompt before generation. Defaults to false. |  |
+| `isPro` | boolean | No | Whether to use the model's professional generation mode when supported. Defaults to false. |  |
 | `resolution` | string | Yes | Output resolution. Supported values: 480p, 720p, 1080p. | {"allowedValues": ["480p", "720p", "1080p"]} |
-| `imageUrl` | string | No | Public URL of a first-frame or primary reference image. | {} |
-| `imageList` | array | No | Public reference image URLs. Provide 1 to 10 images. | {"maxItems": 10, "minItems": 1} |
+| `imageUrl` | string | No | Public URL of a first-frame or primary reference image. |  |
+| `imageList` | array | No | Public reference image URLs. Provide 1 to 10 images. | {"minItems": 1, "maxItems": 10} |
 | `video` | array | No | Optional public reference-video URL list. Reference-video mode cannot be combined with image references or a final-frame image. | {"minItems": 1, "conflictsWith": ["imageUrl", "imageList", "lastFrameImageUrl"]} |
+| `audio` | array | No | Optional mp3/wav reference audio URLs, <=15 MB each. Up to 5 clips, each 1..15s and total <=15s. Requires an image or reference video. Describe how the audio should influence the video in prompt. | {"conflictsWith": ["lastFrameImageUrl"], "maxItems": 5} |
 | `aspectRatio` | string | No | Target video aspect ratio supported by this model. Supported values: 16:9, 4:3, 1:1, 3:4, 9:16. | {"allowedValues": ["16:9", "4:3", "1:1", "3:4", "9:16"]} |
 | `lastFrameImageUrl` | string | No | Optional public URL of the final-frame image. Use imageUrl for the first frame; do not combine first-and-last-frame mode with imageList or video. | {"conflictsWith": ["imageList", "video"]} |
 
-The table summarizes the published fields. Consult the full request definition for nested objects, alternatives, and conditional requirements.
+### Required alternatives
 
-### Alternative required fields
+```json
+[
+  {
+    "fields": [
+      "imageUrl",
+      "imageList",
+      "video"
+    ],
+    "message": "Add at least one reference using imageUrl, imageList, or video."
+  }
+]
+```
 
-- Add at least one reference using imageUrl, imageList, or video. Fields: `imageUrl`, `imageList`, `video`.
-
-### Media constraints
+### Asset upload constraints
 
 ```json
 [
@@ -96,11 +106,29 @@ The table summarizes the published fields. Consult the full request definition f
     "maxAspectRatio": null
   },
   {
-    "fieldName": "lastFrameImageUrl",
-    "mediaKind": "video",
+    "fieldName": "audio",
+    "mediaKind": "audio",
     "acceptedContentTypes": [
-      "video/mp4",
-      "video/quicktime"
+      "audio/mpeg",
+      "audio/wav",
+      "audio/x-wav"
+    ],
+    "maxFileSizeBytes": "15728640",
+    "maxFiles": 5,
+    "minWidthPixels": null,
+    "maxWidthPixels": null,
+    "minHeightPixels": null,
+    "maxHeightPixels": null,
+    "minAspectRatio": null,
+    "maxAspectRatio": null
+  },
+  {
+    "fieldName": "lastFrameImageUrl",
+    "mediaKind": "image",
+    "acceptedContentTypes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
     ],
     "maxFileSizeBytes": "20971520",
     "maxFiles": 1,
@@ -116,14 +144,18 @@ The table summarizes the published fields. Consult the full request definition f
 
 ## Call this API
 
-Run these commands from the repository root after [setting your API key](../../README.md#1-get-and-configure-your-api-key). Copy the sample to a separate file and replace illustrative URLs, IDs, search terms, and required values before submitting. Sample responses are documentation fixtures, not live results.
+Replace illustrative values and review the payload before submitting. Running without `--dry-run` may consume credits or change account data.
 
 ```bash
 cp payloads/wan-3-video-generation.json request.json
-# Edit request.json for your inputs.
-bash examples/curl/run.sh wan-3-video-generation request.json
-# Or: node examples/javascript/run.mjs wan-3-video-generation request.json
-# Or: python3 examples/python/run.py wan-3-video-generation request.json
+python3 examples/python/run.py wan-3-video-generation request.json --dry-run
+node examples/javascript/run.mjs wan-3-video-generation request.json --dry-run
+```
+
+Check an existing task with the same account.
+
+```bash
+python3 examples/python/run.py wan-3-video-generation --task TASK_ID --dry-run
 ```
 
 ### Published request example
@@ -139,29 +171,22 @@ bash examples/curl/run.sh wan-3-video-generation request.json
 
 ## Response
 
-Follow the response envelope and field paths in the current official API reference linked above. HTTP 200 alone does not establish business success; when the response includes `code`, check that it is `0` before reading `data`. For asynchronous APIs, distinguish the submission receipt from the final task result and follow the documented task polling contract. The response example below is a historical definition-service fixture; it has not been reconciled with the current HTTP response envelope and must not be used to infer top-level field paths.
+[Complete response definition](../../schemas/wan-3-video-generation.response.json) · [Response example](../../examples/responses/wan-3-video-generation.json)
 
-### Published response example
+Check the outer `code` for success before using `data`. Check the task status and any item-level errors before taking further action. Keep the request trace when reporting errors.
 
 ```json
 {
-  "taskId": "6b3f1c61-1b7d-4a59-8a7d-3b23e4b0c9e2",
-  "status": "PENDING",
-  "message": "The task has been created. Use taskId to query the result."
+  "data": {
+    "taskId": "example-task",
+    "status": "PENDING",
+    "result": null
+  },
+  "code": 0,
+  "msg": null,
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
 }
 ```
-
-## Full definitions
-
-- [Request definition](../../schemas/wan-3-video-generation.request.json) — field-descriptors
-- [Response definition](../../schemas/wan-3-video-generation.response.json) — field-descriptors
-- [Editable request sample](../../payloads/wan-3-video-generation.json)
-- [Response fixture](../../examples/responses/wan-3-video-generation.json)
-
-Some source definitions use field descriptors rather than JSON Schema; these are preserved and labeled rather than presented as strict validation schemas.
-
-## MCP
-
-Tool name: `nexscope_wan_3_video_generation`. See [MCP integration](../calling-apis.md#mcp).
-
-Source retrieved: 2026-09-10. See [source and validation notes](../source-notes.md).

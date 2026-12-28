@@ -1,0 +1,12 @@
+{
+  "slug": "patent-references-v2",
+  "name": "Patent References API",
+  "platform": "cross-platform",
+  "category": "data-zy-patent",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/patent/referencesV2",
+  "payload": "payloads/patent-references-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/patent-references-v2?co-from=github-ecommerce-api"
+}

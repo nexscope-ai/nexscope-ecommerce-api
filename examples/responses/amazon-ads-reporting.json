@@ -1,7 +1,15 @@
 {
-  "status": "PENDING",
-  "reportId": "report-id",
-  "documentToken": "opaque-document-token",
-  "content": {},
-  "contentType": "application/json"
+  "data": {
+    "status": "PENDING",
+    "reportId": "report-id",
+    "documentToken": "opaque-document-token",
+    "content": {},
+    "contentType": "application/json"
+  },
+  "code": 0,
+  "msg": null,
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
 }

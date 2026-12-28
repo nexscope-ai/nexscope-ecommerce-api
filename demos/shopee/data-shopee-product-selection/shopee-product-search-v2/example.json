@@ -1,0 +1,12 @@
+{
+  "slug": "shopee-product-search-v2",
+  "name": "Shopee Product Search API",
+  "platform": "shopee",
+  "category": "data-shopee-product-selection",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/shopee/productSearchV2",
+  "payload": "payloads/shopee-product-search-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/shopee-product-search-v2?co-from=github-ecommerce-api"
+}

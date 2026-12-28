@@ -1,0 +1,12 @@
+{
+  "slug": "data-tiktok-trends-list-seller",
+  "name": "TikTok Categories and Creators: list Seller API",
+  "platform": "tiktok",
+  "category": "data-et-tiktok",
+  "mode": "mcp",
+  "endpoint": "https://api.nexscope.ai/api/skill-api/v1/mcp",
+  "payload": "demos/tiktok/data-et-tiktok/data-tiktok-trends-list-seller/request.json",
+  "mcpToolName": "nexscope_data_tiktok_trends_list_seller",
+  "source": "live API Docs",
+  "documentation": "https://www.nexscope.ai/api-docs/data-tiktok-trends-list-seller?co-from=github-ecommerce-api"
+}

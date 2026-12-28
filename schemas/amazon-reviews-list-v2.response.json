@@ -1,0 +1,400 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "total": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total review count",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "data": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Review list (see review object below)",
+                  "example": [],
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "reviewId": {
+                        "type": "string",
+                        "description": "Review ID",
+                        "example": "example-id"
+                      },
+                      "asin": {
+                        "type": "string",
+                        "description": "Product ASIN",
+                        "example": "B072MQ5BRX"
+                      },
+                      "title": {
+                        "type": "string",
+                        "description": "Review title",
+                        "example": null
+                      },
+                      "text": {
+                        "type": "string",
+                        "description": "Review content",
+                        "example": null
+                      },
+                      "rating": {
+                        "type": "string",
+                        "description": "Rating",
+                        "example": null
+                      },
+                      "date": {
+                        "type": "string",
+                        "description": "Review date",
+                        "example": "2026-01-01"
+                      },
+                      "userName": {
+                        "type": "string",
+                        "description": "Reviewer name",
+                        "example": null
+                      },
+                      "verified": {
+                        "type": "boolean",
+                        "description": "Whether verified purchase",
+                        "example": false
+                      },
+                      "vine": {
+                        "type": "boolean",
+                        "description": "Whether Vine Voice review",
+                        "example": false
+                      },
+                      "numberOfHelpful": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Helpful count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "imageUrlList": {
+                        "type": "array",
+                        "description": "Review image list",
+                        "example": []
+                      },
+                      "videoUrlList": {
+                        "type": "array",
+                        "description": "Review video list",
+                        "example": []
+                      },
+                      "domainCode": {
+                        "type": "string",
+                        "description": "Country code",
+                        "example": null
+                      },
+                      "productTitle": {
+                        "type": "string",
+                        "description": "Product title",
+                        "example": null
+                      },
+                      "productRating": {
+                        "type": "string",
+                        "description": "Product rating",
+                        "example": null
+                      },
+                      "countRatings": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Product rating count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "countReviews": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Product review count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "variationId": {
+                        "type": "string",
+                        "description": "Variation ID",
+                        "example": "example-id"
+                      },
+                      "variationList": {
+                        "type": "array",
+                        "description": "Variation list",
+                        "example": []
+                      },
+                      "profilePath": {
+                        "type": "string",
+                        "description": "Reviewer profile path",
+                        "example": null
+                      },
+                      "currentPage": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Current page number",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "sortStrategy": {
+                        "type": "string",
+                        "description": "Sort strategy",
+                        "example": null
+                      },
+                      "statusCode": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Status code",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "statusMessage": {
+                        "type": "string",
+                        "description": "Status message",
+                        "example": null
+                      },
+                      "locale": {
+                        "type": "object",
+                        "description": "Locale information",
+                        "example": {}
+                      },
+                      "reviewSummary": {
+                        "type": "object",
+                        "description": "Review summary data",
+                        "example": {}
+                      },
+                      "filters": {
+                        "type": "object",
+                        "description": "Applied filter conditions",
+                        "example": {}
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "columns": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Rendered columns",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costToken": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total token consumption",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Render style",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "title": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific response title.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sourceType": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific source platform type.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costTime": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Execution time reported by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "page": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageSize": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Page size returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageItemCount": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Item count on the current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "totalPage": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total page count returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "dataSnapshotMonth": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Data snapshot month returned by the upstream provider.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [],
+          "additionalProperties": true
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

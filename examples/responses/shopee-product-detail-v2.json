@@ -1,0 +1,17 @@
+{
+  "data": {
+    "product": {
+      "images": [],
+      "name": "Example Shopee product",
+      "itemId": "29691169956",
+      "shopId": "9641401",
+      "models": []
+    }
+  },
+  "code": 0,
+  "msg": null,
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
+}

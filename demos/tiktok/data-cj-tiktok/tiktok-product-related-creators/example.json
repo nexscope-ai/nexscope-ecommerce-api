@@ -1,0 +1,12 @@
+{
+  "slug": "tiktok-product-related-creators",
+  "name": "TikTok Product Related Creators API",
+  "platform": "tiktok",
+  "category": "data-cj-tiktok",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/tiktok/productRelatedCreators",
+  "payload": "payloads/tiktok-product-related-creators.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/tiktok-product-related-creators?co-from=github-ecommerce-api"
+}

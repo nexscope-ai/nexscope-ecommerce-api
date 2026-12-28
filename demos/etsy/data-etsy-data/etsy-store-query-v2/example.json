@@ -1,0 +1,12 @@
+{
+  "slug": "etsy-store-query-v2",
+  "name": "Etsy Store Query API",
+  "platform": "etsy",
+  "category": "data-etsy-data",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/etsy/storeQueryV2",
+  "payload": "payloads/etsy-store-query-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/etsy-store-query-v2?co-from=github-ecommerce-api"
+}

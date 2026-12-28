@@ -1,0 +1,12 @@
+{
+  "slug": "patent-detailed-bibliography-v2",
+  "name": "Patent Detailed Bibliography API",
+  "platform": "cross-platform",
+  "category": "data-zy-patent",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/patent/detailedBibliographyV2",
+  "payload": "payloads/patent-detailed-bibliography-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/patent-detailed-bibliography-v2?co-from=github-ecommerce-api"
+}

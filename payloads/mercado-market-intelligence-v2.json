@@ -1,0 +1,8 @@
+{
+  "arguments": {
+    "query": "celulares",
+    "limit": 10,
+    "market_code": "MLM"
+  },
+  "toolName": "search_categories"
+}

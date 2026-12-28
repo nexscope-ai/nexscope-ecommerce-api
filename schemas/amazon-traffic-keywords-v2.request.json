@@ -1,0 +1,101 @@
+{
+  "type": "object",
+  "description": "Request parameters documented by ecommerce.amazon-traffic-keywords.",
+  "fields": [
+    {
+      "name": "marketplace",
+      "type": "string",
+      "required": true,
+      "description": "Marketplace site, default US: US, JP, UK, DE, FR, IT, ES, CA, IN",
+      "example": "US",
+      "constraints": {}
+    },
+    {
+      "name": "asin",
+      "type": "string",
+      "required": true,
+      "description": "Product ASIN to reverse lookup; max length 1000",
+      "example": "B072MQ5BRX",
+      "constraints": {}
+    },
+    {
+      "name": "month",
+      "type": "string",
+      "required": false,
+      "description": "Historical month in yyyyMM format; omit for the latest 30 days",
+      "example": "202608",
+      "constraints": {}
+    },
+    {
+      "name": "page",
+      "type": "integer",
+      "required": false,
+      "description": "Current page",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "size",
+      "type": "integer",
+      "required": false,
+      "description": "Items per page, default 50, from 1 to 100; at most 2000 records can be queried",
+      "example": 50,
+      "constraints": {}
+    },
+    {
+      "name": "keyword",
+      "type": "string",
+      "required": false,
+      "description": "Keyword filter; max length 1000",
+      "example": "phone case",
+      "constraints": {}
+    },
+    {
+      "name": "badges",
+      "type": "string",
+      "required": false,
+      "description": "Traffic keyword type (impression position), see [Badges Enum](#badges-enum)",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "trafficKeywordTypes",
+      "type": "string",
+      "required": false,
+      "description": "Traffic share type, see [trafficKeywordTypes Enum](#traffickeywordtypes-enum)",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "conversionKeywordTypes",
+      "type": "string",
+      "required": false,
+      "description": "Comma-separated conversion types: excellent, stable, lost, invalid",
+      "example": "excellent",
+      "constraints": {}
+    },
+    {
+      "name": "orderField",
+      "type": "string",
+      "required": false,
+      "description": "Sort field, default rankPosition; see documented orderField options",
+      "example": "rankPosition",
+      "constraints": {}
+    },
+    {
+      "name": "orderDesc",
+      "type": "boolean",
+      "required": false,
+      "description": "Whether to sort in descending order",
+      "example": false,
+      "constraints": {}
+    }
+  ],
+  "example": {
+    "marketplace": "US",
+    "asin": "B072MQ5BRX",
+    "page": 1,
+    "size": 50
+  },
+  "jsonSchema": null
+}

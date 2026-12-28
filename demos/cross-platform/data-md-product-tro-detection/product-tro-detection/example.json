@@ -1,0 +1,12 @@
+{
+  "slug": "product-tro-detection",
+  "name": "Product TRO Detection API",
+  "platform": "cross-platform",
+  "category": "data-md-product-tro-detection",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/product/troDetection",
+  "payload": "payloads/product-tro-detection.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/product-tro-detection?co-from=github-ecommerce-api"
+}

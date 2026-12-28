@@ -1,4 +1,5 @@
 import java.net.URI;
+import java.security.MessageDigest;
 import java.net.http.HttpClient;
 import java.net.http.HttpRequest;
 import java.net.http.HttpResponse;
@@ -21,11 +22,22 @@ public class Run {
         Path folder = Path.of(args[0]).toAbsolutePath().normalize();
         Path root = Path.of("").toAbsolutePath().normalize();
         if (!folder.startsWith(root.resolve("demos"))) throw new IllegalArgumentException("Example must be inside demos/");
-        String config = Files.readString(folder.resolve("example.json"), StandardCharsets.UTF_8);
+        Path configFile = folder.resolve("example.json");
+        if (!Files.exists(configFile)) {
+            String oldPath = root.relativize(folder).toString().replace(java.io.File.separatorChar, '/');
+            byte[] hash = MessageDigest.getInstance("SHA-256").digest(oldPath.getBytes(StandardCharsets.UTF_8));
+            StringBuilder key = new StringBuilder();
+            for (byte b : hash) key.append(String.format("%02x", b & 255));
+            configFile = root.resolve("examples/compat/demos").resolve(key + ".json");
+        }
+        String config = Files.readString(configFile, StandardCharsets.UTF_8);
         Path payloadPath = root.resolve(field(config, "payload")).normalize();
         if (!payloadPath.startsWith(root)) throw new IllegalArgumentException("Payload must be inside repository");
         String request = Files.readString(payloadPath, StandardCharsets.UTF_8).trim();
         String endpoint = field(config, "endpoint");
+        if ("legacy".equals(endpoint)) {
+            endpoint = "https://api.nexscope.ai/api/skill-api/v1/skills/" + folder.getFileName() + "/run";
+        }
         String payload = field(config, "mode").equals("mcp")
                 ? "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"tools/call\",\"params\":{\"name\":\"" + field(config, "mcpToolName") + "\",\"arguments\":" + request + "}}"
                 : request;

@@ -1,0 +1,12 @@
+{
+  "slug": "mercado-product-selection-v2",
+  "name": "Mercado Product Selection API",
+  "platform": "mercado-libre",
+  "category": "data-mercado-selection",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/mercado/productSelectionV2",
+  "payload": "payloads/mercado-product-selection-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/mercado-product-selection-v2?co-from=github-ecommerce-api"
+}

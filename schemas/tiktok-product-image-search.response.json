@@ -1,0 +1,159 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "additionalProperties": true,
+          "properties": {
+            "request_id": {
+              "anyOf": [
+                {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "data": {
+              "additionalProperties": true,
+              "properties": {
+                "items": {
+                  "anyOf": [
+                    {
+                      "type": [
+                        "array",
+                        "null"
+                      ],
+                      "description": "Provider business records for TikTok Product Image Search. Known row fields: id, product_name, product_images, floor_price, ceiling_price, product_gmv. Missing and null fields remain unchanged; monetary values retain their original unit and runtime type.",
+                      "items": {
+                        "additionalProperties": true,
+                        "properties": {
+                          "id": {
+                            "description": "Source-documented id; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "product_id": {
+                            "description": "Source-documented product_id; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "product_name": {
+                            "description": "Source-documented product_name; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "product_images": {
+                            "description": "Source-documented product_images; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "floor_price": {
+                            "description": "Source-documented floor_price; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "ceiling_price": {
+                            "description": "Source-documented ceiling_price; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "product_rating": {
+                            "description": "Source-documented product_rating; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "product_sold_count": {
+                            "description": "Source-documented product_sold_count; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "product_gmv": {
+                            "description": "Source-documented product_gmv; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "product_l1_category": {
+                            "description": "Source-documented product_l1_category; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "product_l2_category": {
+                            "description": "Source-documented product_l2_category; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "product_l3_category": {
+                            "description": "Source-documented product_l3_category; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "country_code": {
+                            "description": "Source-documented country_code; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "region": {
+                            "description": "Source-documented region; may be absent or null. Preserve the provider value and original monetary units."
+                          }
+                        },
+                        "type": [
+                          "object",
+                          "null"
+                        ]
+                      }
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "total_count": {
+                  "anyOf": [
+                    {
+                      "type": [
+                        "integer",
+                        "null",
+                        "string"
+                      ],
+                      "description": "Total matching records.",
+                      "pattern": "^-?[0-9]+$"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              },
+              "type": [
+                "object",
+                "null"
+              ]
+            }
+          },
+          "type": "object",
+          "required": []
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

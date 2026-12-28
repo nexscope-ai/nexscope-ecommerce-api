@@ -1,0 +1,560 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "additionalProperties": true,
+          "properties": {
+            "columns": {
+              "anyOf": [
+                {
+                  "type": [
+                    "array",
+                    "null"
+                  ],
+                  "description": "Render column definitions; business records are separate.",
+                  "items": {}
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "title": {
+              "anyOf": [
+                {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "Provider render/source metadata: title."
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "Provider render/source metadata: type."
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sourceType": {
+              "anyOf": [
+                {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "Provider render/source metadata: sourceType."
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "items": {
+              "anyOf": [
+                {
+                  "type": [
+                    "array",
+                    "null"
+                  ],
+                  "description": "Returned records, including valid empty results; preserve duplicate records and unknown fields.",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "isAd": {
+                        "type": [
+                          "boolean",
+                          "null"
+                        ],
+                        "description": "Provider product flag: isAd."
+                      },
+                      "isCustom": {
+                        "type": [
+                          "boolean",
+                          "null"
+                        ],
+                        "description": "Provider product flag: isCustom."
+                      },
+                      "isPresale": {
+                        "type": [
+                          "boolean",
+                          "null"
+                        ],
+                        "description": "Provider product flag: isPresale."
+                      },
+                      "goodsId": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "Provider goodsId; preserve identifier and timestamp strings."
+                      },
+                      "mallId": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "Provider mallId; preserve identifier and timestamp strings."
+                      },
+                      "thumbnail": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "Provider thumbnail; preserve identifier and timestamp strings."
+                      },
+                      "goodsName": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "Provider goodsName; preserve identifier and timestamp strings."
+                      },
+                      "goodsNameCn": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "Provider goodsNameCn; preserve identifier and timestamp strings."
+                      },
+                      "goodsNameEn": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "Provider goodsNameEn; preserve identifier and timestamp strings."
+                      },
+                      "brand": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "Provider brand; preserve identifier and timestamp strings."
+                      },
+                      "sku": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "Provider sku; preserve identifier and timestamp strings."
+                      },
+                      "onSaleTime": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "Provider onSaleTime; preserve identifier and timestamp strings."
+                      },
+                      "mallOpenTime": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "Provider mallOpenTime; preserve identifier and timestamp strings."
+                      },
+                      "createTime": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "Provider createTime; preserve identifier and timestamp strings."
+                      },
+                      "updateTime": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "Provider updateTime; preserve identifier and timestamp strings."
+                      },
+                      "sold": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider sold; monetary values use the selected site's currency unless identified as supply prices.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "quantity": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider quantity; monetary values use the selected site's currency unless identified as supply prices.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "mallSold": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider mallSold; monetary values use the selected site's currency unless identified as supply prices.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "sales": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider sales; monetary values use the selected site's currency unless identified as supply prices.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "minPrice": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider minPrice; monetary values use the selected site's currency unless identified as supply prices.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "maxPrice": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider maxPrice; monetary values use the selected site's currency unless identified as supply prices.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "supplyPrice": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider supplyPrice; monetary values use the selected site's currency unless identified as supply prices.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "minSupplyPrice": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider minSupplyPrice; monetary values use the selected site's currency unless identified as supply prices.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "medianSupplyPrice": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider medianSupplyPrice; monetary values use the selected site's currency unless identified as supply prices.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "maxSupplyPrice": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider maxSupplyPrice; monetary values use the selected site's currency unless identified as supply prices.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "goodsScore": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider goodsScore; monetary values use the selected site's currency unless identified as supply prices.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "reviewNum": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider reviewNum; monetary values use the selected site's currency unless identified as supply prices.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "hostingMode": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider hostingMode; monetary values use the selected site's currency unless identified as supply prices.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "status": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider status; monetary values use the selected site's currency unless identified as supply prices.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "similarNum": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider similarNum; monetary values use the selected site's currency unless identified as supply prices.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "catIds": {
+                        "type": [
+                          "array",
+                          "null"
+                        ],
+                        "description": "Associated category identifiers.",
+                        "items": {}
+                      },
+                      "catItems": {
+                        "type": [
+                          "array",
+                          "null"
+                        ],
+                        "description": "Category paths: catId, catName, catLevel, parentCatId and isLeaf.",
+                        "items": {}
+                      },
+                      "daySold": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider day Sold metric; sales revenue uses site currency.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "daySoldRate": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider growth rate for day Sold.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "daySales": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider day Sales metric; sales revenue uses site currency.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "daySalesRate": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider growth rate for day Sales.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "weekSold": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider week Sold metric; sales revenue uses site currency.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "weekSoldRate": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider growth rate for week Sold.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "weekSales": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider week Sales metric; sales revenue uses site currency.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "weekSalesRate": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider growth rate for week Sales.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "monthSold": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider month Sold metric; sales revenue uses site currency.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "monthSoldRate": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider growth rate for month Sold.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "monthSales": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider month Sales metric; sales revenue uses site currency.",
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "monthSalesRate": {
+                        "type": [
+                          "number",
+                          "null",
+                          "string"
+                        ],
+                        "description": "Provider growth rate for month Sales.",
+                        "pattern": "^-?[0-9]+$"
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "total": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "null",
+                    "string"
+                  ],
+                  "description": "Provider match count, possibly capped at 10000 for searches.",
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "regionId": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "null",
+                    "string"
+                  ],
+                  "description": "Region used for the query.",
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "page": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "null",
+                    "string"
+                  ],
+                  "description": "Current page.",
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "size": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "null",
+                    "string"
+                  ],
+                  "description": "Items per page.",
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "type": "object",
+          "required": []
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

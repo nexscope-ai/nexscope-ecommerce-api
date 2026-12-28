@@ -1,0 +1,12 @@
+{
+  "slug": "tiktok-livestream-analytics-v2",
+  "name": "Tiktok Livestream Analytics API",
+  "platform": "tiktok",
+  "category": "data-kd-tiktok",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/tiktok/livestreamAnalyticsV2",
+  "payload": "payloads/tiktok-livestream-analytics-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/tiktok-livestream-analytics-v2?co-from=github-ecommerce-api"
+}

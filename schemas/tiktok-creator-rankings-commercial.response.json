@@ -1,0 +1,183 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "additionalProperties": true,
+          "properties": {
+            "request_id": {
+              "anyOf": [
+                {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "data": {
+              "additionalProperties": true,
+              "properties": {
+                "items": {
+                  "anyOf": [
+                    {
+                      "type": [
+                        "array",
+                        "null"
+                      ],
+                      "description": "Provider business records for TikTok Creator Commercial. Known row fields: bio_email, category_label, country_code, creator_oecuid, follower_count, handle, id, interval_ecom_video_play_count_growth, interval_live_user, interval_new_follower, l1_category_aggregated_live_gmv, l1_category_aggregated_total_gmv, l1_category_aggregated_video_gmv, nickname, product_count, titkok_creator_commercial_interval_live_gmv, titkok_creator_commercial_interval_total_video_live_gmv, titkok_creator_commercial_interval_video_gmv, uid, unique_id, user_avatar, user_sell_product_l1_category. Missing and null fields remain unchanged; monetary values retain their original unit and runtime type.",
+                      "items": {
+                        "additionalProperties": true,
+                        "properties": {
+                          "bio_email": {
+                            "description": "Source-documented bio_email; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "category_label": {
+                            "description": "Source-documented category_label; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "country_code": {
+                            "description": "Source-documented country_code; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "creator_oecuid": {
+                            "description": "Source-documented creator_oecuid; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "follower_count": {
+                            "description": "Source-documented follower_count; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "handle": {
+                            "description": "Source-documented handle; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "id": {
+                            "description": "Source-documented id; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "interval_ecom_video_play_count_growth": {
+                            "description": "Source-documented interval_ecom_video_play_count_growth; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "interval_live_user": {
+                            "description": "Source-documented interval_live_user; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "interval_new_follower": {
+                            "description": "Source-documented interval_new_follower; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "l1_category_aggregated_live_gmv": {
+                            "description": "Source-documented l1_category_aggregated_live_gmv; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "l1_category_aggregated_total_gmv": {
+                            "description": "Source-documented l1_category_aggregated_total_gmv; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "l1_category_aggregated_video_gmv": {
+                            "description": "Source-documented l1_category_aggregated_video_gmv; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "nickname": {
+                            "description": "Source-documented nickname; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "product_count": {
+                            "description": "Source-documented product_count; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "titkok_creator_commercial_interval_live_gmv": {
+                            "description": "Source-documented titkok_creator_commercial_interval_live_gmv; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "titkok_creator_commercial_interval_total_video_live_gmv": {
+                            "description": "Source-documented titkok_creator_commercial_interval_total_video_live_gmv; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "titkok_creator_commercial_interval_video_gmv": {
+                            "description": "Source-documented titkok_creator_commercial_interval_video_gmv; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "uid": {
+                            "description": "Source-documented uid; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "unique_id": {
+                            "description": "Source-documented unique_id; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "user_avatar": {
+                            "description": "Source-documented user_avatar; may be absent or null. Preserve the provider value and original monetary units."
+                          },
+                          "user_sell_product_l1_category": {
+                            "description": "Source-documented user_sell_product_l1_category; may be absent or null. Preserve the provider value and original monetary units."
+                          }
+                        },
+                        "type": [
+                          "object",
+                          "null"
+                        ]
+                      }
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "total_count": {
+                  "anyOf": [
+                    {
+                      "type": [
+                        "integer",
+                        "null",
+                        "string"
+                      ],
+                      "description": "Total matching records.",
+                      "pattern": "^-?[0-9]+$"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              },
+              "type": [
+                "object",
+                "null"
+              ]
+            }
+          },
+          "type": "object",
+          "required": []
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

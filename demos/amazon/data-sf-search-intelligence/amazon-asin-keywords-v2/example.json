@@ -1,0 +1,12 @@
+{
+  "slug": "amazon-asin-keywords-v2",
+  "name": "Amazon Asin Keywords API",
+  "platform": "amazon",
+  "category": "data-sf-search-intelligence",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/amazon/asinKeywordsV2",
+  "payload": "payloads/amazon-asin-keywords-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/amazon-asin-keywords-v2?co-from=github-ecommerce-api"
+}

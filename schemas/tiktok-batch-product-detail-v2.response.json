@@ -1,0 +1,944 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "total": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Record count",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "products": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Product detail list (see product object below)",
+                  "example": [],
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "productId": {
+                        "type": "string",
+                        "description": "Product ID",
+                        "example": "example-id"
+                      },
+                      "productName": {
+                        "type": "string",
+                        "description": "Product name",
+                        "example": null
+                      },
+                      "imageUrl": {
+                        "type": "string",
+                        "description": "Product image",
+                        "example": "https://example.com/image.jpg"
+                      },
+                      "productImageUrls": {
+                        "type": "array",
+                        "description": "Product image URL list",
+                        "example": []
+                      },
+                      "region": {
+                        "type": "string",
+                        "description": "Region code",
+                        "example": "US"
+                      },
+                      "sellerId": {
+                        "type": "string",
+                        "description": "Seller ID",
+                        "example": "example-id"
+                      },
+                      "categoryId": {
+                        "type": "string",
+                        "description": "Primary category ID",
+                        "example": "example-id"
+                      },
+                      "categoryL2Id": {
+                        "type": "string",
+                        "description": "Secondary category ID",
+                        "example": "example-id"
+                      },
+                      "categoryL3Id": {
+                        "type": "string",
+                        "description": "Tertiary category ID",
+                        "example": "example-id"
+                      },
+                      "minPrice": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Minimum SKU price (USD)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "maxPrice": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Maximum SKU price (USD)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "spuAvgPrice": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "SPU average price (USD)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "productRating": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Product rating",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "reviewCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Review count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "productCommissionRate": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Product commission rate",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalSaleCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Total sales",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalSale1dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Sales in last 1 day",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalSale7dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Sales in last 7 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalSale15dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Sales in last 15 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalSale30dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Sales in last 30 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalSale60dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Sales in last 60 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalSale90dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Sales in last 90 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalSaleGmvAmt": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Total GMV",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalSaleGmv1dAmt": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "GMV in last 1 day",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalSaleGmv7dAmt": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "GMV in last 7 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalSaleGmv15dAmt": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "GMV in last 15 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalSaleGmv30dAmt": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "GMV in last 30 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalSaleGmv60dAmt": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "GMV in last 60 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalSaleGmv90dAmt": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "GMV in last 90 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalLiveCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Total livestream count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalLive1dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Livestream count in last 1 day",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalLive7dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Livestream count in last 7 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalLive15dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Livestream count in last 15 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalLive30dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Livestream count in last 30 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalLive60dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Livestream count in last 60 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalLive90dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Livestream count in last 90 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalLiveSale1dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Livestream sales in last 1 day",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalLiveSale7dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Livestream sales in last 7 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalLiveSale15dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Livestream sales in last 15 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalLiveSale30dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Livestream sales in last 30 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalLiveSale60dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Livestream sales in last 60 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalLiveSale90dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Livestream sales in last 90 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalLiveSaleGmv1dAmt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Livestream GMV in last 1 day",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalLiveSaleGmv7dAmt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Livestream GMV in last 7 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalLiveSaleGmv15dAmt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Livestream GMV in last 15 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalLiveSaleGmv30dAmt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Livestream GMV in last 30 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalLiveSaleGmv60dAmt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Livestream GMV in last 60 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalLiveSaleGmv90dAmt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Livestream GMV in last 90 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalVideoCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Total video count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalVideo1dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Video count in last 1 day",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalVideo7dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Video count in last 7 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalVideo15dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Video count in last 15 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalVideo30dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Video count in last 30 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalVideo60dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Video count in last 60 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalVideo90dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Video count in last 90 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalIflCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Total creator count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalIflVideo1dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Creator video count in last 1 day",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalIflVideo7dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Creator video count in last 7 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalIflVideo15dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Creator video count in last 15 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalIflVideo30dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Creator video count in last 30 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalIflVideo60dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Creator video count in last 60 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalIflVideo90dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Creator video count in last 90 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalIflLive1dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Creator livestream count in last 1 day",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalIflLive7dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Creator livestream count in last 7 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalIflLive15dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Creator livestream count in last 15 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalIflLive30dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Creator livestream count in last 30 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalIflLive60dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Creator livestream count in last 60 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalIflLive90dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Creator livestream count in last 90 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalViewsCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Total view count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalViews1dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Views in last 1 day",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalViews7dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Views in last 7 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalViews15dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Views in last 15 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalViews30dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Views in last 30 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalViews60dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Views in last 60 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalViews90dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Views in last 90 days",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "discount": {
+                        "type": "string",
+                        "description": "Discount info",
+                        "example": null
+                      },
+                      "freeShipping": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Whether free shipping",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "salesFlag": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Primary shipping method",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "salesTrendFlag": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Sales trend indicator: 0=stable, 1=rising, 2=falling",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "isSShop": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Whether fully managed store",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "offMark": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Product delisting indicator",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "firstCrawlDt": {
+                        "type": "string",
+                        "description": "First crawl date",
+                        "example": null
+                      },
+                      "descDetail": {
+                        "type": "string",
+                        "description": "Product detail description",
+                        "example": null
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "columns": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Rendered columns",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Render style",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costToken": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Token cost",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "title": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific response title.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sourceType": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific source platform type.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costTime": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Execution time reported by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "page": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageSize": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Page size returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageItemCount": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Item count on the current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "totalPage": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total page count returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "dataSnapshotMonth": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Data snapshot month returned by the upstream provider.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [],
+          "additionalProperties": true
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

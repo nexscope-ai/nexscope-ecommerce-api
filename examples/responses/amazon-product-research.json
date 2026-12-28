@@ -1,36 +1,44 @@
 {
-  "directoryType": "amazon-product-research-directory",
-  "goal": "all",
-  "count": 33,
-  "recommendedApis": [
-    {
-      "slug": "amazon-search",
-      "operation": "amazon_search",
-      "typicalFields": [
-        "keyword",
-        "marketplace"
-      ],
-      "requestExample": {
-        "keyword": "wireless speaker",
-        "marketplace": "US"
+  "data": {
+    "directoryType": "amazon-product-research-directory",
+    "goal": "all",
+    "count": 33,
+    "recommendedApis": [
+      {
+        "typicalFields": [
+          "keyword",
+          "marketplace"
+        ],
+        "requestExample": {
+          "marketplace": "US",
+          "keyword": "wireless speaker"
+        },
+        "reason": "Search Amazon storefront results by keyword.",
+        "endpoint": "/amazon/searchV3",
+        "slug": "amazon-search-v2",
+        "operation": "amazon_search"
       },
-      "reason": "Search Amazon storefront results by keyword.",
-      "endpoint": "/api/skill-api/v1/skills/amazon-search/run"
-    },
-    {
-      "slug": "amazon-alexa-search",
-      "operation": "amazon_alexa_search",
-      "typicalFields": [
-        "keyword",
-        "marketplace"
-      ],
-      "requestExample": {
-        "keyword": "wireless speaker",
-        "marketplace": "US"
-      },
-      "reason": "Search Amazon Alexa ranking and product results.",
-      "endpoint": "/api/skill-api/v1/skills/amazon-alexa-search/run"
-    }
-  ],
-  "usage": "Invoke one recommended API directly for the actual research result."
+      {
+        "typicalFields": [
+          "keyword",
+          "marketplace"
+        ],
+        "requestExample": {
+          "marketplace": "US",
+          "keyword": "wireless speaker"
+        },
+        "reason": "Search Amazon Alexa ranking and product results.",
+        "endpoint": "/amazon/alexaSearchV2",
+        "slug": "amazon-alexa-search-v2",
+        "operation": "amazon_alexa_search"
+      }
+    ],
+    "usage": "Invoke one recommended API directly for the actual research result."
+  },
+  "code": 0,
+  "msg": null,
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
 }

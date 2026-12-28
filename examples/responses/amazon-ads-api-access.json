@@ -1,13 +1,21 @@
 {
-  "authorizationUrl": "https://example.com/authorize",
-  "state": "opaque-state",
-  "expiresAt": "1760000000000",
-  "connections": [],
-  "profiles": [
-    {
-      "profileId": "123456789",
-      "countryCode": "US",
-      "currencyCode": "USD"
-    }
-  ]
+  "data": {
+    "authorizationUrl": "https://example.com/authorize",
+    "state": "opaque-state",
+    "expiresAt": "1760000000000",
+    "connections": [],
+    "profiles": [
+      {
+        "profileId": "123456789",
+        "countryCode": "US",
+        "currencyCode": "USD"
+      }
+    ]
+  },
+  "code": 0,
+  "msg": null,
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
 }

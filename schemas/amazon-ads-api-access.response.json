@@ -1,212 +1,284 @@
 {
-  "type": "object",
-  "description": "Returns authorization or safe connection metadata without provider credentials.",
-  "fields": [
-    {
-      "name": "authorizationUrl",
-      "type": "string",
-      "required": false,
-      "description": "OAuth URL to open in a browser.",
-      "example": "https://example.com/authorize",
-      "constraints": {}
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "authorizationUrl": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "OAuth URL to open in a browser.",
+                  "example": "https://example.com/authorize"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "state": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Opaque OAuth state used only by the backend callback.",
+                  "example": "opaque-state"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "expiresAt": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Authorization state expiry timestamp in milliseconds.",
+                  "example": "1760000000000",
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "connections": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Safe owned Amazon Ads connection metadata.",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "profiles": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Safe Amazon Ads profiles for the selected connection.",
+                  "example": [],
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "profileId": {
+                        "type": "string",
+                        "description": "Amazon Ads profile ID.",
+                        "example": "123456789"
+                      },
+                      "countryCode": {
+                        "type": "string",
+                        "description": "Profile country code.",
+                        "example": "US"
+                      },
+                      "currencyCode": {
+                        "type": "string",
+                        "description": "Profile currency code.",
+                        "example": "USD"
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific render or payload type.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "title": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific response title.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sourceType": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific source platform type.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costToken": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Token cost reported by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costTime": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Execution time reported by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "page": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageSize": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Page size returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageItemCount": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Item count on the current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "totalPage": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total page count returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "dataSnapshotMonth": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Data snapshot month returned by the upstream provider.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [],
+          "additionalProperties": true
+        },
+        {
+          "type": "null"
+        }
+      ]
     },
-    {
-      "name": "state",
-      "type": "string",
-      "required": false,
-      "description": "Opaque OAuth state used only by the backend callback.",
-      "example": "opaque-state",
-      "constraints": {}
-    },
-    {
-      "name": "expiresAt",
+    "code": {
       "type": "integer",
-      "required": false,
-      "description": "Authorization state expiry timestamp in milliseconds.",
-      "example": "1760000000000",
-      "constraints": {}
+      "description": "0 means accepted or successful; nonzero is a platform error."
     },
-    {
-      "name": "connections",
-      "type": "array",
-      "required": false,
-      "description": "Safe owned Amazon Ads connection metadata.",
-      "example": [],
-      "constraints": {}
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
     },
-    {
-      "name": "profiles",
-      "type": "array",
-      "required": false,
-      "description": "Safe Amazon Ads profiles for the selected connection.",
-      "example": [],
-      "constraints": {}
-    },
-    {
-      "name": "profiles[].profileId",
+    "ts": {
       "type": "string",
-      "required": false,
-      "description": "Amazon Ads profile ID.",
-      "example": "123456789",
-      "constraints": {}
+      "description": "Epoch milliseconds."
     },
-    {
-      "name": "profiles[].countryCode",
+    "time": {
       "type": "string",
-      "required": false,
-      "description": "Profile country code.",
-      "example": "US",
-      "constraints": {}
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
     },
-    {
-      "name": "profiles[].currencyCode",
+    "cost": {
       "type": "string",
-      "required": false,
-      "description": "Profile currency code.",
-      "example": "USD",
-      "constraints": {}
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
     },
-    {
-      "name": "errcode",
-      "type": "integer",
-      "required": false,
-      "description": "Upstream status code returned by the provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "errmsg",
-      "type": "string",
-      "required": false,
-      "description": "Upstream status message returned by the provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "code",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific status code.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "msg",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific status message.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "message",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific message.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "type",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific render or payload type.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "title",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific response title.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "sourceType",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific source platform type.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "sourceTool",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific source tool name.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "costToken",
-      "type": "integer",
-      "required": false,
-      "description": "Token cost reported by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "costTime",
-      "type": "integer",
-      "required": false,
-      "description": "Execution time reported by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "page",
-      "type": "integer",
-      "required": false,
-      "description": "Current page returned by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "pageSize",
-      "type": "integer",
-      "required": false,
-      "description": "Page size returned by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "pageItemCount",
-      "type": "integer",
-      "required": false,
-      "description": "Item count on the current page returned by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "totalPage",
-      "type": "integer",
-      "required": false,
-      "description": "Total page count returned by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "dataSnapshotMonth",
-      "type": "string",
-      "required": false,
-      "description": "Data snapshot month returned by the upstream provider.",
-      "example": null,
-      "constraints": {}
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
     }
-  ],
-  "example": {
-    "authorizationUrl": "https://example.com/authorize",
-    "state": "opaque-state",
-    "expiresAt": "1760000000000",
-    "connections": [],
-    "profiles": [
-      {
-        "profileId": "123456789",
-        "countryCode": "US",
-        "currencyCode": "USD"
-      }
-    ]
   },
-  "jsonSchema": null
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
 }

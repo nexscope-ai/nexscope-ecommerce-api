@@ -1,0 +1,21 @@
+{
+  "data": {
+    "total": 1,
+    "productNum": 1,
+    "products": [
+      {
+        "productId": "example-id",
+        "previewImageUrl": "https://example.com/image.jpg",
+        "storeId": "example-id",
+        "shopId": "example-id"
+      }
+    ],
+    "columns": []
+  },
+  "code": 0,
+  "msg": null,
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
+}

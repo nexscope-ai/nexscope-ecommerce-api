@@ -1,0 +1,12 @@
+{
+  "slug": "tiktok-product-search-v2",
+  "name": "TikTok Product Market Search API",
+  "platform": "tiktok",
+  "category": "data-cj-tiktok",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/tiktok/productSearchV2",
+  "payload": "payloads/tiktok-product-search-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/tiktok-product-search-v2?co-from=github-ecommerce-api"
+}

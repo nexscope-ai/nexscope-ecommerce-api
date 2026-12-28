@@ -1,0 +1,12 @@
+{
+  "slug": "walmart-product-analysis-v2",
+  "name": "Walmart Product Analysis API",
+  "platform": "walmart",
+  "category": "data-st-walmart",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/walmart/productAnalysisV2",
+  "payload": "payloads/walmart-product-analysis-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/walmart-product-analysis-v2?co-from=github-ecommerce-api"
+}

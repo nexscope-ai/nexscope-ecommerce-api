@@ -10,7 +10,7 @@ Category: Patent & IP Risk · Data API
 
 `POST https://api.nexscope.ai/ai/designRegistrationDetails`
 
-The existing alias `POST https://api.nexscope.ai/api/skill-api/v1/skills/design-registration-details/run` remains supported. MCP tool name: `nexscope_design_registration_details`.
+MCP tool name: `nexscope_design_registration_details`.
 
 Headers: `Authorization: Bearer YOUR_API_KEY` and `Content-Type: application/json`.
 

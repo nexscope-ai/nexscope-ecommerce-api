@@ -28,6 +28,25 @@ class Clients(unittest.TestCase):
             code, out, _ = self.invoke(['amazon-search', str(ROOT/'payloads/amazon-search.json'), '--dry-run'])
             self.assertEqual(code, 0)
             self.assertEqual(json.loads(out)['body'], {'keyword': 'phone case', 'includeSellerSpriteData': False, 'page': 1})
+            self.assertEqual(json.loads(out)['endpoint'].split('/')[-2:], ['amazon-search', 'run'])
+            code, out, _ = self.invoke(['amazon-search-v2', str(ROOT/'payloads/amazon-search-v2.json'), '--dry-run'])
+            self.assertEqual(code, 0)
+            self.assertEqual(json.loads(out)['body'], {'keyword': 'phone case', 'includeEnrichment': False, 'page': 1})
+            self.assertEqual(json.loads(out)['endpoint'], 'https://api.nexscope.ai/amazon/searchV3')
+            network.assert_not_called()
+
+    def test_legacy_payload_and_task_stay_on_their_own_contract(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(client, 'urlopen') as network:
+            path = Path(tmp) / 'payload.json'
+            body = {'keyword': 'test', 'includeSellerSpriteData': True, 'extra': [False, 1]}
+            path.write_text(json.dumps(body), encoding='utf-8')
+            self.assertEqual(client.prepare('amazon-search', path),
+                             ('POST', 'https://api.nexscope.ai/api/skill-api/v1/skills/amazon-search/run', body))
+            self.assertEqual(client.prepare('seo-trustpilot-search', task='abc-123'),
+                             ('GET', 'https://api.nexscope.ai/api/skill-api/v1/skills/seo-trustpilot-search/tasks/abc-123', None))
+            for unknown in ('../amazon-search', 'unknown-test-slug'):
+                with self.assertRaises(ValueError):
+                    client.prepare(unknown, path)
             network.assert_not_called()
 
     def test_missing_key_does_not_send(self):
@@ -45,7 +64,7 @@ class Clients(unittest.TestCase):
     def test_task_query_uses_get_and_rejects_sync(self):
         method, endpoint, body = client.prepare('background-remover', task='task-123')
         self.assertEqual(method, 'GET'); self.assertIsNone(body)
-        self.assertTrue(endpoint.endswith('/background-remover/tasks/task-123'))
+        self.assertEqual(endpoint, 'https://api.nexscope.ai/creative/backgroundRemover/tasks/task-123')
         with self.assertRaises(ValueError): client.prepare('amazon-search', task='task-123')
         with self.assertRaises(ValueError): client.prepare('background-remover', task='../other')
 

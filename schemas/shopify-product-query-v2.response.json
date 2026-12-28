@@ -1,0 +1,356 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "total": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Number of results returned on this page",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "productNum": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total number of matching products (upstream product_num)",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "products": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Shopify product list",
+                  "example": [],
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "productId": {
+                        "type": "string",
+                        "description": "Product ID",
+                        "example": "example-id"
+                      },
+                      "title": {
+                        "type": "string",
+                        "description": "Product title",
+                        "example": null
+                      },
+                      "productLink": {
+                        "type": "string",
+                        "description": "Product link",
+                        "example": null
+                      },
+                      "previewImageUrl": {
+                        "type": "string",
+                        "description": "Main image URL",
+                        "example": "https://example.com/image.jpg"
+                      },
+                      "country": {
+                        "type": "string",
+                        "description": "Shipping country",
+                        "example": null
+                      },
+                      "minPrice": {
+                        "type": "string",
+                        "description": "Minimum price",
+                        "example": null
+                      },
+                      "maxPrice": {
+                        "type": "string",
+                        "description": "Maximum price",
+                        "example": null
+                      },
+                      "storeId": {
+                        "type": "string",
+                        "description": "Store ID",
+                        "example": "example-id"
+                      },
+                      "shopId": {
+                        "type": "string",
+                        "description": "Shopify shop ID",
+                        "example": "example-id"
+                      },
+                      "storeLink": {
+                        "type": "string",
+                        "description": "Store link",
+                        "example": null
+                      },
+                      "storeRank": {
+                        "type": "string",
+                        "description": "Store rank",
+                        "example": null
+                      },
+                      "competitorCount": {
+                        "type": "string",
+                        "description": "Competition (number of stores selling)",
+                        "example": null
+                      },
+                      "facebookAdCount": {
+                        "type": "string",
+                        "description": "Facebook ad count",
+                        "example": null
+                      },
+                      "weekOrderCount": {
+                        "type": "string",
+                        "description": "Weekly order count (string)",
+                        "example": null
+                      },
+                      "weekRevenueCount": {
+                        "type": "string",
+                        "description": "Weekly revenue",
+                        "example": null
+                      },
+                      "weekRevenueGrowth": {
+                        "type": "string",
+                        "description": "Weekly revenue growth rate (%)",
+                        "example": null
+                      },
+                      "shelfTime": {
+                        "type": "string",
+                        "description": "Listing time",
+                        "example": null
+                      },
+                      "isDeleted": {
+                        "type": "string",
+                        "description": "Whether delisted: 0=Listed, 1=Delisted",
+                        "example": null
+                      },
+                      "isFavourite": {
+                        "type": "string",
+                        "description": "Whether favorited",
+                        "example": null
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "columns": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Columns for rendering",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "title": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Title (Shopify Product Query)",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sourceType": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Source type: shopify",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Render style: tableListWorkbenches",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costToken": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Token cost reported by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costTime": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Execution time reported by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "page": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageSize": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Page size returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageItemCount": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Item count on the current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "totalPage": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total page count returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "dataSnapshotMonth": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Data snapshot month returned by the upstream provider.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [],
+          "additionalProperties": true
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

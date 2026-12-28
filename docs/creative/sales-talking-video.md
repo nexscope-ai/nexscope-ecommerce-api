@@ -6,35 +6,33 @@ Generate a talking sales video.
 
 Category: Multimodal AI · Creative API
 
-Create a product-selling video from prompt and product image references.
-
 ## Endpoint
 
-`POST https://api.nexscope.ai/api/skill-api/v1/skills/sales-talking-video/run`
+MCP tool: `nexscope_sales_talking_video`
 
-Headers: `Authorization: Bearer YOUR_API_KEY` and `Content-Type: application/json`.
+`POST https://api.nexscope.ai/creative/salesTalkingVideo`
 
-Execution: asynchronous; submission returns a task ID. Follow [task polling](../calling-apis.md#asynchronous-creative-apis).
+Send `Authorization: Bearer YOUR_API_KEY` and `Content-Type: application/json`.
 
-Creative API access requires an active subscription; trial credits do not enable API key access.
+Use the returned task ID to check the result without submitting another request.
 
-Task result: `GET https://api.nexscope.ai/api/skill-api/v1/skills/sales-talking-video/tasks/{taskId}`
+`GET https://api.nexscope.ai/creative/salesTalkingVideo/tasks/{taskId}`
 
 ## Request parameters
 
+[Complete request definition](../../schemas/sales-talking-video.request.json)
+
 | Name | Type | Required | Description | Constraints |
 |---|---|---|---|---|
-| `prompt` | string | Yes | Sales script or creative prompt. | {} |
-| `imageList` | array | Yes | Public product image URLs. Provide up to 30 images for Seedance 2.5 or up to 9 images for the other supported models. | {"maxItemsBy": {"videoType": {"seedance-2-0": 9, "seedance-2-0-mini": 9, "seedance-2-0-fast": 9, "happyhorse-v2": 9, "seedance-2-5": 30}}, "minItems": 1, "maxItems": 30} |
-| `videoType` | string | Yes | Video model. Supported values: seedance-2-0, seedance-2-0-fast, seedance-2-0-mini, seedance-2-5, or happyhorse-v2. | {"allowedValues": ["seedance-2-0", "seedance-2-0-fast", "seedance-2-0-mini", "seedance-2-5", "happyhorse-v2"]} |
-| `videoTime` | integer | No | Target duration in seconds. Seedance 2.0, Fast, Mini, and HappyHorse V2 support 5, 10, or 15; Seedance 2.5 also supports 30. | {"allowedValuesBy": {"videoType": {"seedance-2-0": [5, 10, 15], "seedance-2-0-mini": [5, 10, 15], "seedance-2-0-fast": [5, 10, 15], "happyhorse-v2": [5, 10, 15], "seedance-2-5": [5, 10, 15, 30]}}, "allowedValues": [5, 10, 15, 30]} |
+| `prompt` | string | Yes | Sales script or creative prompt. |  |
+| `imageList` | array | Yes | Public product image URLs. Provide up to 50 images for HappyWan, up to 30 images for Seedance 2.5, or up to 9 images for the other supported models. | {"maxItems": 50, "maxItemsBy": {"videoType": {"seedance-2-5": 30, "seedance-2-0-mini": 9, "seedance-2-0-fast": 9, "happyhorse-v2": 9, "happywan": 50, "seedance-2-0": 9}}, "minItems": 1} |
+| `videoType` | string | Yes | Video model. Supported values: seedance-2-0, seedance-2-0-fast, seedance-2-0-mini, seedance-2-5, happyhorse-v2, or happywan. | {"allowedValues": ["seedance-2-0", "seedance-2-0-fast", "seedance-2-0-mini", "seedance-2-5", "happyhorse-v2", "happywan"]} |
+| `videoTime` | integer | No | Target duration in seconds. Seedance 2.0, Fast, Mini, and HappyHorse V2 support 5, 10, or 15; Seedance 2.5 also supports 30; HappyWan supports 5, 10, 15, 20, 25, 30, 35, 40, or 45. | {"allowedValues": [5, 10, 15, 20, 25, 30, 35, 40, 45], "allowedValuesBy": {"videoType": {"seedance-2-5": [5, 10, 15, 30], "seedance-2-0-mini": [5, 10, 15], "seedance-2-0-fast": [5, 10, 15], "happyhorse-v2": [5, 10, 15], "happywan": [5, 10, 15, 20, 25, 30, 35, 40, 45], "seedance-2-0": [5, 10, 15]}}} |
 | `aspectRatio` | string | No | Target aspect ratio: 16:9, 9:16, 1:1, 4:3, 3:4, or 21:9. | {"allowedValues": ["16:9", "9:16", "1:1", "4:3", "3:4", "21:9"]} |
-| `isPro` | boolean | No | Enable Pro mode for any Seedance model. HappyHorse V2 does not support Pro mode. When enabled without resolution, the default is 720p. | {"forbiddenWhen": {"videoType": ["happyhorse-v2"]}} |
-| `resolution` | string | No | Target resolution. Seedance 2.0 and 2.5 support 480p, 720p, or 1080p; Seedance Fast and Mini support 480p or 720p; HappyHorse V2 supports 720p or 1080p. | {"allowedValuesBy": {"videoType": {"seedance-2-0": ["480p", "720p", "1080p"], "seedance-2-0-mini": ["480p", "720p"], "seedance-2-0-fast": ["480p", "720p"], "happyhorse-v2": ["720p", "1080p"], "seedance-2-5": ["480p", "720p", "1080p"]}}, "allowedValues": ["480p", "720p", "1080p"]} |
+| `isPro` | boolean | No | Enable Pro mode for any Seedance model. HappyHorse V2 and HappyWan do not support Pro mode. When enabled without resolution, the default is 720p. | {"forbiddenWhen": {"videoType": ["happyhorse-v2", "happywan"]}} |
+| `resolution` | string | No | Target resolution. Seedance 2.0, Seedance 2.5, and HappyWan support 480p, 720p, or 1080p; Seedance Fast and Mini support 480p or 720p; HappyHorse V2 supports 720p or 1080p. | {"allowedValues": ["480p", "720p", "1080p"], "allowedValuesBy": {"videoType": {"seedance-2-5": ["480p", "720p", "1080p"], "seedance-2-0-mini": ["480p", "720p"], "seedance-2-0-fast": ["480p", "720p"], "happyhorse-v2": ["720p", "1080p"], "happywan": ["480p", "720p", "1080p"], "seedance-2-0": ["480p", "720p", "1080p"]}}} |
 
-The table summarizes the published fields. Consult the full request definition for nested objects, alternatives, and conditional requirements.
-
-### Media constraints
+### Asset upload constraints
 
 ```json
 [
@@ -47,7 +45,7 @@ The table summarizes the published fields. Consult the full request definition f
       "image/webp"
     ],
     "maxFileSizeBytes": "20971520",
-    "maxFiles": 30,
+    "maxFiles": 50,
     "minWidthPixels": null,
     "maxWidthPixels": null,
     "minHeightPixels": null,
@@ -60,14 +58,18 @@ The table summarizes the published fields. Consult the full request definition f
 
 ## Call this API
 
-Run these commands from the repository root after [setting your API key](../../README.md#1-get-and-configure-your-api-key). Copy the sample to a separate file and replace illustrative URLs, IDs, search terms, and required values before submitting. Sample responses are documentation fixtures, not live results.
+Replace illustrative values and review the payload before submitting. Running without `--dry-run` may consume credits or change account data.
 
 ```bash
 cp payloads/sales-talking-video.json request.json
-# Edit request.json for your inputs.
-bash examples/curl/run.sh sales-talking-video request.json
-# Or: node examples/javascript/run.mjs sales-talking-video request.json
-# Or: python3 examples/python/run.py sales-talking-video request.json
+python3 examples/python/run.py sales-talking-video request.json --dry-run
+node examples/javascript/run.mjs sales-talking-video request.json --dry-run
+```
+
+Check an existing task with the same account.
+
+```bash
+python3 examples/python/run.py sales-talking-video --task TASK_ID --dry-run
 ```
 
 ### Published request example
@@ -88,29 +90,22 @@ bash examples/curl/run.sh sales-talking-video request.json
 
 ## Response
 
-Follow the response envelope and field paths in the current official API reference linked above. HTTP 200 alone does not establish business success; when the response includes `code`, check that it is `0` before reading `data`. For asynchronous APIs, distinguish the submission receipt from the final task result and follow the documented task polling contract. The response example below is a historical definition-service fixture; it has not been reconciled with the current HTTP response envelope and must not be used to infer top-level field paths.
+[Complete response definition](../../schemas/sales-talking-video.response.json) · [Response example](../../examples/responses/sales-talking-video.json)
 
-### Published response example
+Check the outer `code` for success before using `data`. Check the task status and any item-level errors before taking further action. Keep the request trace when reporting errors.
 
 ```json
 {
-  "taskId": "6b3f1c61-1b7d-4a59-8a7d-3b23e4b0c9e2",
-  "status": "PENDING",
-  "message": "The task has been created. Use taskId to query the result."
+  "data": {
+    "taskId": "example-task",
+    "status": "PENDING",
+    "result": null
+  },
+  "code": 0,
+  "msg": null,
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
 }
 ```
-
-## Full definitions
-
-- [Request definition](../../schemas/sales-talking-video.request.json) — field-descriptors
-- [Response definition](../../schemas/sales-talking-video.response.json) — field-descriptors
-- [Editable request sample](../../payloads/sales-talking-video.json)
-- [Response fixture](../../examples/responses/sales-talking-video.json)
-
-Some source definitions use field descriptors rather than JSON Schema; these are preserved and labeled rather than presented as strict validation schemas.
-
-## MCP
-
-Tool name: `nexscope_sales_talking_video`. See [MCP integration](../calling-apis.md#mcp).
-
-Source retrieved: 2026-09-10. See [source and validation notes](../source-notes.md).

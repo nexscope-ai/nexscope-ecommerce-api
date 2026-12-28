@@ -1,0 +1,12 @@
+{
+  "slug": "amazon-reviews-list-v2",
+  "name": "Amazon Reviews List API",
+  "platform": "amazon",
+  "category": "data-amazon-front-data",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/amazon/reviewsListV2",
+  "payload": "payloads/amazon-reviews-list-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/amazon-reviews-list-v2?co-from=github-ecommerce-api"
+}

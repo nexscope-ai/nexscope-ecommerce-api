@@ -1,0 +1,31 @@
+{
+  "data": {
+    "total": 1,
+    "columns": [],
+    "costToken": 1,
+    "productNum": 1,
+    "products": [
+      {
+        "favorites": 1,
+        "favoritesWeekly": 1,
+        "imageUrl": "https://example.com/image.jpg",
+        "isBestsell": 1,
+        "isPick": 1,
+        "isRaving": 1,
+        "price": 1,
+        "productUrl": "https://example.com/image.jpg",
+        "reviews": 1,
+        "reviewsWeekly": 1,
+        "salesTotal": 1,
+        "salesWeekly": 1,
+        "status": 1
+      }
+    ]
+  },
+  "code": 0,
+  "msg": null,
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
+}

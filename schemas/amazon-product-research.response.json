@@ -1,265 +1,284 @@
 {
-  "type": "object",
-  "description": "Returns a complete directory of concrete Amazon research APIs. This endpoint does not execute a research query itself.",
-  "fields": [
-    {
-      "name": "directoryType",
-      "type": "string",
-      "required": true,
-      "description": "Identifies this response as an API directory, not a research result.",
-      "example": "amazon-product-research-directory",
-      "constraints": {}
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "directoryType": {
+              "type": "string",
+              "description": "Identifies this response as an API directory, not a research result.",
+              "example": "amazon-product-research-directory"
+            },
+            "goal": {
+              "type": "string",
+              "description": "Applied directory filter.",
+              "example": "all"
+            },
+            "count": {
+              "type": [
+                "integer",
+                "string"
+              ],
+              "description": "Number of concrete API entries returned.",
+              "example": 33,
+              "pattern": "^-?[0-9]+$"
+            },
+            "recommendedApis": {
+              "type": "array",
+              "description": "Concrete APIs that execute the selected research operation.",
+              "example": [],
+              "items": {
+                "type": "object",
+                "properties": {
+                  "operation": {
+                    "type": "string",
+                    "description": "Original Skill operation name.",
+                    "example": "amazon_search"
+                  },
+                  "slug": {
+                    "type": "string",
+                    "description": "Concrete Skill API slug to invoke.",
+                    "example": "amazon-search-v2"
+                  },
+                  "endpoint": {
+                    "type": "string",
+                    "description": "Concrete Skill API run endpoint.",
+                    "example": "/amazon/searchV3"
+                  },
+                  "reason": {
+                    "type": "string",
+                    "description": "What the concrete API executes.",
+                    "example": "Search Amazon storefront results by keyword."
+                  },
+                  "typicalFields": {
+                    "type": "array",
+                    "description": "Typical inputs for navigation; the linked API schema is authoritative.",
+                    "example": [
+                      "keyword",
+                      "marketplace"
+                    ]
+                  },
+                  "requestExample": {
+                    "type": "object",
+                    "description": "Example request for the concrete API.",
+                    "example": {
+                      "marketplace": "US",
+                      "keyword": "wireless speaker"
+                    }
+                  }
+                },
+                "required": [
+                  "operation",
+                  "slug",
+                  "endpoint",
+                  "reason",
+                  "typicalFields",
+                  "requestExample"
+                ]
+              }
+            },
+            "usage": {
+              "type": "string",
+              "description": "Next step for callers.",
+              "example": "Invoke one recommended API directly for the actual research result."
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific render or payload type.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "title": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific response title.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sourceType": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific source platform type.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costToken": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Token cost reported by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costTime": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Execution time reported by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "page": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageSize": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Page size returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageItemCount": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Item count on the current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "totalPage": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total page count returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "dataSnapshotMonth": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Data snapshot month returned by the upstream provider.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "directoryType",
+            "goal",
+            "count",
+            "recommendedApis",
+            "usage"
+          ],
+          "additionalProperties": true
+        },
+        {
+          "type": "null"
+        }
+      ]
     },
-    {
-      "name": "goal",
-      "type": "string",
-      "required": true,
-      "description": "Applied directory filter.",
-      "example": "all",
-      "constraints": {}
-    },
-    {
-      "name": "count",
+    "code": {
       "type": "integer",
-      "required": true,
-      "description": "Number of concrete API entries returned.",
-      "example": 33,
-      "constraints": {}
+      "description": "0 means accepted or successful; nonzero is a platform error."
     },
-    {
-      "name": "recommendedApis",
-      "type": "array",
-      "required": true,
-      "description": "Concrete APIs that execute the selected research operation.",
-      "example": [],
-      "constraints": {}
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
     },
-    {
-      "name": "recommendedApis[].operation",
+    "ts": {
       "type": "string",
-      "required": true,
-      "description": "Original API operation name.",
-      "example": "amazon_search",
-      "constraints": {}
+      "description": "Epoch milliseconds."
     },
-    {
-      "name": "recommendedApis[].slug",
+    "time": {
       "type": "string",
-      "required": true,
-      "description": "Concrete API API slug to invoke.",
-      "example": "amazon-search",
-      "constraints": {}
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
     },
-    {
-      "name": "recommendedApis[].endpoint",
+    "cost": {
       "type": "string",
-      "required": true,
-      "description": "Concrete API API run endpoint.",
-      "example": "/api/skill-api/v1/skills/amazon-search/run",
-      "constraints": {}
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
     },
-    {
-      "name": "recommendedApis[].reason",
-      "type": "string",
-      "required": true,
-      "description": "What the concrete API executes.",
-      "example": "Search Amazon storefront results by keyword.",
-      "constraints": {}
-    },
-    {
-      "name": "recommendedApis[].typicalFields",
-      "type": "array",
-      "required": true,
-      "description": "Typical inputs for navigation; the linked API schema is authoritative.",
-      "example": [
-        "keyword",
-        "marketplace"
-      ],
-      "constraints": {}
-    },
-    {
-      "name": "recommendedApis[].requestExample",
-      "type": "object",
-      "required": true,
-      "description": "Example request for the concrete API.",
-      "example": {
-        "keyword": "wireless speaker",
-        "marketplace": "US"
-      },
-      "constraints": {}
-    },
-    {
-      "name": "usage",
-      "type": "string",
-      "required": true,
-      "description": "Next step for callers.",
-      "example": "Invoke one recommended API directly for the actual research result.",
-      "constraints": {}
-    },
-    {
-      "name": "errcode",
-      "type": "integer",
-      "required": false,
-      "description": "Upstream status code returned by the provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "errmsg",
-      "type": "string",
-      "required": false,
-      "description": "Upstream status message returned by the provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "code",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific status code.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "msg",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific status message.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "message",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific message.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "type",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific render or payload type.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "title",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific response title.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "sourceType",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific source platform type.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "sourceTool",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific source tool name.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "costToken",
-      "type": "integer",
-      "required": false,
-      "description": "Token cost reported by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "costTime",
-      "type": "integer",
-      "required": false,
-      "description": "Execution time reported by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "page",
-      "type": "integer",
-      "required": false,
-      "description": "Current page returned by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "pageSize",
-      "type": "integer",
-      "required": false,
-      "description": "Page size returned by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "pageItemCount",
-      "type": "integer",
-      "required": false,
-      "description": "Item count on the current page returned by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "totalPage",
-      "type": "integer",
-      "required": false,
-      "description": "Total page count returned by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "dataSnapshotMonth",
-      "type": "string",
-      "required": false,
-      "description": "Data snapshot month returned by the upstream provider.",
-      "example": null,
-      "constraints": {}
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
     }
-  ],
-  "example": {
-    "directoryType": "amazon-product-research-directory",
-    "goal": "all",
-    "count": 33,
-    "recommendedApis": [
-      {
-        "slug": "amazon-search",
-        "operation": "amazon_search",
-        "typicalFields": [
-          "keyword",
-          "marketplace"
-        ],
-        "requestExample": {
-          "keyword": "wireless speaker",
-          "marketplace": "US"
-        },
-        "reason": "Search Amazon storefront results by keyword.",
-        "endpoint": "/api/skill-api/v1/skills/amazon-search/run"
-      },
-      {
-        "slug": "amazon-alexa-search",
-        "operation": "amazon_alexa_search",
-        "typicalFields": [
-          "keyword",
-          "marketplace"
-        ],
-        "requestExample": {
-          "keyword": "wireless speaker",
-          "marketplace": "US"
-        },
-        "reason": "Search Amazon Alexa ranking and product results.",
-        "endpoint": "/api/skill-api/v1/skills/amazon-alexa-search/run"
-      }
-    ],
-    "usage": "Invoke one recommended API directly for the actual research result."
   },
-  "jsonSchema": null
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
 }

@@ -1,0 +1,12 @@
+{
+  "slug": "walmart-product-detail-v2",
+  "name": "Walmart Product Detail API",
+  "platform": "walmart",
+  "category": "data-walmart-product-selection",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/walmart/productDetailV2",
+  "payload": "payloads/walmart-product-detail-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/walmart-product-detail-v2?co-from=github-ecommerce-api"
+}

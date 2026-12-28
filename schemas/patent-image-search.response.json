@@ -1,0 +1,352 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "total": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Number of records returned in this response",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "allRecordsCount": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total number of matching records in the database",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "data": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Matching patent records",
+                  "example": [],
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "patentId": {
+                        "type": "string",
+                        "description": "Similar patent ID",
+                        "example": "example-id"
+                      },
+                      "patentPn": {
+                        "type": "string",
+                        "description": "Similar patent number",
+                        "example": null
+                      },
+                      "apno": {
+                        "type": "string",
+                        "description": "Application number",
+                        "example": null
+                      },
+                      "title": {
+                        "type": "string",
+                        "description": "Patent title",
+                        "example": null
+                      },
+                      "inventor": {
+                        "type": "string",
+                        "description": "Inventor",
+                        "example": null
+                      },
+                      "originalAssignee": {
+                        "type": "string",
+                        "description": "Original assignee",
+                        "example": null
+                      },
+                      "currentAssignee": {
+                        "type": "string",
+                        "description": "Current assignee",
+                        "example": null
+                      },
+                      "authority": {
+                        "type": "string",
+                        "description": "Patent authority (country code)",
+                        "example": null
+                      },
+                      "url": {
+                        "type": "string",
+                        "description": "URL of the similar patent drawing",
+                        "example": "https://example.com/image.jpg"
+                      },
+                      "score": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Similarity score; higher values indicate greater similarity. Available only when field is SCORE",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "loc": {
+                        "type": "array",
+                        "description": "LOC classification (Locarno classification number)",
+                        "example": []
+                      },
+                      "locMatch": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Whether a high-weight LOC class matched: 1 for matched and 0 for not matched. Available only when model=1 and field=SCORE",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "apdt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Application date (timestamp)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "pbdt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Publication date (timestamp)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "imgId": {
+                        "type": "string",
+                        "description": "Patent drawing img_id, returned only when returnImgId is true",
+                        "example": "example-id"
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "columns": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Column definitions used for rendering",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Rendering style",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costToken": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Tokens consumed",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "title": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific response title.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sourceType": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific source platform type.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costTime": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Execution time reported by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "page": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageSize": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Page size returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageItemCount": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Item count on the current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "totalPage": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total page count returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "dataSnapshotMonth": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Data snapshot month returned by the upstream provider.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [],
+          "additionalProperties": true
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

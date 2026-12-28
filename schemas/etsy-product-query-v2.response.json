@@ -1,0 +1,400 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "total": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Record count (number of records returned on this page, for alignment with list length)",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sourceType": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Source type: etsy",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "columns": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Rendered columns",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costToken": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Token consumption (estimated based on records returned on this page)",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "productNum": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total number of matching products (upstream product_num)",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "title": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Title",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Render style",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "products": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Etsy product list",
+                  "example": [],
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "category": {
+                        "type": "string",
+                        "description": "Category name",
+                        "example": null
+                      },
+                      "favorites": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Favorite count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "favoritesWeekly": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Weekly new favorites",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "imageUrl": {
+                        "type": "string",
+                        "description": "Main image URL",
+                        "example": "https://example.com/image.jpg"
+                      },
+                      "isBestsell": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Whether bestseller: 1=Yes",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "isPick": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Whether Pick: 1=Yes",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "isRaving": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Whether Raving: 1=Yes",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "price": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Price",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "productUrl": {
+                        "type": "string",
+                        "description": "Product link",
+                        "example": "https://example.com/image.jpg"
+                      },
+                      "releaseTime": {
+                        "type": "string",
+                        "description": "Listing/release time",
+                        "example": null
+                      },
+                      "reviews": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Review count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "reviewsWeekly": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Weekly new reviews",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "salesTotal": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Total sales",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "salesWeekly": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Weekly sales",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "shipsFrom": {
+                        "type": "string",
+                        "description": "Shipping country",
+                        "example": null
+                      },
+                      "status": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Product status: 1=active, 0=inactive",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "storeName": {
+                        "type": "string",
+                        "description": "Store name",
+                        "example": null
+                      },
+                      "tags": {
+                        "type": "string",
+                        "description": "Tags",
+                        "example": null
+                      },
+                      "title": {
+                        "type": "string",
+                        "description": "Product title",
+                        "example": null
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costTime": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Execution time reported by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "page": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageSize": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Page size returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageItemCount": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Item count on the current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "totalPage": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total page count returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "dataSnapshotMonth": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Data snapshot month returned by the upstream provider.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [],
+          "additionalProperties": true
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

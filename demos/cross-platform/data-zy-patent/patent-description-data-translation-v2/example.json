@@ -1,0 +1,12 @@
+{
+  "slug": "patent-description-data-translation-v2",
+  "name": "Patent Description Data Translation API",
+  "platform": "cross-platform",
+  "category": "data-zy-patent",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/patent/descriptionDataTranslationV2",
+  "payload": "payloads/patent-description-data-translation-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/patent-description-data-translation-v2?co-from=github-ecommerce-api"
+}

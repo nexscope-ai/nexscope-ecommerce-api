@@ -1,0 +1,12 @@
+{
+  "slug": "temu-goods-image-search",
+  "name": "Nexscope Temu Image Search API",
+  "platform": "temu",
+  "category": "data-gb-temu",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/temu/goodsImageSearchV2",
+  "payload": "payloads/temu-goods-image-search.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/temu-goods-image-search?co-from=github-ecommerce-api"
+}

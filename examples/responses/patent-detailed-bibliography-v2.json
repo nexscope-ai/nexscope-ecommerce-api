@@ -1,0 +1,43 @@
+{
+  "data": {
+    "total": 1,
+    "data": [
+      {
+        "patentId": "example-id",
+        "inventionTitle": [],
+        "abstracts": [],
+        "applicants": [],
+        "assignees": [],
+        "inventors": [],
+        "agents": [],
+        "agency": [],
+        "examiners": [],
+        "priorityClaims": [],
+        "applicationReference": {},
+        "publicationReference": {},
+        "datesOfPublicAvailability": {},
+        "classificationIpcr": {},
+        "classificationCpc": {},
+        "classificationUpc": {},
+        "classificationLoc": [],
+        "classificationFi": [],
+        "classificationFterm": [],
+        "classificationGbc": {},
+        "referenceCitedPatents": [],
+        "referenceCitedOthers": [],
+        "relatedDocuments": [],
+        "pctOrRegionalFilingData": {},
+        "pctOrRegionalPublishingData": {},
+        "exdt": 1
+      }
+    ],
+    "columns": [],
+    "costToken": 1
+  },
+  "code": 0,
+  "msg": null,
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
+}

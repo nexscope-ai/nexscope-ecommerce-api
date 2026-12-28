@@ -1,0 +1,12 @@
+{
+  "slug": "tiktok-creator-search-v2",
+  "name": "TikTok Creator Search API",
+  "platform": "tiktok",
+  "category": "data-cj-tiktok",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/tiktok/creatorSearchV2",
+  "payload": "payloads/tiktok-creator-search-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/tiktok-creator-search-v2?co-from=github-ecommerce-api"
+}

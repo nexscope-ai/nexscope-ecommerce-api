@@ -1,0 +1,12 @@
+{
+  "slug": "amazon-keyword-intelligence-v2",
+  "name": "Amazon Keyword Intelligence API",
+  "platform": "amazon",
+  "category": "data-amazon-business-insight",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/amazon/keywordIntelligenceV2",
+  "payload": "payloads/amazon-keyword-intelligence-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/amazon-keyword-intelligence-v2?co-from=github-ecommerce-api"
+}

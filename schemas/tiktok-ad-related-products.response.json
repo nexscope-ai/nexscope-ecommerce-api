@@ -1,0 +1,206 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "additionalProperties": true,
+          "properties": {
+            "request_id": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "data": {
+              "additionalProperties": true,
+              "properties": {
+                "items": {
+                  "anyOf": [
+                    {
+                      "nullable": true,
+                      "type": "array",
+                      "items": {
+                        "additionalProperties": true,
+                        "properties": {
+                          "id": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Related product identity: id."
+                          },
+                          "tiktok_product_detail_product_name": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Related product identity: tiktok product detail product name."
+                          },
+                          "tiktok_product_detail_floor_price": {
+                            "nullable": true,
+                            "type": "object",
+                            "description": "Price with original unit and value: tiktok product detail floor price."
+                          },
+                          "tiktok_product_detail_ceiling_price": {
+                            "nullable": true,
+                            "type": "object",
+                            "description": "Price with original unit and value: tiktok product detail ceiling price."
+                          },
+                          "tiktok_product_detail_product_rating": {
+                            "nullable": true,
+                            "type": [
+                              "number",
+                              "string"
+                            ],
+                            "description": "Provider product rating: tiktok product detail product rating.",
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "tiktok_ads_detail_product_id": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Ad related product identity: tiktok ads detail product id."
+                          },
+                          "tiktok_ads_detail_video_id": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Ad related product identity: tiktok ads detail video id."
+                          },
+                          "tiktok_ads_detail_product_country_code": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Ad related product identity: tiktok ads detail product country code."
+                          },
+                          "tiktok_ads_detail_product_total_sold_count": {
+                            "nullable": true,
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Ad attributed sales count: tiktok ads detail product total sold count.",
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "tiktok_ads_detail_video_30d_sold_count": {
+                            "nullable": true,
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Ad attributed sales count: tiktok ads detail video 30d sold count.",
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "tiktok_ads_detail_product_total_gmv": {
+                            "nullable": true,
+                            "type": "object",
+                            "description": "GMV preserving original unit and value: tiktok ads detail product total gmv."
+                          },
+                          "tiktok_ads_detail_video_30d_gmv": {
+                            "nullable": true,
+                            "type": "object",
+                            "description": "GMV preserving original unit and value: tiktok ads detail video 30d gmv."
+                          },
+                          "tiktok_product_detail_product_images": {
+                            "description": "Provider tiktok product detail product images. The source establishes this field name; preserve its runtime JSON type and missing values."
+                          },
+                          "tiktok_product_detail_l3_category": {
+                            "description": "Provider tiktok product detail l3 category. The source establishes this field name; preserve its runtime JSON type and missing values."
+                          },
+                          "tiktok_ads_detail_product_launch_time": {
+                            "description": "Provider tiktok ads detail product launch time. The source establishes this field name; preserve its runtime JSON type and missing values."
+                          },
+                          "tiktok_product_detail_l2_category": {
+                            "description": "Provider tiktok product detail l2 category. The source establishes this field name; preserve its runtime JSON type and missing values."
+                          },
+                          "tiktok_product_detail_product_status": {
+                            "description": "Provider tiktok product detail product status. The source establishes this field name; preserve its runtime JSON type and missing values."
+                          },
+                          "tiktok_product_detail_l1_category": {
+                            "description": "Provider tiktok product detail l1 category. The source establishes this field name; preserve its runtime JSON type and missing values."
+                          },
+                          "tiktok_product_detail_commission_rate": {
+                            "description": "Provider tiktok product detail commission rate. The source establishes this field name; preserve its runtime JSON type and missing values."
+                          },
+                          "tiktok_product_detail_product_skus": {
+                            "description": "Provider tiktok product detail product skus. The source establishes this field name; preserve its runtime JSON type and missing values."
+                          },
+                          "tiktok_product_detail_region": {
+                            "description": "Provider tiktok product detail region. The source establishes this field name; preserve its runtime JSON type and missing values."
+                          },
+                          "tiktok_product_detail_product_sku_props": {
+                            "description": "Provider tiktok product detail product sku props. The source establishes this field name; preserve its runtime JSON type and missing values."
+                          }
+                        },
+                        "type": "object"
+                      }
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "total_count": {
+                  "anyOf": [
+                    {
+                      "type": [
+                        "integer",
+                        "string"
+                      ],
+                      "nullable": true,
+                      "pattern": "^-?[0-9]+$"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              },
+              "type": "object"
+            }
+          },
+          "type": "object",
+          "required": []
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

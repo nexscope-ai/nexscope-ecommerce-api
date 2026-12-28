@@ -1,0 +1,12 @@
+{
+  "slug": "amazon-keyword-expansion-v2",
+  "name": "Amazon Keyword Expansion API",
+  "platform": "amazon",
+  "category": "data-js",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/amazon/keywordExpansionV2",
+  "payload": "payloads/amazon-keyword-expansion-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/amazon-keyword-expansion-v2?co-from=github-ecommerce-api"
+}

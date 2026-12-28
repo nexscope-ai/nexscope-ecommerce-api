@@ -1,0 +1,368 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "data": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Product-detail data.",
+                  "example": [],
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "product_id": {
+                        "type": "string",
+                        "description": "TikTok product ID.",
+                        "example": "1732505564636812173"
+                      },
+                      "product_name": {
+                        "type": "string",
+                        "description": "Product name.",
+                        "example": "Example product"
+                      },
+                      "unit_price": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Current unit price.",
+                        "example": 12.99,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "sales_volumn": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Estimated sales volume (provider spelling).",
+                        "example": 100,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "revenue": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Total revenue / GMV.",
+                        "example": 1000,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "video_revenue": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Video-channel revenue.",
+                        "example": 600,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "live_revenue": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Livestream revenue.",
+                        "example": 300,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "showcase_revenue": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Showcase revenue.",
+                        "example": 100,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "revenue_growth_rate": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Revenue growth percentage.",
+                        "example": 12.5,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "commission_rate": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Commission percentage.",
+                        "example": 20,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "launch_date": {
+                        "type": "string",
+                        "description": "Product launch date.",
+                        "example": "2026-01-01"
+                      },
+                      "product_region": {
+                        "type": "string",
+                        "description": "Product market region.",
+                        "example": "US"
+                      },
+                      "product_shop_id": {
+                        "type": "string",
+                        "description": "Owning shop ID.",
+                        "example": "shop-id"
+                      },
+                      "min_price": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Minimum product price.",
+                        "example": 9.99,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "max_price": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Maximum product price.",
+                        "example": 19.99,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "product_review_count": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Review count.",
+                        "example": 200,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "video_number": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Associated video count.",
+                        "example": 25,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "live_number": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Associated livestream count.",
+                        "example": 5,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "creator_number": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Associated creator count.",
+                        "example": 10,
+                        "pattern": "^-?[0-9]+$"
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific render or payload type.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "title": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific response title.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sourceType": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific source platform type.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costToken": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Token cost reported by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costTime": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Execution time reported by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "page": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageSize": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Page size returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageItemCount": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Item count on the current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "totalPage": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total page count returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "dataSnapshotMonth": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Data snapshot month returned by the upstream provider.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [],
+          "additionalProperties": true
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

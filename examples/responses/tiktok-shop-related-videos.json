@@ -1,0 +1,19 @@
+{
+  "data": {
+    "data": {
+      "items": [
+        {
+          "id": null,
+          "tiktok_seller_detail_video_id": null,
+          "tiktok_seller_detail_video_seller_id": null
+        }
+      ]
+    }
+  },
+  "code": 0,
+  "msg": "ok",
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
+}

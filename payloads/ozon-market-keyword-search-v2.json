@@ -1,0 +1,12 @@
+{
+  "page": {
+    "orders": [
+      {
+        "field": "searchVolume",
+        "direction": "DESC"
+      }
+    ],
+    "page": 1,
+    "pageSize": 10
+  }
+}

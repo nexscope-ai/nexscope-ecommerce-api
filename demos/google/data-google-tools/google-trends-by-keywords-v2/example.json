@@ -1,0 +1,12 @@
+{
+  "slug": "google-trends-by-keywords-v2",
+  "name": "Google Trends By Keywords API",
+  "platform": "google",
+  "category": "data-google-tools",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/google/trendsByKeywordsV2",
+  "payload": "payloads/google-trends-by-keywords-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/google-trends-by-keywords-v2?co-from=github-ecommerce-api"
+}

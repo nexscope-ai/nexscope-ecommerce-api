@@ -1,0 +1,12 @@
+{
+  "slug": "ozon-seller-products-v2",
+  "name": "Ozon Seller Products API",
+  "platform": "ozon",
+  "category": "data-mp-ozon",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/ozon/sellerProductsV2",
+  "payload": "payloads/ozon-seller-products-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/ozon-seller-products-v2?co-from=github-ecommerce-api"
+}

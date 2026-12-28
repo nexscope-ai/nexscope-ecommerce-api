@@ -1,0 +1,12 @@
+{
+  "slug": "data-tiktok-analytics-video-rank",
+  "name": "TikTok Shop Analytics: video/rank API",
+  "platform": "tiktok",
+  "category": "data-kd-tiktok",
+  "mode": "mcp",
+  "endpoint": "https://api.nexscope.ai/api/skill-api/v1/mcp",
+  "payload": "demos/tiktok/data-kd-tiktok/data-tiktok-analytics-video-rank/request.json",
+  "mcpToolName": "nexscope_data_tiktok_analytics_video_rank",
+  "source": "live API Docs",
+  "documentation": "https://www.nexscope.ai/api-docs/data-tiktok-analytics-video-rank?co-from=github-ecommerce-api"
+}

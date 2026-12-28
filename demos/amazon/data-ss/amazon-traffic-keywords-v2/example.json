@@ -1,0 +1,12 @@
+{
+  "slug": "amazon-traffic-keywords-v2",
+  "name": "Amazon Traffic Keywords API",
+  "platform": "amazon",
+  "category": "data-ss",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/amazon/trafficKeywordsV2",
+  "payload": "payloads/amazon-traffic-keywords-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/amazon-traffic-keywords-v2?co-from=github-ecommerce-api"
+}

@@ -6,36 +6,34 @@ Create an image prompt extraction task and return the completed result.
 
 Category: Multimodal AI · Creative API
 
-Extract descriptive prompts or selling-point text from one or more images.
-
 ## Endpoint
 
-`POST https://api.nexscope.ai/api/skill-api/v1/skills/image-captioning/run`
+MCP tool: `nexscope_image_captioning`
 
-Headers: `Authorization: Bearer YOUR_API_KEY` and `Content-Type: application/json`.
+`POST https://api.nexscope.ai/image/captioning`
 
-Execution: asynchronous; submission returns a task ID. Follow [task polling](../calling-apis.md#asynchronous-creative-apis).
+Send `Authorization: Bearer YOUR_API_KEY` and `Content-Type: application/json`.
 
-Creative API access requires an active subscription; trial credits do not enable API key access.
+Use the returned task ID to check the result without submitting another request.
 
-Task result: `GET https://api.nexscope.ai/api/skill-api/v1/skills/image-captioning/tasks/{taskId}`
+`GET https://api.nexscope.ai/image/captioning/tasks/{taskId}`
 
 ## Request parameters
 
+[Complete request definition](../../schemas/image-captioning.request.json)
+
 | Name | Type | Required | Description | Constraints |
 |---|---|---|---|---|
-| `type` | integer | Yes | Analysis type. Supported values: 5 (similar-image prompt), 13 (scene prompt), 30 (image-to-video analysis), 69 (apparel selling points), 71 (product selling points), 73 (sales-video script), 89 (video-reclone prompt). | {} |
-| `imageUrlList` | array | Yes | Public image URLs used for analysis. Provide no more than 6 images for modes that accept multiple images. | {"maxItems": 6, "minItems": 1} |
-| `keyword` | string | No | Optional keyword context. | {} |
-| `provider` | string | No | Analysis provider. Supported values: API_PRE_POINT (default), API_LAYOUT_DESC. | {} |
+| `type` | integer | Yes | Analysis type. Supported values: 5 (similar-image prompt), 13 (scene prompt), 30 (image-to-video analysis), 69 (apparel selling points), 71 (product selling points), 73 (sales-video script), 89 (video-reclone prompt). |  |
+| `imageUrlList` | array | Yes | Public image URLs used for analysis. Provide no more than 6 images for modes that accept multiple images. | {"minItems": 1, "maxItems": 6} |
+| `keyword` | string | No | Optional keyword context. |  |
+| `provider` | string | No | Analysis provider. Supported values: API_PRE_POINT (default), API_LAYOUT_DESC. |  |
 | `refVideoUrl` | string | No | Reference video URL. Required when type is 89. | {"requiredWhen": {"type": [89]}} |
-| `saleCountry` | string | No | Target sale country code. | {} |
-| `targetLanguage` | string | No | Target language for generated text. Used by video-reclone analysis. | {} |
-| `duration` | integer | No | Target duration in seconds. Used by video-reclone analysis. | {} |
+| `saleCountry` | string | No | Target sale country code. |  |
+| `targetLanguage` | string | No | Target language for generated text. Used by video-reclone analysis. |  |
+| `duration` | integer | No | Target duration in seconds. Used by video-reclone analysis. |  |
 
-The table summarizes the published fields. Consult the full request definition for nested objects, alternatives, and conditional requirements.
-
-### Media constraints
+### Asset upload constraints
 
 ```json
 [
@@ -77,14 +75,18 @@ The table summarizes the published fields. Consult the full request definition f
 
 ## Call this API
 
-Run these commands from the repository root after [setting your API key](../../README.md#1-get-and-configure-your-api-key). Copy the sample to a separate file and replace illustrative URLs, IDs, search terms, and required values before submitting. Sample responses are documentation fixtures, not live results.
+Replace illustrative values and review the payload before submitting. Running without `--dry-run` may consume credits or change account data.
 
 ```bash
 cp payloads/image-captioning.json request.json
-# Edit request.json for your inputs.
-bash examples/curl/run.sh image-captioning request.json
-# Or: node examples/javascript/run.mjs image-captioning request.json
-# Or: python3 examples/python/run.py image-captioning request.json
+python3 examples/python/run.py image-captioning request.json --dry-run
+node examples/javascript/run.mjs image-captioning request.json --dry-run
+```
+
+Check an existing task with the same account.
+
+```bash
+python3 examples/python/run.py image-captioning --task TASK_ID --dry-run
 ```
 
 ### Published request example
@@ -102,29 +104,22 @@ bash examples/curl/run.sh image-captioning request.json
 
 ## Response
 
-Follow the response envelope and field paths in the current official API reference linked above. HTTP 200 alone does not establish business success; when the response includes `code`, check that it is `0` before reading `data`. For asynchronous APIs, distinguish the submission receipt from the final task result and follow the documented task polling contract. The response example below is a historical definition-service fixture; it has not been reconciled with the current HTTP response envelope and must not be used to infer top-level field paths.
+[Complete response definition](../../schemas/image-captioning.response.json) · [Response example](../../examples/responses/image-captioning.json)
 
-### Published response example
+Check the outer `code` for success before using `data`. Check the task status and any item-level errors before taking further action. Keep the request trace when reporting errors.
 
 ```json
 {
-  "taskId": "6b3f1c61-1b7d-4a59-8a7d-3b23e4b0c9e2",
-  "status": "PENDING",
-  "message": "The task has been created. Use taskId to query the result."
+  "data": {
+    "taskId": "example-task",
+    "status": "PENDING",
+    "result": null
+  },
+  "code": 0,
+  "msg": null,
+  "ts": "0",
+  "time": "2026-01-01 00:00:00",
+  "cost": "-1",
+  "traceId": null
 }
 ```
-
-## Full definitions
-
-- [Request definition](../../schemas/image-captioning.request.json) — field-descriptors
-- [Response definition](../../schemas/image-captioning.response.json) — field-descriptors
-- [Editable request sample](../../payloads/image-captioning.json)
-- [Response fixture](../../examples/responses/image-captioning.json)
-
-Some source definitions use field descriptors rather than JSON Schema; these are preserved and labeled rather than presented as strict validation schemas.
-
-## MCP
-
-Tool name: `nexscope_image_captioning`. See [MCP integration](../calling-apis.md#mcp).
-
-Source retrieved: 2026-09-10. See [source and validation notes](../source-notes.md).

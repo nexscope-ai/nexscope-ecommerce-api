@@ -1,0 +1,12 @@
+{
+  "slug": "tiktok-product-rankings-new-arrivals",
+  "name": "TikTok Product New Arrivals API",
+  "platform": "tiktok",
+  "category": "data-cj-tiktok",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/tiktok/productRankingsNewArrivals",
+  "payload": "payloads/tiktok-product-rankings-new-arrivals.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/tiktok-product-rankings-new-arrivals?co-from=github-ecommerce-api"
+}

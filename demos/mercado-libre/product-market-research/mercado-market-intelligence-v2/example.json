@@ -1,0 +1,12 @@
+{
+  "slug": "mercado-market-intelligence-v2",
+  "name": "Mercado Market Intelligence API",
+  "platform": "mercado-libre",
+  "category": "product-market-research",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/mercado/marketIntelligenceV2",
+  "payload": "payloads/mercado-market-intelligence-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/mercado-market-intelligence-v2?co-from=github-ecommerce-api"
+}

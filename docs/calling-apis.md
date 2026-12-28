@@ -2,6 +2,12 @@
 
 [Back to README](../README.md)
 
+## Updating existing integrations
+
+For new integrations, copy the endpoint, request schema and response schema from the same catalog entry. Query an asynchronous task using the task URL for the version that created it.
+
+The example clients recognize previous identifiers and pass your own JSON through unchanged. An older ID does not automatically opt into a newer response schema. Keep using your existing ID for a pending task. If a service was retired, review its replacement before submitting another request. The clients never try a different paid operation automatically.
+
 ## Authentication
 
 Get your user key from [API Access](https://www.nexscope.ai/seller/api-access?co-from=github-ecommerce-api). Set `NEXSCOPE_API_KEY` and send `Authorization: Bearer YOUR_API_KEY`. JSON requests use `Content-Type: application/json`. Keep authenticated calls on your backend.
@@ -14,13 +20,13 @@ HTTP 429 with outer code `13012` means the request-rate allowance was exceeded. 
 
 ## Synchronous Data APIs
 
-All 172 Data entries in the retrieved catalog are marked synchronous. Send `POST` to the exact endpoint in the API's reference, with its own request body. Follow the response structure in the current API reference. For [Amazon Product Detail](data/amazon-product-detail.md#response), check the platform envelope `code === 0`, then read `data.products` and `data.total`; `data` may be null. A successful HTTP response does not imply that the result set is nonempty or that every optional field exists.
+The catalog includes 384 synchronous data APIs. Check `asyncTask` before sending a request. Send `POST` to the exact endpoint in the API's reference, with its own request body. Follow the response structure in the current API reference. For [Amazon Product Detail](data/amazon-product-detail-v2.md#response), check the platform envelope `code === 0`, then read `data.products` and `data.total`; `data` may be null. A successful HTTP response does not imply that the result set is nonempty or that every optional field exists.
 
-## Asynchronous Creative APIs
+## Asynchronous APIs
 
-All 53 Creative entries are marked asynchronous. Active subscription access is required; trial credits alone do not enable Creative API key access.
+All 53 creative APIs and 14 data APIs run asynchronously. Active subscription access is required; trial credits alone do not enable Creative API key access.
 
-1. Submit the request once to its `/run` endpoint.
+1. Submit the request once to its documented POST endpoint.
 2. Save the returned `taskId` alongside the API slug in your application.
 3. Send authenticated `GET` requests to that API's `taskResultEndpoint`, substituting the returned task ID.
 4. Continue only for `PENDING` or `RUNNING`; use bounded polling and stop for `SUCCESS`, `FAILED`, or `TIMEOUT`.

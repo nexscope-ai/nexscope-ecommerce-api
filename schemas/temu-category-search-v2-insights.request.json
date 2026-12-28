@@ -1,0 +1,43 @@
+{
+  "type": "object",
+  "description": "Request parameters documented by ecommerce.temu-category-search.",
+  "fields": [
+    {
+      "name": "keyword",
+      "type": "string",
+      "required": true,
+      "description": "Keyword, at most 200 characters; matches category Chinese name, English name, or category ID substring.",
+      "example": "home",
+      "constraints": {
+        "maxLength": 200
+      }
+    },
+    {
+      "name": "page",
+      "type": "integer",
+      "required": false,
+      "description": "Page number, at least 1; defaults to 1.",
+      "example": 1,
+      "constraints": {
+        "minimum": 1
+      }
+    },
+    {
+      "name": "pageSize",
+      "type": "integer",
+      "required": false,
+      "description": "Results per page, from 1 to 200; defaults to 50.",
+      "example": 50,
+      "constraints": {
+        "minimum": 1,
+        "maximum": 200
+      }
+    }
+  ],
+  "example": {
+    "keyword": "home",
+    "page": 1,
+    "pageSize": 50
+  },
+  "jsonSchema": null
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "tiktok-creator-search-v2-insights",
+  "name": "TikTok Creator Rankings API",
+  "platform": "tiktok",
+  "category": "data-kd-tiktok",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/tiktok/creatorSearchV2Insights",
+  "payload": "payloads/tiktok-creator-search-v2-insights.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/tiktok-creator-search-v2-insights?co-from=github-ecommerce-api"
+}

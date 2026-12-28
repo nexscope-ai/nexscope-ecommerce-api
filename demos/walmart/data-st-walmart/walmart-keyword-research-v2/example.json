@@ -1,0 +1,12 @@
+{
+  "slug": "walmart-keyword-research-v2",
+  "name": "Walmart Keyword Research API",
+  "platform": "walmart",
+  "category": "data-st-walmart",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/walmart/keywordResearchV2",
+  "payload": "payloads/walmart-keyword-research-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/walmart-keyword-research-v2?co-from=github-ecommerce-api"
+}

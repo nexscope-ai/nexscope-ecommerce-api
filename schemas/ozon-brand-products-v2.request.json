@@ -1,0 +1,136 @@
+{
+  "type": "object",
+  "description": "Request parameters documented by ecommerce.ozon-brand-products.",
+  "fields": [
+    {
+      "name": "brandName",
+      "type": "string",
+      "required": true,
+      "description": "Ozon brand display name (Russian or Latin)",
+      "example": "COMMO",
+      "constraints": {}
+    },
+    {
+      "name": "startDate",
+      "type": "string",
+      "required": false,
+      "description": "Statistics start date, YYYY-MM-DD; latest is yesterday",
+      "example": "2026-01-01",
+      "constraints": {}
+    },
+    {
+      "name": "endDate",
+      "type": "string",
+      "required": false,
+      "description": "Statistics end date, YYYY-MM-DD; latest is yesterday",
+      "example": "2026-01-01",
+      "constraints": {}
+    },
+    {
+      "name": "page",
+      "type": "integer",
+      "required": false,
+      "description": "Page number, starting from 1",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "pageSize",
+      "type": "integer",
+      "required": false,
+      "description": "Rows per page, 1-100, default 100",
+      "example": 100,
+      "constraints": {}
+    },
+    {
+      "name": "sortField",
+      "type": "string",
+      "required": false,
+      "description": "Sort column name (snake_case), e.g., sales, revenue, final_price, balance, rating",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "sortDirection",
+      "type": "string",
+      "required": false,
+      "description": "asc ascending / desc descending",
+      "example": null,
+      "constraints": {}
+    },
+    {
+      "name": "currency",
+      "type": "string",
+      "required": false,
+      "description": "Currency code for result amounts, default RUB, e.g., USD / EUR / CNY",
+      "example": "RUB",
+      "constraints": {}
+    },
+    {
+      "name": "currencyRate",
+      "type": "integer",
+      "required": false,
+      "description": "Custom exchange rate (for non-default currency)",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "includeFbs",
+      "type": "boolean",
+      "required": false,
+      "description": "Whether to include FBS data",
+      "example": false,
+      "constraints": {}
+    },
+    {
+      "name": "filters",
+      "type": "array",
+      "required": false,
+      "description": "Numeric conditions combined with AND",
+      "example": [],
+      "constraints": {}
+    },
+    {
+      "name": "filters[].field",
+      "type": "string",
+      "required": false,
+      "description": "Snake-case numeric column name, such as sales, final_price, rating, comments, balance, revenue, days_in_stock, turnover_days, lost_profit or category_position",
+      "example": "sales",
+      "constraints": {}
+    },
+    {
+      "name": "filters[].op",
+      "type": "string",
+      "required": false,
+      "description": "GTE, LTE, GT, LT, EQ, NOT_EQ or BETWEEN",
+      "example": "GTE",
+      "constraints": {}
+    },
+    {
+      "name": "filters[].value",
+      "type": "number",
+      "required": false,
+      "description": "Primary value; lower bound for BETWEEN",
+      "example": 1,
+      "constraints": {}
+    },
+    {
+      "name": "filters[].value2",
+      "type": "number",
+      "required": false,
+      "description": "Required upper bound for BETWEEN",
+      "example": 2,
+      "constraints": {}
+    }
+  ],
+  "example": {
+    "endDate": "2026-01-31",
+    "page": 1,
+    "brandName": "COMMO",
+    "currencyRate": 1,
+    "startDate": "2026-01-01",
+    "includeFbs": false,
+    "pageSize": 100
+  },
+  "jsonSchema": null
+}

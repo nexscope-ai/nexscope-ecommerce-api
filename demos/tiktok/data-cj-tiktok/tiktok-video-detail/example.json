@@ -1,0 +1,12 @@
+{
+  "slug": "tiktok-video-detail",
+  "name": "TikTok Video Detail API",
+  "platform": "tiktok",
+  "category": "data-cj-tiktok",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/tiktok/videoDetail",
+  "payload": "payloads/tiktok-video-detail.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/tiktok-video-detail?co-from=github-ecommerce-api"
+}

@@ -4,7 +4,7 @@
   "platform": "seo",
   "category": "pages-websites",
   "mode": "rest",
-  "endpoint": "https://api.nexscope.ai/api/skill-api/v1/skills/chrome-ux-report/run",
+  "endpoint": "https://api.nexscope.ai/creative/chromeUxReport",
   "payload": "payloads/chrome-ux-report.json",
   "mcpToolName": null,
   "source": "repository catalog",

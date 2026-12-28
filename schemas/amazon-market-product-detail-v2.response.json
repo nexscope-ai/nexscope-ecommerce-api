@@ -1,0 +1,657 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "total": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total result count",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costTime": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Latency (ms)",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costToken": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Tokens consumed",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "requestConsumed": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Requests consumed",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sourceType": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Source type: Nexscope",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Render style",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "columns": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Render columns",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "products": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Product detail list (see below)",
+                  "example": [],
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "asin": {
+                        "type": "string",
+                        "description": "ASIN",
+                        "example": "B072MQ5BRX"
+                      },
+                      "title": {
+                        "type": "string",
+                        "description": "Product title",
+                        "example": null
+                      },
+                      "brand": {
+                        "type": "string",
+                        "description": "Brand",
+                        "example": null
+                      },
+                      "asinUrl": {
+                        "type": "string",
+                        "description": "Product link, Amazon Listing detail page URL",
+                        "example": "B072MQ5BRX"
+                      },
+                      "imageUrl": {
+                        "type": "string",
+                        "description": "Main image URL",
+                        "example": "https://example.com/image.jpg"
+                      },
+                      "productImageUrls": {
+                        "type": "array",
+                        "description": "Main image list (all product image URLs)",
+                        "example": []
+                      },
+                      "ebcPhoto": {
+                        "type": "array",
+                        "description": "A+ image list",
+                        "example": []
+                      },
+                      "storeName": {
+                        "type": "string",
+                        "description": "Store name",
+                        "example": null
+                      },
+                      "description": {
+                        "type": "string",
+                        "description": "Five bullet points",
+                        "example": null
+                      },
+                      "productBadge": {
+                        "type": "array",
+                        "description": "Product badges, e.g. Amazon Choice, Best Seller, New Release, etc.",
+                        "example": []
+                      },
+                      "lastUpdate": {
+                        "type": "string",
+                        "description": "Update time, most recent ASIN data collection time (format yyyy-MM-dd)",
+                        "example": "2026-01-01"
+                      },
+                      "offSale": {
+                        "type": "boolean",
+                        "description": "Whether delisted. true = unavailable, false = available",
+                        "example": false
+                      },
+                      "productType": {
+                        "type": "string",
+                        "description": "Category, Amazon product category node name",
+                        "example": null
+                      },
+                      "weight": {
+                        "type": "string",
+                        "description": "Weight, unit g",
+                        "example": null
+                      },
+                      "size": {
+                        "type": "array",
+                        "description": "Dimensions, outer packaging [longest side, second longest side, shortest side], unit cm",
+                        "example": []
+                      },
+                      "parentAsin": {
+                        "type": "string",
+                        "description": "Parent ASIN, the parent ASIN if variants exist, null if no variants",
+                        "example": "B072MQ5BRX"
+                      },
+                      "variationNum": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Number of variations",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "variationASIN": {
+                        "type": "array",
+                        "description": "Child ASIN list, empty if no variants",
+                        "example": []
+                      },
+                      "attribute": {
+                        "type": "array",
+                        "description": "Product attributes, variant attributes if variants exist. Each entry contains asin (child ASIN), name (attribute name), value (attribute value)",
+                        "example": []
+                      },
+                      "price": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Selling price, actual price after coupon deduction, in local currency (e.g. USD)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "coupon": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Coupon policy. Value >= 0 = deduction amount (e.g. 500 = $5), value < 0 = discount percentage (e.g. -10 = 10% discount)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "platformFee": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Platform commission, in local currency (e.g. USD)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "fbaFees": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "FBA fees, in local currency (e.g. USD)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "fbaDetail": {
+                        "type": "array",
+                        "description": "FBA detail. First item is delivery fee, subsequent items are month:storage fee, e.g. [475,\"1-9:5\",\"10-12:15\"]",
+                        "example": []
+                      },
+                      "shipCost": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "FBM shipping cost, in local currency (e.g. USD)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "shipsFrom": {
+                        "type": "string",
+                        "description": "Ship-from location",
+                        "example": null
+                      },
+                      "profitAmount": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Profit, final price - FBA fee - commission, in local currency (e.g. USD)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "profitRate": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Profit margin, e.g. 25.83 means 25.83%",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "monthlySalesUnits": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Official monthly sales volume, Amazon published ASIN monthly sales, latest value from the last 7 calendar days, 0 if unavailable",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "salesRank": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "BSR rank, main category rank",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "category": {
+                        "type": "array",
+                        "description": "Main category, [category name, NodeId]",
+                        "example": []
+                      },
+                      "bsrCategory": {
+                        "type": "array",
+                        "description": "Subcategory rank list, each entry containing nodeId (node ID), name (category name), rank (rank), date (date, format yyyyMMdd)",
+                        "example": []
+                      },
+                      "availableDate": {
+                        "type": "string",
+                        "description": "Listing time, format yyyy-MM-dd",
+                        "example": "2026-01-01"
+                      },
+                      "onlineDays": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Days since listing",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "rating": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Current rating (0.0-5.0, e.g. 4.70)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "ratings": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Number of ratings",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "fiveStarRatings": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "5-star percentage, e.g. 57.7 means 57.7%",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "fourStarRatings": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "4-star percentage",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "threeStarRatings": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "3-star percentage",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "twoStarRatings": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "2-star percentage",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "oneStarRatings": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "1-star percentage",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "buyboxSeller": {
+                        "type": "string",
+                        "description": "Buybox seller name",
+                        "example": null
+                      },
+                      "buyBoxSellerId": {
+                        "type": "string",
+                        "description": "Buybox seller ID",
+                        "example": "example-id"
+                      },
+                      "buyboxSellerAddress": {
+                        "type": "string",
+                        "description": "Seller location, Buybox seller nationality (two-letter code e.g. CN, US), null if Amazon's own",
+                        "example": null
+                      },
+                      "isFBA": {
+                        "type": "boolean",
+                        "description": "Whether FBA, whether Buybox seller uses FBA logistics",
+                        "example": false
+                      },
+                      "sellerNum": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Number of sellers",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "aPlus": {
+                        "type": "boolean",
+                        "description": "Has A+",
+                        "example": false
+                      },
+                      "hasVideo": {
+                        "type": "boolean",
+                        "description": "Has video",
+                        "example": false
+                      },
+                      "hasBrandStore": {
+                        "type": "boolean",
+                        "description": "Has brand store",
+                        "example": false
+                      },
+                      "feature": {
+                        "type": "object",
+                        "description": "Product feature ratings, features and star ratings collected by Amazon for this product, e.g. {\"Battery life\":4.0}",
+                        "example": {}
+                      },
+                      "productInfo": {
+                        "type": "object",
+                        "description": "Product information, structured data from the Product Information section in the Listing",
+                        "example": {}
+                      },
+                      "property": {
+                        "type": "object",
+                        "description": "Attribute list, including variant attributes and Bullet Points header descriptions",
+                        "example": {}
+                      },
+                      "brandPromotion": {
+                        "type": "string",
+                        "description": "Brand promotion",
+                        "example": null
+                      },
+                      "dealType": {
+                        "type": "string",
+                        "description": "Deal label",
+                        "example": null
+                      },
+                      "extraSavings": {
+                        "type": "array",
+                        "description": "Associated promotions, e.g. [{Asin:xxx, Text:\"Save 5%...\"}]",
+                        "example": []
+                      },
+                      "rankTrend": {
+                        "type": "array",
+                        "description": "BSR trend, main category rank change history, interleaved format [date, rank, ...]",
+                        "example": []
+                      },
+                      "bsrRankTrend": {
+                        "type": "array",
+                        "description": "Subcategory rank trend, JSON format [{NodeId:xxx, Rank:[date, rank, ...]}]",
+                        "example": []
+                      },
+                      "listingSalesVolumeOfDailyTrend": {
+                        "type": "array",
+                        "description": "Daily sales volume trend, value -1 means unable to estimate",
+                        "example": []
+                      },
+                      "listingSalesOfDailyTrend": {
+                        "type": "array",
+                        "description": "Daily sales revenue trend, in local currency smallest unit (e.g. cents), value -1 means unable to estimate",
+                        "example": []
+                      },
+                      "listingSalesVolumeOfMonthTrend": {
+                        "type": "array",
+                        "description": "Monthly sales volume trend (last 30 days), value -1 means unable to estimate",
+                        "example": []
+                      },
+                      "listingSalesOfMonthTrend": {
+                        "type": "array",
+                        "description": "Monthly sales revenue trend, in local currency smallest unit (e.g. cents)",
+                        "example": []
+                      },
+                      "priceTrend": {
+                        "type": "array",
+                        "description": "Selling price trend, before coupon, in local currency smallest unit, -1 means no price available for that day",
+                        "example": []
+                      },
+                      "listPriceTrend": {
+                        "type": "array",
+                        "description": "Original price trend (strikethrough price history), in local currency smallest unit, -1 means no price available for that day",
+                        "example": []
+                      },
+                      "dealTrend": {
+                        "type": "array",
+                        "description": "Deal trend, value 1 = has deal, 0 = no deal",
+                        "example": []
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "title": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific response title.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "page": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageSize": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Page size returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageItemCount": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Item count on the current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "totalPage": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total page count returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "dataSnapshotMonth": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Data snapshot month returned by the upstream provider.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [],
+          "additionalProperties": true
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

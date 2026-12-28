@@ -1,0 +1,379 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "total": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total record count",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Render style",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "columns": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Render column definitions",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "products": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Product list (see fields below)",
+                  "example": [],
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "offerId": {
+                        "type": "string",
+                        "description": "Product ID",
+                        "example": "example-id"
+                      },
+                      "asin": {
+                        "type": "string",
+                        "description": "Product number",
+                        "example": "B072MQ5BRX"
+                      },
+                      "title": {
+                        "type": "string",
+                        "description": "Product title",
+                        "example": null
+                      },
+                      "asinUrl": {
+                        "type": "string",
+                        "description": "Product link URL",
+                        "example": "https://detail.1688.com/offer/1040473674152.html"
+                      },
+                      "imageUrl": {
+                        "type": "string",
+                        "description": "Product image URL",
+                        "example": "https://example.com/image.jpg"
+                      },
+                      "price": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Wholesale price",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "consignPrice": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Dropship price",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "quantityPrices": {
+                        "type": "string",
+                        "description": "Price range",
+                        "example": null
+                      },
+                      "quantityBegin": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Minimum order quantity",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "unit": {
+                        "type": "string",
+                        "description": "Unit",
+                        "example": null
+                      },
+                      "currency": {
+                        "type": "string",
+                        "description": "Currency",
+                        "example": null
+                      },
+                      "salesOrderCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Order count (by statistical period)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "salesQuantity": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Units sold (by statistical period)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "estimatedSalesAmount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Estimated sales amount (by statistical period)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "deliveryTime": {
+                        "type": "string",
+                        "description": "Delivery time",
+                        "example": null
+                      },
+                      "availableDate": {
+                        "type": "string",
+                        "description": "Product listing time",
+                        "example": "2026-01-01"
+                      },
+                      "levelName": {
+                        "type": "string",
+                        "description": "Category hierarchy name",
+                        "example": null
+                      },
+                      "company": {
+                        "type": "string",
+                        "description": "Store name",
+                        "example": null
+                      },
+                      "shopId": {
+                        "type": "string",
+                        "description": "Store ID",
+                        "example": "example-id"
+                      },
+                      "shopUrl": {
+                        "type": "string",
+                        "description": "Store link URL",
+                        "example": "https://example.com/image.jpg"
+                      },
+                      "dataType": {
+                        "type": "string",
+                        "description": "Data type: weeklyData (weekly data), monthlyData (monthly data)",
+                        "example": null
+                      },
+                      "sourceType": {
+                        "type": "string",
+                        "description": "Source platform (1688)",
+                        "example": null
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "title": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific response title.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sourceType": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific source platform type.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costToken": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Token cost reported by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costTime": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Execution time reported by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "page": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageSize": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Page size returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageItemCount": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Item count on the current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "totalPage": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total page count returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "dataSnapshotMonth": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Data snapshot month returned by the upstream provider.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [],
+          "additionalProperties": true
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

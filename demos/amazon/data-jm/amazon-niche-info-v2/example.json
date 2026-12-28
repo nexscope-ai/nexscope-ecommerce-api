@@ -1,0 +1,12 @@
+{
+  "slug": "amazon-niche-info-v2",
+  "name": "Amazon Niche Info API",
+  "platform": "amazon",
+  "category": "data-jm",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/amazon/nicheInfoV2",
+  "payload": "payloads/amazon-niche-info-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/amazon-niche-info-v2?co-from=github-ecommerce-api"
+}

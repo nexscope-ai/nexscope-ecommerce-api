@@ -1,0 +1,532 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "total": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total record count",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pages": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total page count",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "page": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Current page",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageSize": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Page size, min 10, max 100",
+                  "example": 10,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "data": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "ASIN product list (see product object fields below)",
+                  "example": [],
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "asin": {
+                        "type": "string",
+                        "description": "Amazon product ASIN",
+                        "example": "B072MQ5BRX"
+                      },
+                      "parentAsin": {
+                        "type": "string",
+                        "description": "Amazon product parent ASIN",
+                        "example": "B072MQ5BRX"
+                      },
+                      "title": {
+                        "type": "string",
+                        "description": "Product title",
+                        "example": null
+                      },
+                      "brand": {
+                        "type": "string",
+                        "description": "Brand",
+                        "example": null
+                      },
+                      "price": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Price",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "currentPrice": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Current price",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "currency": {
+                        "type": "string",
+                        "description": "Currency",
+                        "example": null
+                      },
+                      "customerRating": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Rating",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalReviews": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Review count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "launchDate": {
+                        "type": "string",
+                        "description": "Listing time",
+                        "example": "2026-01-01"
+                      },
+                      "link": {
+                        "type": "string",
+                        "description": "ASIN link",
+                        "example": null
+                      },
+                      "imagesUrl": {
+                        "type": "string",
+                        "description": "Product main image",
+                        "example": "https://example.com/image.jpg"
+                      },
+                      "sellerName": {
+                        "type": "string",
+                        "description": "Seller name",
+                        "example": null
+                      },
+                      "sellerId": {
+                        "type": "string",
+                        "description": "Seller ID",
+                        "example": "example-id"
+                      },
+                      "fbaFee": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "FBA fee",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "shippingFee": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "FBA shipping fee",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "gpm": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Gross profit margin",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "clickConversionRate": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Click conversion rate (original 7-day click conversion rate)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "clickConversionRateComposite": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Composite click conversion rate",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "clickConversionRateType": {
+                        "type": "string",
+                        "description": "Conversion rate calculation type",
+                        "example": null
+                      },
+                      "clickConversionRateCompositeType": {
+                        "type": "string",
+                        "description": "Composite conversion rate calculation type",
+                        "example": null
+                      },
+                      "clickCountT7": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "7-day click count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "clickCountT30": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "30-day click count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "clickCountT90": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "90-day click count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "clickCountGrowthT7": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Weekly click growth rate",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "clickCountGrowthT30": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Monthly click growth rate",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "purchasedClicksT360": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "360-day purchase clicks",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "salesVolumeT360": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Annual sales volume",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "nicheCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Number of niche markets the product belongs to",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "sameNicheTitle": {
+                        "type": "string",
+                        "description": "Same niche title",
+                        "example": null
+                      },
+                      "involvedNum": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Number of involved keywords",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "involvedFrequency": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Frequency of involved keywords",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "categoryNames": {
+                        "type": "array",
+                        "description": "Category information",
+                        "example": []
+                      },
+                      "hasMetric": {
+                        "type": "boolean",
+                        "description": "Whether the product has metrics",
+                        "example": false
+                      },
+                      "searchValueType": {
+                        "type": "string",
+                        "description": "Search type: exact (exact match), sameNiche (same niche as reference ASIN), category (category)",
+                        "example": null
+                      },
+                      "niches": {
+                        "type": "array",
+                        "description": "Top 3 niche markets, containing: nicheId, nicheTitle, demand (market score), image, marketplaceId",
+                        "example": []
+                      },
+                      "bestSellersRanking": {
+                        "type": "array",
+                        "description": "Best seller rankings, containing: rank (ranking), category (category name)",
+                        "example": []
+                      },
+                      "trends": {
+                        "type": "array",
+                        "description": "90-day trend data, containing: day (date), clickCountT7 (weekly click count), reviewCount (review count), reviewRating (review rating), bestSellerRanking (BSR ranking), averagePriceT7 (weekly average price), totalOfferDepthT7 (7-day new offers)",
+                        "example": []
+                      },
+                      "lastUpdateTime": {
+                        "type": "string",
+                        "description": "Last update time",
+                        "example": "2026-01-01"
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "columns": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Rendered columns",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Render style",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costToken": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Token consumption",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "title": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific response title.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sourceType": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific source platform type.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costTime": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Execution time reported by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageItemCount": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Item count on the current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "totalPage": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total page count returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "dataSnapshotMonth": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Data snapshot month returned by the upstream provider.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [],
+          "additionalProperties": true
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

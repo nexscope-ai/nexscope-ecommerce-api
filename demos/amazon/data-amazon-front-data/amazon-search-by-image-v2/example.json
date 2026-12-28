@@ -1,0 +1,12 @@
+{
+  "slug": "amazon-search-by-image-v2",
+  "name": "Amazon Search By Image API",
+  "platform": "amazon",
+  "category": "data-amazon-front-data",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/amazon/searchByImageV3",
+  "payload": "payloads/amazon-search-by-image-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/amazon-search-by-image-v2?co-from=github-ecommerce-api"
+}

@@ -11,15 +11,15 @@
         "https://example.com/product.jpg"
       ],
       "constraints": {
-        "maxItems": 5,
-        "minItems": 1
+        "minItems": 1,
+        "maxItems": 5
       }
     },
     {
       "name": "provider",
       "type": "string",
       "required": false,
-      "description": "Image model. Defaults to BANANA_2. Supported values: BANANA_2, BANANA_2_LITE, BANANA_PRO, WAN2_7, SEEDREAM5_PRO, GPT_2_IMAGE.",
+      "description": "Image model. Defaults to BANANA_2. Supported values: BANANA_3, GPT_2_6_IMAGE, GPT_2_6_F_IMAGE, SEEDREAM5_5, MINIMAX_H3_IMAGE, MINIMAX_H3_IMAGE_FAST, BANANA_2, BANANA_2_LITE, BANANA_PRO, WAN2_7, SEEDREAM5_PRO, GPT_2_IMAGE.",
       "example": "BANANA_2",
       "constraints": {}
     },
@@ -30,12 +30,12 @@
       "description": "Product selling points, up to 2500 characters. Required when isExtractPrePoint is false.",
       "example": "Lightweight breathable summer dress",
       "constraints": {
+        "maxLength": 2500,
         "requiredWhen": {
           "isExtractPrePoint": [
             false
           ]
-        },
-        "maxLength": 2500
+        }
       }
     },
     {
@@ -82,7 +82,7 @@
       "name": "quality",
       "type": "string",
       "required": false,
-      "description": "GPT Image quality only. Supported values: low, medium, or high.",
+      "description": "GPT Image quality only. Supported values: low, medium, high, xhigh, or max (GPT Image 2 supports low, medium, or high).",
       "example": "medium",
       "constraints": {}
     },

@@ -1,0 +1,12 @@
+{
+  "slug": "tiktok-top-selling-products-v2",
+  "name": "Tiktok Top Selling Products API",
+  "platform": "tiktok",
+  "category": "data-fm-tiktok",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/tiktok/topSellingProductsV2",
+  "payload": "payloads/tiktok-top-selling-products-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/tiktok-top-selling-products-v2?co-from=github-ecommerce-api"
+}

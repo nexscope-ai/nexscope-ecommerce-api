@@ -1,0 +1,12 @@
+{
+  "slug": "tiktok-product-discovery-v2",
+  "name": "Tiktok Product Discovery API",
+  "platform": "tiktok",
+  "category": "data-fm-tiktok",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/tiktok/productDiscoveryV2",
+  "payload": "payloads/tiktok-product-discovery-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/tiktok-product-discovery-v2?co-from=github-ecommerce-api"
+}

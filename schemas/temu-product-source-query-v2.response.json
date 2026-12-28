@@ -1,0 +1,376 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "total": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Number of results returned on this page",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "productNum": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total number of matching products (upstream product_num)",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "products": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Temu product list",
+                  "example": [],
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "productId": {
+                        "type": "string",
+                        "description": "Product ID",
+                        "example": "example-id"
+                      },
+                      "productName": {
+                        "type": "string",
+                        "description": "Product name (English)",
+                        "example": null
+                      },
+                      "productNameCn": {
+                        "type": "string",
+                        "description": "Product name (Chinese)",
+                        "example": null
+                      },
+                      "logoUrl": {
+                        "type": "string",
+                        "description": "Main image URL",
+                        "example": "https://example.com/image.jpg"
+                      },
+                      "price": {
+                        "type": "string",
+                        "description": "Price",
+                        "example": null
+                      },
+                      "orderTotal": {
+                        "type": "string",
+                        "description": "Total sales",
+                        "example": null
+                      },
+                      "orderWeek": {
+                        "type": "string",
+                        "description": "Weekly sales",
+                        "example": null
+                      },
+                      "orderDay": {
+                        "type": "string",
+                        "description": "Daily sales",
+                        "example": null
+                      },
+                      "orderMonth": {
+                        "type": "string",
+                        "description": "Monthly sales",
+                        "example": null
+                      },
+                      "rating": {
+                        "type": "string",
+                        "description": "Rating",
+                        "example": null
+                      },
+                      "reviewNum": {
+                        "type": "string",
+                        "description": "Review count",
+                        "example": null
+                      },
+                      "publishTime": {
+                        "type": "string",
+                        "description": "Listing time",
+                        "example": null
+                      },
+                      "soldOut": {
+                        "type": "string",
+                        "description": "Whether delisted",
+                        "example": null
+                      },
+                      "isLocal": {
+                        "type": "string",
+                        "description": "Whether semi-managed: 0=Fully managed, 1=Semi-managed",
+                        "example": null
+                      },
+                      "localRegion": {
+                        "type": [
+                          "string",
+                          "array",
+                          "null"
+                        ],
+                        "description": "Semi-managed region list",
+                        "example": null,
+                        "items": {}
+                      },
+                      "storeId": {
+                        "type": "string",
+                        "description": "Store ID",
+                        "example": "example-id"
+                      },
+                      "tags": {
+                        "type": [
+                          "string",
+                          "array",
+                          "null"
+                        ],
+                        "description": "Tag list",
+                        "example": null,
+                        "items": {}
+                      },
+                      "customTags": {
+                        "type": [
+                          "string",
+                          "array",
+                          "null"
+                        ],
+                        "description": "Custom tags",
+                        "example": null,
+                        "items": {}
+                      },
+                      "categoryHome": {
+                        "type": "string",
+                        "description": "Front-end category",
+                        "example": null
+                      },
+                      "categoryBackend": {
+                        "type": "string",
+                        "description": "Back-end category",
+                        "example": null
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "columns": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Columns for rendering",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "title": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Title (Temu Product Query)",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sourceType": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Source type: temu",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Render style: tableListWorkbenches",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costToken": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Token cost reported by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costTime": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Execution time reported by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "page": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageSize": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Page size returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageItemCount": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Item count on the current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "totalPage": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total page count returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "dataSnapshotMonth": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Data snapshot month returned by the upstream provider.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [],
+          "additionalProperties": true
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

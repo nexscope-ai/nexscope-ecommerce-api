@@ -1,0 +1,12 @@
+{
+  "slug": "amazon-opportunity-search-by-metrics-v2",
+  "name": "Amazon Opportunity Search By Metrics API",
+  "platform": "amazon",
+  "category": "data-amazon-business-insight",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/amazon/opportunitySearchByMetricsV2",
+  "payload": "payloads/amazon-opportunity-search-by-metrics-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/amazon-opportunity-search-by-metrics-v2?co-from=github-ecommerce-api"
+}

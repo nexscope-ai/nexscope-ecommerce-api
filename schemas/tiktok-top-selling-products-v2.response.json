@@ -1,0 +1,446 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "total": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Record count",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "page": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Current page number",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageSize": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Current page size",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "products": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Hot selling product list (see product object below)",
+                  "example": [],
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "matchedCategoryIdPath": {
+                        "type": "string",
+                        "description": "Matched category ID path when category is supplied",
+                        "example": null
+                      },
+                      "matchedCategoryNamePath": {
+                        "type": "string",
+                        "description": "Matched category name path when category is supplied",
+                        "example": null
+                      },
+                      "title": {
+                        "type": "string",
+                        "description": "Product name",
+                        "example": null
+                      },
+                      "productId": {
+                        "type": "string",
+                        "description": "Product ID",
+                        "example": "example-id"
+                      },
+                      "region": {
+                        "type": "string",
+                        "description": "Region code",
+                        "example": "US"
+                      },
+                      "price": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Product price",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "minPrice": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Minimum price",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "maxPrice": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Maximum price",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "currency": {
+                        "type": "string",
+                        "description": "Currency",
+                        "example": null
+                      },
+                      "totalSaleCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Total sales",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalSale1dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Sales in last 1 day (returned when dateType=day)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalSale7dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Sales in last 7 days (returned when dateType=week)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalSale30dCnt": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Sales in last 30 days (returned when dateType=month)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalSaleGmvAmt": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Total GMV",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalSaleGmv1dAmt": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "GMV in last 1 day (returned when dateType=day)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalSaleGmv7dAmt": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "GMV in last 7 days (returned when dateType=week)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "totalSaleGmv30dAmt": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "GMV in last 30 days (returned when dateType=month)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "growthRate": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Growth rate (percentage)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "shopName": {
+                        "type": "string",
+                        "description": "Store name",
+                        "example": null
+                      },
+                      "shopTotalUnitsSold": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Store total sales",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "shopSellerId": {
+                        "type": "string",
+                        "description": "Store seller ID",
+                        "example": "example-id"
+                      },
+                      "categoryName": {
+                        "type": "string",
+                        "description": "Product category",
+                        "example": null
+                      },
+                      "categoryIds": {
+                        "type": "array",
+                        "description": "Category ID path from first to third level",
+                        "example": null
+                      },
+                      "productCommissionRate": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Product commission rate (basis points, 1000=10%)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "imageUrl": {
+                        "type": "string",
+                        "description": "Product image URL",
+                        "example": "https://example.com/image.jpg"
+                      },
+                      "coverUrl": {
+                        "type": "array",
+                        "description": "Product cover image URLs",
+                        "example": null
+                      },
+                      "shopAvatar": {
+                        "type": "string",
+                        "description": "Shop avatar URL",
+                        "example": null
+                      },
+                      "sourceType": {
+                        "type": "string",
+                        "description": "Product source type",
+                        "example": null
+                      },
+                      "offShelvesText": {
+                        "type": "string",
+                        "description": "Whether delisted (\"Yes\"=delisted, \"No\"=on sale)",
+                        "example": null
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "columns": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Rendered columns",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Render style",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costTime": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Upstream execution time in milliseconds",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costToken": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Token cost",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "title": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific response title.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sourceType": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific source platform type.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageItemCount": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Item count on the current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "totalPage": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total page count returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "dataSnapshotMonth": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Data snapshot month returned by the upstream provider.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [],
+          "additionalProperties": true
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

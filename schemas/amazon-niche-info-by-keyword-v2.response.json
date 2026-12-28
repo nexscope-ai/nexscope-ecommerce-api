@@ -1,0 +1,536 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "total": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total count",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "data": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Niche market information list (see niche market object fields below)",
+                  "example": [],
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "nicheId": {
+                        "type": "string",
+                        "description": "Niche market ID",
+                        "example": "example-id"
+                      },
+                      "nicheTitle": {
+                        "type": "string",
+                        "description": "Niche market title",
+                        "example": null
+                      },
+                      "translationZh": {
+                        "type": "string",
+                        "description": "Niche market title (Chinese)",
+                        "example": null
+                      },
+                      "demand": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Niche market score",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "productCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Product count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgPrice": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average product price",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "minimumPrice": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Lowest product price",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "maximumPrice": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Highest product price",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "searchVolumeWeekly": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Search volume (weekly data)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "searchVolumeQuarterly": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Search volume (quarterly data)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "searchVolumeGrowthWeekly": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Search volume growth rate (weekly data)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "searchVolumeGrowthQuarterly": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Search volume growth rate (quarterly data)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "unitsSoldWeekly": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Sales volume (weekly data)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "unitsSoldQuarterly": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Sales volume (quarterly data)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "clickCountWeekly": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Click volume (weekly data)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "clickCountQuarterly": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Click volume (quarterly data)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "clickToSaleConversionWeekly": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Click conversion rate (weekly data)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "clickConversionRateQuarterly": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Click conversion rate (quarterly data)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "searchConversionRateWeekly": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Search conversion rate (weekly data)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "searchConversionRateQuarterly": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Search conversion rate (quarterly data)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "brandCount": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Brand count",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "top5BrandsClickShare": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Top 5 brands' click share in the niche market",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "top5ProductsClickShare": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Top 5 products click share",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgBrandAgeNow": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average brand age (current)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "avgBrandAgeQuarterly": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Average brand age (quarterly data)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "newProductsLaunchedSemiannual": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Number of new products launched (semi-annual data)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "successfulLaunchedSemiannual": {
+                        "type": [
+                          "integer",
+                          "string"
+                        ],
+                        "description": "Number of successfully launched products (semi-annual data)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "launchRateSemiannual": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Product launch success rate (semi-annual data)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "returnRateAnnual": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Return rate (annual data)",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "acos": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "(ACOS) Advertising Cost of Sale",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "profitMarginGt50PctSkuRatio": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Proportion of products with profit margin > 50%",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "breakEvenRatio": {
+                        "type": [
+                          "number",
+                          "string"
+                        ],
+                        "description": "Break-even ratio",
+                        "example": 1,
+                        "pattern": "^-?[0-9]+$"
+                      },
+                      "cpc": {
+                        "type": "object",
+                        "description": "CPC data: { high (maximum bid), medium (median bid), low (minimum bid) }",
+                        "example": {}
+                      },
+                      "categorieList": {
+                        "type": "array",
+                        "description": "Product category list",
+                        "example": []
+                      },
+                      "referenceAsinImageUrl": {
+                        "type": "string",
+                        "description": "Niche market reference image URL",
+                        "example": "B072MQ5BRX"
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "columns": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "description": "Render columns",
+                  "example": []
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "title": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Title",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Render style",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costToken": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Tokens consumed",
+                  "example": 1,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sourceType": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Provider-specific source platform type.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "costTime": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Execution time reported by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "page": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageSize": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Page size returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pageItemCount": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Item count on the current page returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "totalPage": {
+              "anyOf": [
+                {
+                  "type": [
+                    "integer",
+                    "string"
+                  ],
+                  "description": "Total page count returned by the upstream provider.",
+                  "example": null,
+                  "pattern": "^-?[0-9]+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "dataSnapshotMonth": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "description": "Data snapshot month returned by the upstream provider.",
+                  "example": null
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [],
+          "additionalProperties": true
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

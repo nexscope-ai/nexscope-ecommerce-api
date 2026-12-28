@@ -1,156 +1,97 @@
 {
-  "type": "object",
-  "description": "Creates a Nexscope asynchronous generation task. Use taskId with the task result endpoint to retrieve the completed output. The completed result replaces generated resource URLs with Nexscope-hosted URLs and replaces provider count with actual Nexscope credits charged.",
-  "fields": [
-    {
-      "name": "taskId",
-      "type": "string",
-      "required": true,
-      "description": "Nexscope asynchronous task id used to query the generation result.",
-      "example": "6b3f1c61-1b7d-4a59-8a7d-3b23e4b0c9e2",
-      "constraints": {}
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "required": [
+            "taskId",
+            "status",
+            "result"
+          ],
+          "type": "object",
+          "properties": {
+            "result": {
+              "anyOf": [
+                {
+                  "additionalProperties": true,
+                  "type": "object",
+                  "description": "Completed generation output retained from the task result. Fields vary by capability; generated resources use Nexscope-hosted URLs and any count represents charged Nexscope credits. This is the business output, not a task creation receipt."
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "taskId": {
+              "type": "string"
+            },
+            "usage": {
+              "properties": {
+                "chargedCredits": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              },
+              "description": "Actual credits charged for a completed successful task; omitted when unavailable.",
+              "required": [
+                "chargedCredits"
+              ],
+              "type": "object"
+            },
+            "status": {
+              "type": "string",
+              "enum": [
+                "PENDING",
+                "RUNNING",
+                "SUCCEEDED",
+                "FAILED",
+                "TIMEOUT"
+              ]
+            }
+          }
+        },
+        {
+          "type": "null"
+        }
+      ]
     },
-    {
-      "name": "status",
-      "type": "string",
-      "required": true,
-      "description": "Task status. Initial run returns PENDING; the query endpoint may return PENDING, RUNNING, SUCCESS, FAILED, or TIMEOUT.",
-      "example": "PENDING",
-      "constraints": {}
-    },
-    {
-      "name": "message",
-      "type": "string",
-      "required": false,
-      "description": "User-facing task state message.",
-      "example": "The task has been created. Use taskId to query the result.",
-      "constraints": {}
-    },
-    {
-      "name": "errcode",
+    "code": {
       "type": "integer",
-      "required": false,
-      "description": "Upstream status code returned by the provider.",
-      "example": null,
-      "constraints": {}
+      "description": "0 means accepted or successful; nonzero is a platform error."
     },
-    {
-      "name": "errmsg",
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
       "type": "string",
-      "required": false,
-      "description": "Upstream status message returned by the provider.",
-      "example": null,
-      "constraints": {}
+      "description": "Epoch milliseconds."
     },
-    {
-      "name": "code",
+    "time": {
       "type": "string",
-      "required": false,
-      "description": "Provider-specific status code.",
-      "example": null,
-      "constraints": {}
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
     },
-    {
-      "name": "msg",
+    "cost": {
       "type": "string",
-      "required": false,
-      "description": "Provider-specific status message.",
-      "example": null,
-      "constraints": {}
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
     },
-    {
-      "name": "type",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific render or payload type.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "title",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific response title.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "sourceType",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific source platform type.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "sourceTool",
-      "type": "string",
-      "required": false,
-      "description": "Provider-specific source tool name.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "costToken",
-      "type": "integer",
-      "required": false,
-      "description": "Token cost reported by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "costTime",
-      "type": "integer",
-      "required": false,
-      "description": "Execution time reported by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "page",
-      "type": "integer",
-      "required": false,
-      "description": "Current page returned by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "pageSize",
-      "type": "integer",
-      "required": false,
-      "description": "Page size returned by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "pageItemCount",
-      "type": "integer",
-      "required": false,
-      "description": "Item count on the current page returned by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "totalPage",
-      "type": "integer",
-      "required": false,
-      "description": "Total page count returned by the upstream provider.",
-      "example": null,
-      "constraints": {}
-    },
-    {
-      "name": "dataSnapshotMonth",
-      "type": "string",
-      "required": false,
-      "description": "Data snapshot month returned by the upstream provider.",
-      "example": null,
-      "constraints": {}
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
     }
-  ],
-  "example": {
-    "taskId": "6b3f1c61-1b7d-4a59-8a7d-3b23e4b0c9e2",
-    "status": "PENDING",
-    "message": "The task has been created. Use taskId to query the result."
   },
-  "jsonSchema": null
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
 }

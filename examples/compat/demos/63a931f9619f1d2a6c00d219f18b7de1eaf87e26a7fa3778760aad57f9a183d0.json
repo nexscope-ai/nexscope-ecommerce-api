@@ -1,0 +1,6 @@
+{
+  "mode": "rest",
+  "endpoint": "legacy",
+  "payload": "examples/compat/requests/bb70be48b3c90cf2372b5a527e200499d4cf91445ccabeddf67e8ba35635c2a9.json",
+  "mcpToolName": null
+}

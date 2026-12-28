@@ -1,0 +1,238 @@
+{
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "additionalProperties": true,
+          "properties": {
+            "request_id": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "data": {
+              "additionalProperties": true,
+              "properties": {
+                "items": {
+                  "anyOf": [
+                    {
+                      "nullable": true,
+                      "type": "array",
+                      "items": {
+                        "additionalProperties": true,
+                        "properties": {
+                          "id": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Video identity: id."
+                          },
+                          "video_desc": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Video identity: video desc."
+                          },
+                          "share_url": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Video identity: share url."
+                          },
+                          "author_id": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Video identity: author id."
+                          },
+                          "author_unique_id": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Video identity: author unique id."
+                          },
+                          "author_nickname": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Video identity: author nickname."
+                          },
+                          "country_code": {
+                            "nullable": true,
+                            "type": "string",
+                            "description": "Video identity: country code."
+                          },
+                          "video_play_count": {
+                            "nullable": true,
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Engagement count: video play count.",
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "video_like_count": {
+                            "nullable": true,
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Engagement count: video like count.",
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "video_comment_count": {
+                            "nullable": true,
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Engagement count: video comment count.",
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "video_share_count": {
+                            "nullable": true,
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Engagement count: video share count.",
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "video_collect_count": {
+                            "nullable": true,
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Engagement count: video collect count.",
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "video_engagement_rate": {
+                            "nullable": true,
+                            "type": [
+                              "number",
+                              "string"
+                            ],
+                            "description": "Decimal engagement ratio: video engagement rate.",
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "video_launch_time": {
+                            "nullable": true,
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Provider video metadata: video launch time.",
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "video_duration": {
+                            "nullable": true,
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Provider video metadata: video duration.",
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "account_type": {
+                            "nullable": true,
+                            "type": [
+                              "integer",
+                              "string"
+                            ],
+                            "description": "Provider video metadata: account type.",
+                            "pattern": "^-?[0-9]+$"
+                          },
+                          "video_30d_gpm": {
+                            "nullable": true,
+                            "type": "object",
+                            "description": "Thirty-day GPM with original unit and value: video 30d gpm."
+                          },
+                          "is_ad": {
+                            "nullable": true,
+                            "type": "boolean",
+                            "description": "Optional provider flag: is ad."
+                          },
+                          "is_aigc_video": {
+                            "nullable": true,
+                            "type": "boolean",
+                            "description": "Optional provider flag: is aigc video."
+                          },
+                          "video_total_like_count_to_follower_count_ratio": {
+                            "description": "Provider video total like count to follower count ratio. The source establishes this field name; preserve its runtime JSON type and missing values."
+                          }
+                        },
+                        "type": "object"
+                      }
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "total_count": {
+                  "anyOf": [
+                    {
+                      "type": [
+                        "integer",
+                        "string"
+                      ],
+                      "nullable": true,
+                      "pattern": "^-?[0-9]+$"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              },
+              "type": "object"
+            }
+          },
+          "type": "object",
+          "required": []
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "code": {
+      "type": "integer",
+      "description": "0 means accepted or successful; nonzero is a platform error."
+    },
+    "msg": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "description": "Epoch milliseconds."
+    },
+    "time": {
+      "type": "string",
+      "description": "Server local time: yyyy-MM-dd HH:mm:ss."
+    },
+    "cost": {
+      "type": "string",
+      "description": "Elapsed milliseconds, never credits; -1 outside web requests."
+    },
+    "traceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "code",
+    "msg",
+    "data",
+    "ts",
+    "time",
+    "cost",
+    "traceId"
+  ]
+}

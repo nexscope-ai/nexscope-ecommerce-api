@@ -23,10 +23,10 @@
       "name": "prompt",
       "type": "string",
       "required": true,
-      "description": "Video generation prompt describing motion, subject consistency, camera movement, and the ecommerce scene. Maximum 2000 characters.",
+      "description": "Video generation prompt describing motion, subject consistency, camera movement, and the ecommerce scene. Maximum 10000 characters.",
       "example": "Keep the product consistent while the camera slowly orbits and highlights material details.",
       "constraints": {
-        "maxLength": 2000
+        "maxLength": 10000
       }
     },
     {
@@ -77,8 +77,8 @@
         "https://example.com/ref-2.jpg"
       ],
       "constraints": {
-        "maxItems": 10,
-        "minItems": 1
+        "minItems": 1,
+        "maxItems": 10
       }
     },
     {
@@ -96,6 +96,19 @@
           "imageList",
           "lastFrameImageUrl"
         ]
+      }
+    },
+    {
+      "name": "audio",
+      "type": "array",
+      "required": false,
+      "description": "Optional mp3/wav reference audio URLs, <=15 MB each. Up to 5 clips, each 1..15s and total <=15s. Requires an image or reference video. Describe how the audio should influence the video in prompt.",
+      "example": [],
+      "constraints": {
+        "conflictsWith": [
+          "lastFrameImageUrl"
+        ],
+        "maxItems": 5
       }
     },
     {

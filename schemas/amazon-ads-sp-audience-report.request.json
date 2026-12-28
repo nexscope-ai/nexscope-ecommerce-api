@@ -1,10 +1,4 @@
 {
-  "required": [
-    "connectionId",
-    "startDate",
-    "endDate"
-  ],
-  "type": "object",
   "properties": {
     "connectionId": {
       "type": "integer",
@@ -19,26 +13,32 @@
       "format": "date"
     },
     "advertiserAccountId": {
-      "minLength": 1,
-      "type": "string"
+      "type": "string",
+      "minLength": 1
     },
     "timeUnit": {
+      "default": "DAILY",
       "enum": [
         "DAILY",
         "SUMMARY"
       ],
-      "type": "string",
-      "default": "DAILY"
+      "type": "string"
     },
     "detailLevel": {
+      "default": "ACCOUNT",
       "enum": [
         "ACCOUNT",
         "CAMPAIGN",
         "AD_GROUP"
       ],
-      "type": "string",
-      "default": "ACCOUNT"
+      "type": "string"
     }
   },
-  "additionalProperties": false
+  "additionalProperties": false,
+  "required": [
+    "connectionId",
+    "startDate",
+    "endDate"
+  ],
+  "type": "object"
 }

@@ -1,0 +1,12 @@
+{
+  "slug": "walmart-search-v2",
+  "name": "Walmart Search API",
+  "platform": "walmart",
+  "category": "data-walmart-product-selection",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/walmart/searchV3",
+  "payload": "payloads/walmart-search-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/walmart-search-v2?co-from=github-ecommerce-api"
+}

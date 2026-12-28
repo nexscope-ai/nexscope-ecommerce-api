@@ -1,0 +1,12 @@
+{
+  "slug": "amazon-opportunity-report-by-keyword-v2",
+  "name": "Amazon Opportunity Report By Keyword API",
+  "platform": "amazon",
+  "category": "data-amazon-business-insight",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/amazon/opportunityReportByKeywordV2",
+  "payload": "payloads/amazon-opportunity-report-by-keyword-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/amazon-opportunity-report-by-keyword-v2?co-from=github-ecommerce-api"
+}

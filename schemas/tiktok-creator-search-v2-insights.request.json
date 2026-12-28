@@ -1,0 +1,75 @@
+{
+  "type": "object",
+  "description": "All catalogued creator-ranking inputs are optional.",
+  "fields": [
+    {
+      "name": "region",
+      "type": "string",
+      "required": false,
+      "description": "Optional TikTok Shop market region.",
+      "example": "US",
+      "constraints": {}
+    },
+    {
+      "name": "dateRange",
+      "type": "string",
+      "required": false,
+      "description": "Relative date range.",
+      "example": "last30Day",
+      "constraints": {}
+    },
+    {
+      "name": "pageNumber",
+      "type": "integer",
+      "required": false,
+      "description": "Page number, 1-5. Finite numeric strings and optional null remain accepted by the backend for compatibility.",
+      "example": 1,
+      "constraints": {
+        "minimum": 1,
+        "maximum": 5
+      }
+    },
+    {
+      "name": "pageSize",
+      "type": "integer",
+      "required": false,
+      "description": "Rows per page, 5-100. Finite numeric strings and optional null remain accepted by the backend for compatibility.",
+      "example": 10,
+      "constraints": {
+        "minimum": 5,
+        "maximum": 100
+      }
+    },
+    {
+      "name": "currency",
+      "type": "string",
+      "required": false,
+      "description": "Currency code.",
+      "example": "USD",
+      "constraints": {}
+    },
+    {
+      "name": "language",
+      "type": "string",
+      "required": false,
+      "description": "Response language.",
+      "example": "en-US",
+      "constraints": {}
+    },
+    {
+      "name": "sortField",
+      "type": "object",
+      "required": false,
+      "description": "Optional provider sort object.",
+      "example": {},
+      "constraints": {}
+    }
+  ],
+  "example": {
+    "region": "US",
+    "dateRange": "last30Day",
+    "pageNumber": 1,
+    "pageSize": 10
+  },
+  "jsonSchema": null
+}

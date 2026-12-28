@@ -1,0 +1,12 @@
+{
+  "slug": "amazon-product-price-series-v2",
+  "name": "Amazon Product Price Series API",
+  "platform": "amazon",
+  "category": "data-kp",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/amazon/productPriceSeriesV2",
+  "payload": "payloads/amazon-product-price-series-v2.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/amazon-product-price-series-v2?co-from=github-ecommerce-api"
+}

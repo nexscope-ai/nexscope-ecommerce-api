@@ -1,0 +1,12 @@
+{
+  "slug": "gun-parts-search",
+  "name": "Nexscope Gun Parts Search API",
+  "platform": "cross-platform",
+  "category": "data-rg-ip-detection",
+  "mode": "rest",
+  "endpoint": "https://api.nexscope.ai/tools/gunPartsSearch",
+  "payload": "payloads/gun-parts-search.json",
+  "mcpToolName": null,
+  "source": "repository catalog",
+  "documentation": "https://www.nexscope.ai/api-docs/gun-parts-search?co-from=github-ecommerce-api"
+}
