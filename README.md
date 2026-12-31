@@ -2,9 +2,13 @@
 
 Connect ecommerce workflows to marketplace data, product research, and AI image and video creation through Nexscope APIs.
 
+<p align="center">
+  <a href="https://www.nexscope.ai/?co-from=github-ecommerce-api&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=nexscope-ecommerce-api&amp;utm_content=official_website_button"><img src="./.github/visit-nexscope.svg" width="232" height="48" alt="Visit Nexscope.ai"></a>
+</p>
+
 **Repository snapshot: 451 APIs · 398 Data APIs · 53 Creative APIs · 28 categories**
 
-[Get an API key](https://www.nexscope.ai/seller/api-access?co-from=github-ecommerce-api) · [Official API docs](https://www.nexscope.ai/api-docs?co-from=github-ecommerce-api) · [**Official Website ↗**](https://www.nexscope.ai/?co-from=github-ecommerce-api&utm_source=github&utm_medium=referral&utm_campaign=nexscope-ecommerce-api&utm_content=official_website_text) · [Complete catalog](#complete-api-catalog) · [Integration guide](docs/calling-apis.md)
+[Get an API key](https://www.nexscope.ai/seller/api-access?co-from=github-ecommerce-api) · [Official API docs](https://www.nexscope.ai/api-docs?co-from=github-ecommerce-api) · [Complete catalog](#complete-api-catalog) · [Integration guide](docs/calling-apis.md)
 
 This repository includes the documented API snapshots listed below, with request/response definitions, editable request samples, and cURL, JavaScript, and Python clients. Use it to connect marketplace research, sourcing, keyword analysis, product imagery, and video creation to your application.
 
